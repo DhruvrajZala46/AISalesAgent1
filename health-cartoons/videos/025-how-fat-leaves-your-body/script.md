@@ -132,21 +132,19 @@ A cartoon for general education, not medical advice.
 **Tags:** where does fat go, how fat leaves the body, fat loss explained, how do you lose fat, fat burning, weight loss science,
 CO2 and water, beta oxidation, krebs cycle, body cartoon, health animation, GiggleMD
 
-## Checks on the final file (same tools on ours and on the reference)
-| Measure | Reference | Ours |
-|---|---|---|
-| Size / frame rate / length | 854x480, 24 fps, 148.5 s | **1920x1080, 30 fps, 148.5 s** |
-| Loudness | -8.3 LUFS | **-10.4 LUFS** (peak 0.0 dBFS, no clipping) |
-| Music + SFX under the voice | -27.3 dB | **-27.9 dB** |
-| SFX hits a minute | 62 | **65** |
-| Still frames | 36.9% | **54.6%** (ours animates less between poses) |
-| Drawing changes a second | 19.2 | **14.6** |
-| Median saturation / brightness | 164 / 190 | **155 / 192** |
-| Outline at 720 px | 3.0 px | **4.0 px** |
-| Words recognised by whisper | - | **295 of 318**; the misses are sounds (Mwah, Hnnngh, the yell, the laugh) and spellings (1 percent, wanna, pea/pee); one "Fatty" heard as "baddy" |
+## Checks on the final file (v2, same tools on ours and on the reference)
+| Measure | Reference | v1 | **v2** |
+|---|---|---|---|
+| Size / frame rate / length | 854x480, 24 fps, 148.5 s | 1920x1080, 30 fps, 148.5 s | **1920x1080, 30 fps, 148.5 s** |
+| Loudness | -8.3 LUFS | -10.4 LUFS | **-10.6 LUFS** (peak -0.2 dBFS) |
+| Music + SFX under the voice | -26.8 dB | -27.9 dB | **-27.3 dB** |
+| SFX hits a minute | 64 | 65 | **63** |
+| Still frames | 36.9% | 54.6% | **24.8%** (target was under 25%) |
+| Drawing changes a second | 19.2 | 14.6 | **25.7** |
+| Outline at 720 px | 3.0 px | 4.0 px | **3.0 px** |
+| Words recognised by whisper | - | 295 of 318 | **290 of 318**; the misses are sounds (Ugh, Mwah, Mmm, Hnnngh, the yell, the laugh, the pants), spellings (1 percent, wanna, pea/pee), "toe ring" heard as "toe-rate" and "Fatty" as "Batty" (same takes as v1) |
 
 **Still different, honestly:**
-- The reference's backgrounds are rendered 3D clay. Ours are code-drawn plates with soft shading and blur: close in colour and depth, but flatter.
-- Our characters are our own simpler code drawings, not the reference's designs.
-- Ours holds poses longer (still frames 55% vs 37%).
-- The master is 2 dB quieter than theirs, which clips.
+- The backgrounds are now image-generated 3D clay plates (Higgsfield). The characters are still our flat code drawings, so they sit on top of the
+  3D sets in a different style from the reference's characters.
+- The master is about 2 dB quieter than the reference, which clips.

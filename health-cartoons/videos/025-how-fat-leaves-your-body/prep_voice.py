@@ -5,7 +5,7 @@ S=json.load(open('takes/scores.json'))
 L=[l.rstrip('\n').split('\t') for l in open('lines.tsv') if l.strip()]
 # v2 cast (29 Nov): narrator/exerciser Pedro, Blood Ivan +2.5 st, H2O Denisse, lung workers Luis Carlos +0.5 st
 SHIFT={'nar':0,'grp':0,'blood':2.5,'fat':-1.5,'fa':2.5,'mus':0,'co2':0,'h2o':0,'lw':0.5,'ex':0}
-FORCE={'33_co2':'b','02_grp':'a','35x_ex':'a'}
+FORCE={'33_co2':'b','02_grp':'a','35x_ex':'a','39_h2o':'a'}   # 39 b sounds like "Please subscribe"
 PRE={'35x_ex':'atrim=start=5.0','09_blood':'atrim=end=0.9'}   # keep the last two pants + the exhale; one kiss only
 POST={'34_lw':'atrim=start=0.55'}   # drop the lead-in breath
 def f0(path):
