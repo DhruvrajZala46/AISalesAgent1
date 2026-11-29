@@ -124,7 +124,7 @@ S('2357.mp3',E['skin']+.25,.3); S('2894.mp3',E['skin']+.7,.25,.4); sweep(E['skin
 sweep(E['fall'],900,350,.12,.9); S('2890.mp3',E['splash'],.5,.7); S('2920.mp3',E['splash']+.05,.35,.4)
 S('2359.mp3',E['cta'],.35,.9); chime_up(E['cta']+.1,.14,(523,659,784,1047,1319))
 # ---------------- music: double bass / cello / pizzicato bed, quiet like the reference ----------------
-mus=np.tile(load('../../assets/music/mixkit-508.mp3'),6)[:N]; mus*=10**(-19/20); fl=int(1.5*SR); mus[-fl:]*=np.linspace(1,0,fl); fi=int(.4*SR); mus[:fi]*=np.linspace(0,1,fi)
+mus=np.tile(load('../../assets/music/mixkit-508.mp3'),6)[:N]; mus*=10**(-24/20); fl=int(1.5*SR); mus[-fl:]*=np.linspace(1,0,fl); fi=int(.4*SR); mus[:fi]*=np.linspace(0,1,fi)
 act=np.convolve((np.abs(voice)>0.02).astype(np.float32),np.ones(int(.25*SR),np.float32)/int(.25*SR),'same'); mus*=10**(-4*np.clip(act*4,0,1)/20)
 for name,b in [('voice',voice),('sfx',sfx),('music',mus)]:
     subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac','1','-i','-',f'{name}.wav'],input=np.clip(b,-1,1).tobytes())

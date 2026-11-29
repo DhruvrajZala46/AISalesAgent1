@@ -121,3 +121,22 @@ A cartoon for general education, not medical advice.
 
 **Tags:** where does fat go, how fat leaves the body, fat loss explained, how do you lose fat, fat burning, weight loss science,
 CO2 and water, beta oxidation, krebs cycle, body cartoon, health animation, GiggleMD
+
+## Checks on the final file (same tools on ours and on the reference)
+| Measure | Reference | Ours |
+|---|---|---|
+| Size / frame rate / length | 854x480, 24 fps, 148.5 s | **1920x1080, 30 fps, 148.5 s** |
+| Loudness | -8.3 LUFS | **-10.4 LUFS** (peak 0.0 dBFS, no clipping) |
+| Music + SFX under the voice | -27.3 dB | **-27.9 dB** |
+| SFX hits a minute | 62 | **65** |
+| Still frames | 36.9% | **54.6%** (ours animates less between poses) |
+| Drawing changes a second | 19.2 | **14.6** |
+| Median saturation / brightness | 164 / 190 | **155 / 192** |
+| Outline at 720 px | 3.0 px | **4.0 px** |
+| Words recognised by whisper | - | **295 of 318**; the misses are sounds (Mwah, Hnnngh, the yell, the laugh) and spellings (1 percent, wanna, pea/pee); one "Fatty" heard as "baddy" |
+
+**Still different, honestly:**
+- The reference's backgrounds are rendered 3D clay. Ours are code-drawn plates with soft shading and blur: close in colour and depth, but flatter.
+- Our characters are our own simpler code drawings, not the reference's designs.
+- Ours holds poses longer (still frames 55% vs 37%).
+- The master is 2 dB quieter than theirs, which clips.
