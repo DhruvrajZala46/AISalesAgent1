@@ -20,13 +20,13 @@ Kept at the user's request, flagged as compliance risk (RERA/ASCI treat return p
 "pichle paanch saalon mein das guna daam", "five times growth expect", the Adani/L&T/Mahindra/Vedanta/ESSAR line,
 "first artificial river", "Asia ka sabse bada cycle track", Halcrow/Palm Jumeirah line.
 
+## Status (29 Nov 2026)
+- Voice: ElevenLabs v4, "Saira – Young Influencer Voice" (vghiSqG5ezdhd8F3tKAD), stability 0.4, similarity 0.85, emotion tags per sentence.
+  Hook = audition take T6; P2a, P3b, P4a, P5a, P6b picked by Whisper large-v3-turbo scoring (P4b/P6a said "धुलेरा").
+  Pauses >0.30 s cut to 0.20 s, then rubberband 1.07x (formant preserved) -> 118.4 s.
+- Script trimmed to fit ~2 min (the full kit script read at a natural pace was ~3.5 min).
+- Edit: `edit/build.py` (word-anchored shot list), `edit/maps.py` (EOX Sentinel-2 map zooms), `edit/style.css`.
+- Phone number: none yet (user's choice); end card says COMMENT "DHOLERA".
+
 ## Open items
 - DLD phone number for the white pill + end card (9274411712 is Nestoria Group's number on the reference reel).
-- Voice pick from the 5 auditions (Saira, Tara, Muskaan, Kanika, Vidya — ElevenLabs Multilingual v2, speed 1.1,
-  stability 0.4, similarity 0.85, style 0.35, speaker boost). Monika Sogam and Riya K. Rao were rejected as "too AI".
-
-## Visuals
-Pinterest (videos + photos, sources logged in the work folder `raw/sources_pinterest.json`), Facebook (yt-dlp works
-for public videos but the clips found were low-res with other brokers' watermarks), maps from Sentinel-2 cloudless
-2016 by EOX (CC BY 4.0, attribution required). YouTube downloads are blocked from the build server.
-Other Dholera brokers' posters (with their logos/phone numbers) are not used.
