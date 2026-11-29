@@ -38,9 +38,9 @@ ST=START; d=lambda k: ST[k]-float(next(l[2] for l in L if f'{l[0]}_{l[1]}'==k)) 
 EV=dict(
  info=2.67, glow=2.75, arrow=3.3, cloud=4.0, drop=4.5, what=ST['02_grp']-.06, wide1=6.38, zoom=8.0, cave=9.0,
  cWide=9.6, cBlood=13.75, cFat=15.08, flex=19.3, orb=19.95, cBlood2=20.67, cFat2=24.67, tilt=27.3, sparkle=28.4, cMed=30.04,
- walk=33.2, kneel=33.95, kiss=ST['09_blood'], cFat3=35.79, strain=ST['10_fat']+2.45, cNavel=38.0, pop=38.55, cFA=39.58, land=39.72, form=40.0,
+ walk=33.2, kneel=33.95, kiss=ST['09_blood'], cFat3=35.79, strain=ST['10_fat']+2.45, cNavel=38.0, pop=38.55, cFA=39.58, land=39.88, form=40.13,
  cShake=42.38, cWide2=44.29, cBlood3=47.04, cDoor=48.71, doorOpen=48.95, exit=49.35, slam=50.5, room2=50.75, room2b=52.45,
- mDoor=53.33, faIn=53.62, bloodIn=55.9, mWide=57.4, mCU=59.08, faCU=63.67, mWide2=64.96, squash=65.2, jump=65.75, gulp=66.35,
+ mDoor=53.33, faIn=53.62, bloodIn=53.92, mWide=57.4, mCU=59.08, faCU=63.67, mWide2=64.96, squash=65.2, jump=65.75, gulp=66.35,
  mChew=67.0, mSpace=68.4, lab1=68.6, lab2=69.2, lab3=69.8, mCU2=71.88, pop2=72.42, mHype=73.17, b4=73.5, b7=74.0, b54=74.5,
  h1=74.62, h2=75.38, h3=76.08, mGroup=77.0, lblCO2=78.1, h2oCU=79.62+d('21_h2o'), lblH2O=80.0+d('21_h2o'), shake2=82.42+d('22_co2'),
  mWide3=83.83+d('23_blood'), toVan=84.6+d('23_blood'), drive=86.83+d('23_blood'),
@@ -93,7 +93,7 @@ S('2890.mp3',E['pop'],.45,.6); S('2920.mp3',E['land'],.4,.5); S('1884.mp3',E['fo
 S('2894.mp3',42.45,.3,.5); S('2182.mp3',E['slam'],.5,.6)
 noise_band(E['room2'],E['mDoor'],.05,300,1800,am=.7,amf=1.6,seed=4)
 # the muscle
-S('2182.mp3',E['faIn'],.45,.5); thud(E['faIn']+.8,.35); thud(E['bloodIn']+.35,.3)
+S('2182.mp3',E['faIn'],.45,.5); thud(E['faIn']+.8,.35); [tick(E['bloodIn']+.25+i*.3,.12,600) for i in range(4)]
 for i in range(4): beep(59.4+i*1.1,880,.12); beep(59.55+i*1.1,660,.1)
 S('2894.mp3',E['jump'],.6,.7); S('2828.mp3',E['gulp'],.4,.6)
 for i in range(5): S('2945.mp3',E['mChew']+i*.26,.22,.25)

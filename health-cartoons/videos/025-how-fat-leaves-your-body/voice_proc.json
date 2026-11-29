@@ -1,37 +1,37 @@
 {
  "01_nar": {
-  "take": "b",
-  "f0": 202,
+  "take": "a",
+  "f0": 188,
   "shift_st": 0,
-  "tempo": 1.25,
-  "dur": 5.38,
+  "tempo": 1.244,
+  "dur": 5.18,
   "ref_start": 0.0,
   "slot": 5.16
  },
  "02_grp": {
   "take": "a",
-  "f0": 204,
+  "f0": 284,
   "shift_st": 0,
-  "tempo": 1.026,
+  "tempo": 1.05,
   "dur": 1.03,
   "ref_start": 5.28,
   "slot": 1.02
  },
  "03_nar": {
   "take": "a",
-  "f0": 207,
+  "f0": 155,
   "shift_st": 0,
   "tempo": 1.0,
-  "dur": 1.75,
+  "dur": 1.73,
   "ref_start": 6.42,
   "slot": 3.38
  },
  "04_blood": {
-  "take": "a",
-  "f0": 196,
-  "shift_st": 0,
-  "tempo": 1.108,
-  "dur": 5.18,
+  "take": "b",
+  "f0": 243,
+  "shift_st": 2.5,
+  "tempo": 1.0,
+  "dur": 5.07,
   "ref_start": 9.92,
   "slot": 5.18
  },
@@ -45,11 +45,11 @@
   "slot": 5.54
  },
  "06_blood": {
-  "take": "a",
-  "f0": 194,
-  "shift_st": 0,
+  "take": "b",
+  "f0": 217,
+  "shift_st": 2.5,
   "tempo": 1.25,
-  "dur": 3.26,
+  "dur": 3.43,
   "ref_start": 20.88,
   "slot": 3.14
  },
@@ -63,20 +63,20 @@
   "slot": 5.94
  },
  "08_blood": {
-  "take": "b",
-  "f0": 137,
-  "shift_st": 0,
-  "tempo": 1.246,
-  "dur": 3.9,
+  "take": "a",
+  "f0": 155,
+  "shift_st": 2.5,
+  "tempo": 1.25,
+  "dur": 4.18,
   "ref_start": 30.2,
   "slot": 3.88
  },
  "09_blood": {
-  "take": "a",
-  "f0": 247,
-  "shift_st": 0,
-  "tempo": 1.25,
-  "dur": 1.37,
+  "take": "b",
+  "f0": 263,
+  "shift_st": 2.5,
+  "tempo": 1.104,
+  "dur": 0.74,
   "ref_start": 34.2,
   "slot": 0.72
  },
@@ -117,11 +117,11 @@
   "slot": 2.5
  },
  "14_blood": {
-  "take": "b",
-  "f0": 248,
-  "shift_st": 0,
+  "take": "a",
+  "f0": 283,
+  "shift_st": 2.5,
   "tempo": 1.0,
-  "dur": 3.38,
+  "dur": 3.24,
   "ref_start": 47.1,
   "slot": 6.44
  },
@@ -180,11 +180,11 @@
   "slot": 2.12
  },
  "21_h2o": {
-  "take": "a",
-  "f0": 312,
-  "shift_st": 1,
-  "tempo": 1.118,
-  "dur": 2.95,
+  "take": "b",
+  "f0": 315,
+  "shift_st": 0,
+  "tempo": 1.046,
+  "dur": 2.94,
   "ref_start": 79.54,
   "slot": 2.94
  },
@@ -198,29 +198,29 @@
   "slot": 1.18
  },
  "23_blood": {
-  "take": "b",
-  "f0": 212,
-  "shift_st": 0,
+  "take": "a",
+  "f0": 273,
+  "shift_st": 2.5,
   "tempo": 1.0,
-  "dur": 3.41,
+  "dur": 3.26,
   "ref_start": 83.9,
   "slot": 6.74
  },
  "24_blood": {
   "take": "a",
-  "f0": 214,
-  "shift_st": 0,
+  "f0": 305,
+  "shift_st": 2.5,
   "tempo": 1.0,
-  "dur": 1.83,
+  "dur": 1.9,
   "ref_start": 90.76,
   "slot": 2.22
  },
  "25_blood": {
-  "take": "a",
-  "f0": 133,
-  "shift_st": 0,
+  "take": "b",
+  "f0": 235,
+  "shift_st": 2.5,
   "tempo": 1.25,
-  "dur": 1.97,
+  "dur": 1.92,
   "ref_start": 93.1,
   "slot": 1.9
  },
@@ -235,54 +235,54 @@
  },
  "27_h2o": {
   "take": "a",
-  "f0": 286,
-  "shift_st": 1,
-  "tempo": 1.211,
+  "f0": 311,
+  "shift_st": 0,
+  "tempo": 1.128,
   "dur": 1.71,
   "ref_start": 100.52,
   "slot": 1.7
  },
  "28_blood": {
-  "take": "a",
-  "f0": 134,
-  "shift_st": 0,
-  "tempo": 1.014,
+  "take": "b",
+  "f0": 141,
+  "shift_st": 2.5,
+  "tempo": 1.039,
   "dur": 4.83,
   "ref_start": 102.34,
   "slot": 4.82
  },
  "29_h2o": {
   "take": "a",
-  "f0": 347,
-  "shift_st": 1,
-  "tempo": 1.139,
-  "dur": 3.14,
+  "f0": 340,
+  "shift_st": 0,
+  "tempo": 1.019,
+  "dur": 3.12,
   "ref_start": 107.28,
   "slot": 3.12
  },
  "30_blood": {
   "take": "a",
-  "f0": 137,
-  "shift_st": 0,
+  "f0": 153,
+  "shift_st": 2.5,
   "tempo": 1.0,
-  "dur": 2.74,
+  "dur": 2.64,
   "ref_start": 110.52,
   "slot": 3.3
  },
  "31_lw": {
   "take": "b",
-  "f0": 256,
-  "shift_st": 3,
+  "f0": 222,
+  "shift_st": 0.5,
   "tempo": 1.23,
-  "dur": 2.46,
+  "dur": 2.45,
   "ref_start": 113.94,
   "slot": 2.44
  },
  "32_lw": {
   "take": "a",
-  "f0": 215,
-  "shift_st": 3,
-  "tempo": 1.093,
+  "f0": 186,
+  "shift_st": 0.5,
+  "tempo": 1.092,
   "dur": 2.71,
   "ref_start": 116.5,
   "slot": 2.7
@@ -307,19 +307,19 @@
  },
  "34_lw": {
   "take": "b",
-  "f0": 305,
-  "shift_st": 3,
+  "f0": 264,
+  "shift_st": 0.5,
   "tempo": 1.25,
-  "dur": 3.03,
+  "dur": 2.46,
   "ref_start": 123.24,
   "slot": 1.74
  },
  "35x_ex": {
-  "take": "b",
-  "f0": 219,
+  "take": "a",
+  "f0": 193,
   "shift_st": 0,
-  "tempo": 1.25,
-  "dur": 2.74,
+  "tempo": 1.05,
+  "dur": 2.55,
   "ref_start": 125.1,
   "slot": 2.54
  },
@@ -343,28 +343,28 @@
  },
  "37_ex": {
   "take": "a",
-  "f0": 148,
+  "f0": 132,
   "shift_st": 0,
-  "tempo": 1.12,
-  "dur": 3.75,
+  "tempo": 1.065,
+  "dur": 3.76,
   "ref_start": 134.44,
   "slot": 3.74
  },
  "38_h2o": {
   "take": "b",
-  "f0": 399,
-  "shift_st": 1,
+  "f0": 387,
+  "shift_st": 0,
   "tempo": 1.0,
-  "dur": 1.84,
+  "dur": 1.74,
   "ref_start": 138.3,
   "slot": 2.18
  },
  "39_h2o": {
   "take": "b",
-  "f0": 415,
-  "shift_st": 1,
+  "f0": 409,
+  "shift_st": 0,
   "tempo": 1.0,
-  "dur": 2.5,
+  "dur": 2.38,
   "ref_start": 140.6,
   "slot": 7.78
  }

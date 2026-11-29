@@ -59,9 +59,7 @@ function plateMuscle(){const r=rng(31);
    <rect width="1920" height="1080" fill="url(#gMusBg)"/>
    <g filter="url(#b8)">${fiber(300,200,260,520,-24,'#5e1a2e','#8b2635')}${fiber(820,80,300,560,8,'#62202f','#8b2635')}${fiber(1300,160,280,540,20,'#5a1a2c','#8b2635')}${fiber(1760,260,260,520,-10,'#5e1a2e','#8b2635')}</g>
    <g filter="url(#b4)">${fiber(560,320,170,380,-38,'#7a2238','#a83448')}${fiber(1080,300,180,400,30,'#7a2238','#a83448')}</g>
-   <g filter="url(#ds)"><rect x="60" y="300" width="300" height="470" rx="40" fill="#3a1820" stroke="${PINK}" stroke-width="8"/><rect x="92" y="332" width="236" height="406" rx="26" fill="#22090f"/>
-    <circle cx="210" cy="470" r="76" fill="url(#gPort2)" stroke="${PINK}" stroke-width="7"/><circle cx="210" cy="470" r="48" fill="#0f0508"/><path d="M184,446 q14,-12 30,-8" stroke="#8a7a7a" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/>
-    <rect x="120" y="580" width="180" height="120" rx="14" fill="#4a2a2e" stroke="${PINK}" stroke-width="5"/><circle cx="160" cy="640" r="22" fill="#2a1418"/><circle cx="260" cy="640" r="22" fill="#2a1418"/></g>
+   <!-- v2: the door is an animated porthole door in the scene (parts_025.js MDOOR), not baked into the plate -->
    ${spheres(r,30,-100,2020,820,1000,110,200,'gPad2',.42)}
    ${spheres(r,26,-100,2020,880,1150,120,220,'gPad',.45)}
    <rect width="1920" height="1080" fill="url(#gMVig)"/>`;}
