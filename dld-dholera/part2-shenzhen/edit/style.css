@@ -60,9 +60,11 @@ html, body { margin: 0; background: #000; }
 .bandm { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; }
 .bandlbl { position: absolute; left: 40px; bottom: 34px; font: 900 96px "Mont"; color: #fff; text-shadow: 0 6px 0 rgba(0,0,0,.8), 0 0 30px rgba(0,0,0,.7); }
 .roi { width: 120px; border-radius: 14px 14px 0 0; background: linear-gradient(180deg, #4dff9a, #0b8f45); transform-origin: 50% 100%; box-shadow: 0 0 30px rgba(77,255,154,.45); }
-.wm { position: absolute; right: 34px; top: 200px; width: 150px; height: auto; z-index: 45; background: rgba(255,255,255,.92); border-radius: 16px; padding: 6px 8px; }
+.wmw { position: absolute; right: 34px; top: 200px; width: 166px; height: 128px; z-index: 45; }
+.wm { display: block; width: 150px; height: auto; background: rgba(255,255,255,.92); border-radius: 16px; padding: 6px 8px; }
 .endbg { position: absolute; inset: 0; z-index: 50; background: radial-gradient(90% 60% at 50% 42%, #ffffff 0%, #f6f1e6 70%, #eadfc8 100%); }
-.endlogo { position: absolute; left: 115px; top: 360px; width: 850px; height: auto; z-index: 52; }
+.endlogo { position: absolute; left: 115px; top: 360px; width: 850px; height: 641px; z-index: 52; }
+.endlogo img { display: block; width: 850px; height: auto; }
 .cbox { position: absolute; left: 70px; top: 1400px; width: 940px; height: 128px; z-index: 53; display: flex; align-items: center; gap: 22px;
   background: #fff; border-radius: 64px; box-shadow: 0 16px 40px rgba(0,0,0,.25); border: 3px solid #e2b34a; padding: 0 26px; box-sizing: border-box; }
 .cav { width: 86px; height: 86px; border-radius: 50%; background: #13284b; color: #e2b34a; font: 800 30px/86px "Poppins"; text-align: center; flex: none; }

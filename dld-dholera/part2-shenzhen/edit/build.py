@@ -129,7 +129,7 @@ text(t_double, t_ab + 0.5, '<span class="up">▲</span> PRICES 2X', 'pill big2',
 mapshot(t_ab + 0.5, t_jo, 'mapvid/map_india_gujarat_dholera.mp4')
 mt = t_ab + 0.5
 text(mt + 0.15, mt + 1.6, L3('INDIA'), 'w3', x=LABELS['india']['xy'][0] - 300, y=LABELS['india']['xy'][1] - 140, sfx=None)
-text(max(t_guj - 0.1, mt + 1.7), mt + 3.3, L3('GUJARAT'), 'w3', x=LABELS['gujarat']['xy'][0] - 300, y=LABELS['gujarat']['xy'][1] - 330, sfx='pop')
+text(max(t_guj - 0.1, mt + 1.7), t_dho - 0.05, L3('GUJARAT'), 'w3', x=LABELS['gujarat']['xy'][0] - 300, y=LABELS['gujarat']['xy'][1] - 330, sfx='pop')
 text(t_dho, t_jo, L3('DHOLERA SIR', "INDIA'S FIRST GREENFIELD SMART CITY"), 'w3', y=640, sfx='impact')
 flash(t_jo)
 shot(t_jo, t_india, R + 's2_0.mp4', ss=1.0)
@@ -289,7 +289,7 @@ text(t_clear, t_conn, CHECK + ' CLEAR TITLE', 'chip green', x=150, y=990, pop='s
 # brand + end card (white, like the Script-1 reel)
 EL.append(f'<div id="endbg" class="clip endbg" {clip_attrs(t_conn, TOTAL, 50)}></div>')
 TW.append(f'tl.fromTo("#endbg",{{opacity:0}},{{opacity:1,duration:0.25}},{t_conn:.3f});')
-EL.append(f'<img id="endlogo" class="clip endlogo" src="assets/dld_logo.png" {clip_attrs(t_conn, TOTAL, 52)}>')
+EL.append(f'<div id="endlogo" class="clip endlogo" {clip_attrs(t_conn, TOTAL, 52)}><img src="assets/dld_logo.png"></div>')
 TW.append(f'tl.fromTo("#endlogo",{{scale:0.6,opacity:0}},{{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"}},{t_conn + 0.05:.3f});'); SFX.append((t_conn, 'logo', 0.9))
 EL.append(f'<div id="cbox" class="clip cbox" {clip_attrs(t_abhi, TOTAL, 53)}><div class="cav">DLD</div><div class="cin"><span id="ctype">DHOLERA</span><span class="caret"></span></div><div class="csend">➤</div></div>')
 TW.append(f'tl.fromTo("#cbox",{{y:120,opacity:0}},{{y:0,opacity:1,duration:0.35,ease:"power3.out"}},{t_abhi:.3f});')
@@ -298,7 +298,7 @@ text(t_abhi + 0.1, TOTAL, 'COMMENT "DHOLERA"', 'pill big2 navy', y=1180, pop='st
 SFX.append((t_last, 'tick', 0.6))
 
 # ---------------- persistent watermark ----------------
-EL.append(f'<img id="wm" class="clip wm" src="assets/dld_logo.png" {clip_attrs(0, t_conn, 45)}>')
+EL.append(f'<div id="wm" class="clip wmw" {clip_attrs(0, t_conn, 45)}><img class="wm" src="assets/dld_logo.png"></div>')
 
 # ---------------- audio mix ----------------
 SR = 44100
