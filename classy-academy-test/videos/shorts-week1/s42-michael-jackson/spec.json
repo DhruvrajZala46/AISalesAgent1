@@ -1,0 +1,136 @@
+{
+ "segs": [
+  {
+   "clip": "mj0",
+   "start": 2.3,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "mj10",
+   "start": 4.3,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "mj6",
+   "start": 16.3,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "mj10",
+   "start": 13.7,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "mj6",
+   "start": 8.3,
+   "dur": 2.8,
+   "mode": "fit"
+  },
+  {
+   "clip": "mj0",
+   "start": 8.3,
+   "dur": 3.6,
+   "mode": "fit"
+  }
+ ],
+ "texts": [
+  {
+   "text": "July 16, 1988.",
+   "a": 0,
+   "b": 3.0,
+   "y": 1170,
+   "size": 84
+  },
+  {
+   "text": "Wembley Stadium, London",
+   "a": 0,
+   "b": 3.0,
+   "y": 1262,
+   "size": 46,
+   "small": true
+  },
+  {
+   "text": "Backstage at his Bad tour,",
+   "a": 3.0,
+   "b": 6.0,
+   "y": 1170,
+   "size": 68
+  },
+  {
+   "text": "Michael Jackson met Diana.",
+   "a": 3.0,
+   "b": 6.0,
+   "y": 1262,
+   "size": 66
+  },
+  {
+   "text": "He said he took one song",
+   "a": 6.0,
+   "b": 9.0,
+   "y": 1170,
+   "size": 70
+  },
+  {
+   "text": "out of the show for her:",
+   "a": 6.0,
+   "b": 9.0,
+   "y": 1262,
+   "size": 72
+  },
+  {
+   "text": "\u201cDirty Diana.\u201d",
+   "a": 9.0,
+   "b": 12.0,
+   "y": 1215,
+   "size": 96
+  },
+  {
+   "text": "She told him it was",
+   "a": 12.0,
+   "b": 14.8,
+   "y": 1170,
+   "size": 76
+  },
+  {
+   "text": "her favourite song.",
+   "a": 12.0,
+   "b": 14.8,
+   "y": 1262,
+   "size": 78
+  },
+  {
+   "text": "Even the King of Pop",
+   "a": 14.8,
+   "b": 99,
+   "y": 1170,
+   "size": 78
+  },
+  {
+   "text": "was shy around her.",
+   "a": 14.8,
+   "b": 99,
+   "y": 1262,
+   "size": 78
+  }
+ ],
+ "music": {
+  "file": "m711",
+  "start": 128.0
+ },
+ "name": "S42_michael_jackson",
+ "shade": true,
+ "check": [
+  0.5,
+  3.0,
+  5.5,
+  8.0,
+  10.4,
+  12.9,
+  15.4,
+  17.9
+ ]
+}

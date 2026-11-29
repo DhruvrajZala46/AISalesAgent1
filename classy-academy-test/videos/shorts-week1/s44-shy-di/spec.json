@@ -1,0 +1,118 @@
+{
+ "segs": [
+  {
+   "clip": "engsuit0",
+   "start": 0.3,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "eng27",
+   "start": 5.5,
+   "dur": 3.0,
+   "mode": "fit",
+   "slow": 1.2
+  },
+  {
+   "clip": "clutch36",
+   "start": 0.3,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "pano48",
+   "start": 4.3,
+   "dur": 3.0,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.86:0:0"
+  },
+  {
+   "clip": "wd1_33",
+   "start": 22.9,
+   "dur": 3.6,
+   "mode": "fill",
+   "crop": "crop=iw:ih*0.88:0:0"
+  }
+ ],
+ "texts": [
+  {
+   "text": "1981. The press",
+   "a": 0,
+   "b": 3.0,
+   "y": 1170,
+   "size": 82
+  },
+  {
+   "text": "called her \u201cShy Di\u201d.",
+   "a": 0,
+   "b": 3.0,
+   "y": 1262,
+   "size": 80
+  },
+  {
+   "text": "She would lower her head,",
+   "a": 3.0,
+   "b": 6.0,
+   "y": 1170,
+   "size": 70
+  },
+  {
+   "text": "then look up through her lashes.",
+   "a": 3.0,
+   "b": 6.0,
+   "y": 1262,
+   "size": 58
+  },
+  {
+   "text": "That look became famous.",
+   "a": 6.0,
+   "b": 9.0,
+   "y": 1215,
+   "size": 70
+  },
+  {
+   "text": "She became the most",
+   "a": 9.0,
+   "b": 12.0,
+   "y": 1170,
+   "size": 76
+  },
+  {
+   "text": "photographed woman in the world.",
+   "a": 9.0,
+   "b": 12.0,
+   "y": 1262,
+   "size": 51
+  },
+  {
+   "text": "Shy, and still",
+   "a": 12.0,
+   "b": 99,
+   "y": 1170,
+   "size": 82
+  },
+  {
+   "text": "the brightest in the room.",
+   "a": 12.0,
+   "b": 99,
+   "y": 1262,
+   "size": 68
+  }
+ ],
+ "music": {
+  "file": "m716",
+  "start": 52.5
+ },
+ "name": "S44_shy_di",
+ "shade": true,
+ "check": [
+  0.5,
+  2.6,
+  4.7,
+  6.8,
+  8.8,
+  10.9,
+  13.0,
+  15.1
+ ]
+}
