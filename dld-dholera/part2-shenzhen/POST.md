@@ -17,6 +17,8 @@ Comment "DHOLERA" aur Dream Land Dholera ki team aapse connect karegi.
 #Dholera #DholeraSIR #DholeraSmartCity #GujaratRealEstate #RealEstateInvestment #DreamLandDholera #TataSemiconductor #Shenzhen
 
 ## Video
-- Length 2:01 (voice 1:58 + 2.6 s end card), 1080×1920, 30 fps, -14 LUFS (Instagram/YouTube Shorts loudness).
+- v4: 2:15 (voice 2:12 at Saira's natural speed + end card), 1080×1920, 30 fps, -14 LUFS.
+- Footage: real only — Dholera drone footage from Feb–Nov 2026 (expressway, airport, Tata fab, activation area, solar park,
+  canal, cycle track), plus real Gurgaon, Noida/Jewar, Noida Airport, Shenzhen and Palm Jumeirah. Sources: `SOURCES.md`.
 - Voice: ElevenLabs v4 "Saira – Young Influencer Voice", emotion tags on every sentence, best of 2 takes per paragraph chosen by speech-recognition scoring.
 - No phone number yet: the end card says COMMENT "DHOLERA". Send the DLD number and it goes in as a white pill (Script-1 style) in about 30 minutes, including the re-render.

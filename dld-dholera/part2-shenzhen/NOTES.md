@@ -20,12 +20,20 @@ Kept at the user's request, flagged as compliance risk (RERA/ASCI treat return p
 "pichle paanch saalon mein das guna daam", "five times growth expect", the Adani/L&T/Mahindra/Vedanta/ESSAR line,
 "first artificial river", "Asia ka sabse bada cycle track", Halcrow/Palm Jumeirah line.
 
-## Status (29 Nov 2026)
-- Voice: ElevenLabs v4, "Saira – Young Influencer Voice" (vghiSqG5ezdhd8F3tKAD), stability 0.4, similarity 0.85, emotion tags per sentence.
-  Hook = audition take T6; P2a, P3b, P4a, P5a, P6b picked by Whisper large-v3-turbo scoring (P4b/P6a said "धुलेरा").
-  Pauses >0.30 s cut to 0.20 s, then rubberband 1.07x (formant preserved) -> 118.4 s.
-- Script trimmed to fit ~2 min (the full kit script read at a natural pace was ~3.5 min).
-- Edit: `edit/build.py` (word-anchored shot list), `edit/maps.py` (EOX Sentinel-2 map zooms), `edit/style.css`.
+## Status (29 Nov 2026) — v4 (rebuilt after "too fast, boring, wrong AI/generic clips")
+- Voice: ElevenLabs v4 "Saira – Young Influencer Voice" (vghiSqG5ezdhd8F3tKAD), same takes (P1a T6 hook, P2a, P3b, P4a, P5a, P6b),
+  now at her natural speed: no tempo change, pauses kept up to 0.55 s, 0.55 s between paragraphs -> 132.1 s (`edit/vo_natural.py`).
+  Word times: Whisper large-v3-turbo per paragraph (`edit/words_natural.py`, `edit/vo_words_natural.json`).
+- Footage: real only. 15 public YouTube/X videos of Dholera (Feb–Nov 2026), Gurgaon, Noida/Jewar, Shenzhen and Palm Jumeirah,
+  downloaded with the user's YouTube login cookies (kept in the session scratchpad only, never committed). Every clip and
+  its channel/date/link is in `SOURCES.md`. Rejected: anything with another broker's watermark or phone number
+  (BookMyAssets, DholeraTimes, TopDealsDholera, Dholera Insider, Hello Dholera, WildFilmsIndia stock), news tickers, talking heads,
+  and the Pinterest "masterplan" image (it is AI-generated: Gemini sparkle mark).
+- Edit (`edit/build4.py`): reference-reel style — 47 real shots (mean 2.7 s, like the reference's ~3 s), slow 6% push-in/out,
+  plain cuts with 9 soft flashes at section turns, orange 3D labels only on key words, satellite map zoom (slower, 5.9 s),
+  white DLD end card with COMMENT "DHOLERA". No stamps, charts, falling money or punch-in blur any more.
+- Audio: voice + one calm music bed about 22 dB under the voice + a few soft whooshes/pops, -14 LUFS.
+- QA tools: `edit/sheet.py` (centre-crop contact sheets), `edit/scenes.sh` (scene cuts), `edit/shotqa.py` (3 frames per shot).
 - Phone number: none yet (user's choice); end card says COMMENT "DHOLERA".
 
 ## Open items

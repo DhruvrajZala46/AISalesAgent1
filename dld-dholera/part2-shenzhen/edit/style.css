@@ -71,3 +71,9 @@ html, body { margin: 0; background: #000; }
 .cin { flex: 1; font: 800 58px "Poppins"; color: #13284b; display: flex; align-items: center; }
 .caret { display: inline-block; width: 5px; height: 60px; background: #13284b; margin-left: 6px; }
 .csend { font: 800 54px "Poppins"; color: #e2b34a; }
+/* v4 */
+.wt { display: block; font: 900 160px/1.0 "Mont"; color: #fff; letter-spacing: 4px; white-space: nowrap;
+  text-shadow: 0 6px 0 rgba(0,0,0,.35), 0 10px 40px rgba(0,0,0,.75); }
+.hal { display: block; font: italic 700 190px/1.0 "PlayI"; color: #fff; text-shadow: 0 8px 30px rgba(0,0,0,.9); }
+.nm { display: inline-block; font: 900 92px/1.0 "Mont"; color: #fff; letter-spacing: 2px;
+  text-shadow: 4px 0 #ff5a1f, -4px 0 #ff5a1f, 0 4px #ff5a1f, 0 -4px #ff5a1f, 0 12px 28px rgba(0,0,0,.7); }

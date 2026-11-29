@@ -162,11 +162,41 @@ def scene_dholera_area():
         w.stdin.write(np.asarray(im).tobytes())
     w.stdin.close(); w.wait()
 
+def scene_igd_slow():
+    """same move as scene_india_gujarat_dholera, 1.2x slower (organic pacing)"""
+    k = 1.2
+    keys = [(0.0, 79.5, 22.5, 5.45), (0.7*k, 79.5, 22.5, 5.6), (1.7*k, 71.4, 22.6, 7.55), (2.5*k, 71.4, 22.6, 7.7), (3.6*k, DHOLERA[0], DHOLERA[1], 11.1), (4.6*k + 0.4, DHOLERA[0], DHOLERA[1], 11.45)]
+    w = writer('map_igd_slow.mp4'); T = keys[-1][0]; n = int(T * FPS)
+    for i in range(n):
+        t = i / FPS; cx, cy, zf = camera(keys, t); u = t / k
+        im = grade(view(cx, cy, zf))
+        if u < 1.9: im = overlay_region(im, 'IND', cx, cy, zf, fill=(40, 200, 90), alpha=0.18 * (1 - max(0, u - 1.2) / 0.7), edge=(160, 255, 170), glow=(40, 220, 90), width=4)
+        if 0.9 < u < 3.5:
+            ov = overlay_region(im, 'GUJ', cx, cy, zf, fill=(255, 90, 30), alpha=0.45, edge=(255, 220, 120), glow=(255, 110, 30), width=5)
+            a = min(1, (u - 0.9) / 0.4) * (1 - min(1, max(0, u - 2.9) / 0.6))
+            im = Image.blend(im, ov, a)
+        if u > 2.9: im = pin(im, DHOLERA[0], DHOLERA[1], cx, cy, zf, r=20, t=t)
+        w.stdin.write(np.asarray(im).tobytes())
+    w.stdin.close(); w.wait()
+    def at(t, lon, lat): cx, cy, zf = camera(keys, t); return [round(v) for v in to_screen(lon, lat, cx, cy, zf)]
+    LABELS['s_india'] = dict(t=0.2, xy=at(0.7, 79.0, 21.5)); LABELS['s_gujarat'] = dict(t=1.7*k, xy=at(2.5*k, 71.6, 22.9)); LABELS['s_dholera'] = dict(t=3.6*k, xy=at(5.0, *DHOLERA))
+
+def scene_india_hub():
+    keys = [(0.0, 80.5, 22.0, 5.3), (3.5, 80.0, 22.0, 5.5)]
+    w = writer('map_india_hub.mp4')
+    for i in range(int(3.5 * FPS)):
+        t = i / FPS; cx, cy, zf = camera(keys, t)
+        im = grade(view(cx, cy, zf), bri=0.85)
+        w.stdin.write(np.asarray(im).tobytes())
+    w.stdin.close(); w.wait()
+
 if __name__ == '__main__':
     which = sys.argv[1:] or ['igd', 'china', 'gujred', 'area']
     if 'igd' in which: scene_india_gujarat_dholera()
     if 'china' in which: scene_china()
     if 'gujred' in which: scene_gujarat_red()
     if 'area' in which: scene_dholera_area()
+    if 'igds' in which: scene_igd_slow()
+    if 'hub' in which: scene_india_hub()
     old = json.load(open(os.path.join(OUT, 'labels.json'))) if os.path.exists(os.path.join(OUT, 'labels.json')) else {}
     old.update(LABELS); json.dump(old, open(os.path.join(OUT, 'labels.json'), 'w'), indent=1); print(old)
