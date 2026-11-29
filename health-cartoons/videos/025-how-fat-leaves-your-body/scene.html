@@ -376,7 +376,7 @@ const S_SKIN=g('sSkin',img('sSkin_bg','room_blur')+`<g id="armW">
   <path d="M400,40 C470,10 500,90 470,140 C450,170 410,160 404,130" fill="${SKIN}" ${OL(9)}/><path d="M430,70 C455,70 460,110 440,126" fill="none" stroke="${SKIN_D}" stroke-width="7" stroke-linecap="round"/>
   ${sweatDrop(300,90,2.2)}${sweatDrop(150,160,1.8)}${sweatDrop(520,330,1.6)}</g>
   <path id="skTrail" fill="none" stroke="#fff4dc" stroke-width="34" stroke-linecap="round" opacity=".6"/>`+g('skH2O',h2oSVG('hs'))+`<g id="skDrops"></g>`);
-const S_FLOOR=g('sFloor',img('sFloor_bg','room_blur')+`<g id="flPudW" opacity="0" transform="translate(960,992)"><ellipse id="flPud" rx="1" ry="1" fill="${RG([[0,'#d9f3ff'],[.5,'#8fd6fb'],[1,'#4aa8e6']],.4,.4,.8)}" ${OL(5)}/>
+const S_FLOOR=g('sFloor',img('sFloor_bg','floor')+`<g id="flPudW" opacity="0" transform="translate(960,992)"><ellipse id="flPud" rx="1" ry="1" fill="${RG([[0,'#d9f3ff'],[.5,'#8fd6fb'],[1,'#4aa8e6']],.4,.4,.8)}" ${OL(5)}/>
    <g id="flFace" opacity="0"><path d="M-46,-4 q14,-14 28,0 M18,-4 q14,-14 28,0" fill="none" stroke="${K}" stroke-width="6" stroke-linecap="round"/><path d="M-20,8 q20,18 40,0" fill="#e2707a" ${OL(5)}/></g></g>`+g('flH2O',h2oSVG('hl'))+`<g id="flSplash"></g>`);
 const HEART='M0,16 C-34,-6 -28,-38 -9,-34 C-3,-33 0,-27 0,-23 C0,-27 3,-33 9,-34 C28,-38 34,-6 0,16 Z';
 const ORB=`<circle r="58" fill="${RG([[0,'#fff6d6'],[.4,'#ffb43c'],[1,'#d96a10']],.35,.3,.8)}" ${OL(7)}/><ellipse cx="-18" cy="-22" rx="16" ry="10" fill="#fff" opacity=".8"/>`;
@@ -393,7 +393,7 @@ const MDOOR=`<g id="musDoorW"><path d="${ARCH(56,364,226,812)}" fill="#4a1020"/>
    <circle cx="210" cy="440" r="70" fill="${RG([[0,'#ffe39a'],[.5,'#d9a441'],[1,'#8a5a1a']],.35,.3,.8)}" ${OL(7)}/><circle cx="210" cy="440" r="47" fill="${RG([[0,'#5a3040'],[1,'#1e0a10']],.4,.35,.8)}" ${OL(5)}/>
    <path d="M184,416 q16,-14 34,-8" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/>${[0,1,2,3,4,5,6,7].map(i=>`<circle cx="${(210+Math.cos(i*Math.PI/4)*59).toFixed(1)}" cy="${(440+Math.sin(i*Math.PI/4)*59).toFixed(1)}" r="5" fill="#6a4a1a"/>`).join('')}
    <rect x="290" y="560" width="22" height="70" rx="10" fill="#d9a441" ${OL(4)}/></g></g>`;
-const S_MUS=g('sMus',img('sMus_bg','muscle')+MDOOR+g('muW',muscleSVG('mu'),'translate(1500,400) scale(1.18)')+g('vmW',vanSVG('vm'),'translate(330,925) scale(.8)')+`<g id="fmClip">`+g('fmW',faSVG('fm'))+`</g>`+g('bmW',bloodSVG('bm'))+g('cmW',co2SVG('cm'))+g('hmW',h2oSVG('hm'))
+const S_MUS=g('sMus',img('sMus_bg','muscle')+g('muW',muscleSVG('mu'),'translate(1500,400) scale(1.18)')+g('vmW',vanSVG('vm'),'translate(330,925) scale(.8)')+`<g id="fmClip">`+g('fmW',faSVG('fm'))+`</g>`+g('bmW',bloodSVG('bm'))+g('cmW',co2SVG('cm'))+g('hmW',h2oSVG('hm'))
   +`<g id="spitFx"></g>`+puff('mPf1')+puff('mPf2')+label('lblC','CO₂',0,0)+label('lblH','H₂O',0,0));
 const SP_STARS=Array.from({length:60},(_,i)=>{const x=((i*397)%1500)+210,y=((i*241)%560)+300;return `<circle cx="${x}" cy="${y}" r="${2+(i%3)*1.5}" fill="#fff" opacity="${.4+(i%4)*.15}"/>`;}).join('');
 const lab=(id,a,b,ca,cb,sz)=>`<g id="${id}" opacity="0"><text text-anchor="middle" style="font-family:LG,sans-serif;font-size:${sz}px;paint-order:stroke;stroke:#1a1030;stroke-width:14px;stroke-linejoin:round" fill="${ca}"><tspan x="0" dy="0">${a}</tspan><tspan x="0" dy="${sz*.95}" fill="${cb}">${b}</tspan></text></g>`;
@@ -402,9 +402,9 @@ const S_SPACE=g('sSpace',img('sSpace_bg','muscle_blur')+`<ellipse cx="960" cy="5
    ${lab('lab1','BETA','OXIDATION','#FFD23F','#FFD23F',96)}${lab('lab2','ACETYL','CoA','#4CC9F0','#FF5CA8',96)}${lab('lab3','KREBS','CYCLE','#2EE6D6','#FF3EA5',96)}</g>
   <path d="M260,330 C480,250 1440,250 1660,330 L1640,400 C1400,360 520,360 280,400 Z" fill="#fff" ${OL(8)}/>${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${420+i*155},300 V385" stroke="${K}" stroke-width="5"/>`).join('')}`);
 const S_BLOOD=g('sBlood',img('sBlood_bg','blood')+`<g id="cellsBack"></g><g id="bubB"></g>`+g('vbW',vanSVG('vb'),'translate(960,820) scale(1.55)')+`<g id="cellsFront"></g>`);
-const S_ROAD=g('sRoad',img('sRoad_bg','road')+g('signW',lungSignSVG(),'translate(1600,250)')+`<g id="bubR"></g>`+g('vrW',vanSVG('vr'))+g('crW',co2SVG('cr')));
+const S_ROAD=g('sRoad',img('sRoad_bg','road')+g('signW',lungSignSVG(),'translate(1355,118) scale(.72)')+`<g id="bubR"></g>`+g('vrW',vanSVG('vr'))+g('crW',co2SVG('cr')));
 const S_OFF=g('sOff',img('sOff_bg','office')+g('w2W',lungWorkerSVG('w2'),'translate(1420,830)')+g('coW',co2SVG('co'))+g('w1W',lungWorkerSVG('w1')));
-const S_SUC=g('sSuc',img('sSuc_bg','suction')+`<g id="suLines"></g>`+g('csW',co2SVG('cs'))
+const S_SUC=g('sSuc',img('sSuc_bg','suction')+`<g id="suLines"></g><g id="csClip">`+g('csW',co2SVG('cs'))+`</g>`
   +g('s1W',lungWorkerSVG('s1'))+g('s2W',lungWorkerSVG('s2'))+`<g id="pressFx" opacity="0">${[0,45,90,135,180,225,270,315].map(d=>`<path d="M${(Math.cos(d*Math.PI/180)*44).toFixed(0)},${(Math.sin(d*Math.PI/180)*44).toFixed(0)} L${(Math.cos(d*Math.PI/180)*70).toFixed(0)},${(Math.sin(d*Math.PI/180)*70).toFixed(0)}" stroke="#fff" stroke-width="8" stroke-linecap="round"/>`).join('')}</g>`);
 // window heads in the vans
 const VH={vm:winHeads('vm'),vb:winHeads('vb'),vr:winHeads('vr')};
@@ -415,6 +415,7 @@ const OVER=`<g id="what" opacity="0"><path id="whatStar" fill="#4CC9F0" ${OL(10)
   <path d="M480,-10 H580 V-50 L680,20 L580,90 V50 H480 Z" fill="#FFE600" ${OL(9)}/></g>`;
 const ALL=S_ROOM+S_ROOMY+S_ROOMCU+S_SKIN+S_FLOOR+S_FAT+S_MUS+S_SPACE+S_BLOOD+S_ROAD+S_OFF+S_SUC;
 DEFS+=`<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="22"/></filter><clipPath id="spaceC"><ellipse cx="960" cy="600" rx="775" ry="375"/></clipPath>
+ <clipPath id="funnelIn" clipPathUnits="userSpaceOnUse"><rect x="-2000" y="600" width="6000" height="3000"/><ellipse cx="1272" cy="580" rx="84" ry="72"/></clipPath>
  <clipPath id="mouthIn" clipPathUnits="userSpaceOnUse"><rect x="-2000" y="-2000" width="6000" height="2553"/><ellipse cx="1500" cy="553" rx="140" ry="128"/></clipPath>`;
 svg.innerHTML=`<defs>${DEFS}</defs><g id="cam">${ALL}</g>${OVER}`;
 $('lfFootW').appendChild($('lf_foot'));   // the toe and ring sit in FRONT of Blood, so he can kneel behind the toe and kiss the ring
@@ -433,16 +434,16 @@ const SHOTS=[
  [E.strain,'sFat',C(1340,260,2.6),1],[E.cNavel,'sFat',C(1449,722,4.2),1],[E.cFA,'sFat',C(590,760,1.9)],[E.cShake,'sFat',C(595,790,2.8),1],[E.cWide2,'sFat',C(960,540,1)],
  [E.cBlood3,'sFat',C(680,700,2.6),1],[E.cDoor,'sFat',C(440,640,1.5)],
  [E.room2,'sRoom',C(960,540,1)],[E.room2b,'sRoom',C(900,420,1.5)],
- [E.mDoor,'sMus',C(600,640,1.45)],[E.mWide,'sMus',C(960,540,1)],[E.mCU,'sMus',C(1500,330,2),1],[E.faCU,'sMus',C(700,800,2.6),1],[E.mWide2,'sMus',C(1000,560,1)],
+ [E.mDoor,'sMus',C(720,640,1.45)],[E.mWide,'sMus',C(960,540,1)],[E.mCU,'sMus',C(1500,330,2),1],[E.faCU,'sMus',C(700,800,2.6),1],[E.mWide2,'sMus',C(1000,560,1)],
  [E.mChew,'sMus',C(1500,340,2),1],[E.mSpace,'sSpace',C(960,540,1)],[E.mCU2,'sMus',C(1500,340,2),1],[E.pop2,'sMus',C(1010,580,1.12)],[E.mHype,'sMus',C(1500,340,2),1],
  [E.h1,'sMus',C(1500,300,2.5),1],[E.h2,'sMus',C(1470,360,2.1),1],[E.h3,'sMus',C(1520,330,2.3),1],[E.mGroup,'sMus',C(760,760,1.7)],[E.h2oCU,'sMus',C(1010,760,2.8),1],
  [E.shake2,'sMus',C(945,790,2.8),1],[E.mWide3,'sMus',C(960,540,1)],
  [E.drive,'sBlood',C(960,540,1)],
  [E.road,'sRoad',C(960,540,1)],[E.winCU,'sRoad',C(520,650,2.4)],[E.hopOut,'sRoad',C(1100,600,1.15)],[E.h2oCU2,'sRoad',C(625,660,3.2)],[E.drvCU,'sRoad',C(850,650,3)],
- [E.h2oCU3,'sRoad',C(625,660,3.2)],[E.roadWide,'sRoad',C(960,540,1)],[E.sign,'sRoad',C(1600,250,3.6)],
- [E.office,'sOff',C(960,560,1.15)],[E.suction,'sSuc',C(930,540,1.35)],[E.laughCam,'sSuc',C(560,640,1.9)],
+ [E.h2oCU3,'sRoad',C(625,660,3.2)],[E.roadWide,'sRoad',C(960,540,1)],[E.sign,'sRoad',C(1355,150,3.4)],
+ [E.office,'sOff',C(960,560,1.15)],[E.suction,'sSuc',C(930,620,1.2)],[E.laughCam,'sSuc',C(590,820,2.3)],
  [E.exCU,'sRoomCU',C(960,540,1)],[E.co2CU,'sRoomCU',C(960,540,1)],[E.exCU2,'sRoomCU',C(960,540,1)],[E.skin,'sSkin',C(960,540,1)],[E.fall,'sRoomCU',C(960,540,1)],
- [E.floor,'sFloor',C(960,880,2)]];
+ [E.floor,'sFloor',C(960,790,1.4)]];
 function shotAt(T){let s=SHOTS[0];for(const x of SHOTS)if(T>=x[0])s=x;return s;}
 const BLURNAME={sRoom:'room',sFat:'fat',sMus:'muscle',sRoad:'road'};
 const pl=(id,x,y,sx=1,sy=sx,r=0)=>{const e=$(id);if(e)e.setAttribute('transform',`translate(${x.toFixed(1)},${y.toFixed(1)}) rotate(${r.toFixed(1)}) scale(${sx.toFixed(3)},${sy.toFixed(3)})`);};
@@ -523,16 +524,18 @@ function rFat(T){
   if(T>=E.cFA){bx=BLX;mir=-1;opt={talk:bT,dx:.5,dy:.4,lid:.05,mood:.4,arms:'down'};if(T>=E.cShake&&T<E.cWide2)opt={...opt,arms:'shake',shx:(BLX-595)/bs,dy:.6};
     if(T<LAND+.15)opt={...opt,dx:.4,dy:-.6+P(T,E.cFA,LAND)*1.4,mood:-.1};
     if(T>=E.cBlood3){opt={...opt,arms:'wave',dx:-.4,dy:-.9,mood:.8};mir=1;}
-    if(T>=E.cDoor){const wk=P(T,E.doorOpen,E.exit+.6);bx=lerp(BLX,170,eio(wk));mir=-1;opt={...opt,arms:'down',walk:1,dx:.9,dy:0};}}
-  pl('blW',bx,905,bs*mir,bs);poseBlood('bl',T,opt);vis('blW',!(T>=E.exit+.6));
+    if(T>=E.cDoor){const wk=P(T,E.doorOpen,E.exit+.6);bx=lerp(BLX,345,eio(wk));mir=-1;opt={...opt,arms:'down',walk:1,dx:.9,dy:0};}}
+  const bIn=P(T,E.exit+.45,E.exit+.75);pl('blW',bx,905-bIn*18,bs*mir*(1-bIn*.25),bs*(1-bIn*.25));$('blW').setAttribute('opacity',(1-bIn).toFixed(2));poseBlood('bl',T,opt);vis('blW',!(T>=E.exit+.75));
   // the orb drops into the wide shot and splats, then forms Fatty Acid
   const fo=T>=E.cFA&&T<LAND;show('faOrb',fo?1:0);if(fo){const q=P(T,E.cFA,LAND);pl('faOrb',FAX,lerp(430,862,q*q),1.05,1.05*(1+q*.15));}
-  const faOn=T>=LAND&&T<E.exit+.7;vis('faW',faOn);
+  const faOn=T>=LAND&&T<E.exit+.85;vis('faW',faOn);
   if(faOn){let fx=FAX,sx=1,sy=1;const form=P(T,FORM,FORM+.4);if(T<FORM){const sp=eob(P(T,LAND,LAND+.12));sx=lerp(.6,1.55,sp);sy=lerp(.6,.2,sp);}else{sx=lerp(1.55,1,eob(form));sy=lerp(.2,1,eob(form));}
-    if(T>=E.cDoor){const wk=P(T,E.doorOpen,E.exit+.6);fx=lerp(FAX,200,eio(wk));sy*=1+Math.abs(Math.sin(T*10))*.06;}
-    pl('faW',fx,905,.9,.9);poseFA('fa',T,{talk:speak('fa',T),dx:.6,dy:-.1,sx,sy,arm:T>=E.cShake&&T<E.cWide2?'shake':null,shx:(595-FAX)/.9,blink:T<FORM+.3?1:null});}
-  // the door closes behind them
-  const dk=P(T,E.slam-.25,E.slam);$('fatDoor').innerHTML=T>=E.exit+.5?`<path transform="translate(110,0) scale(${eo(dk).toFixed(3)},1) translate(-110,0)" d="M110,800 L110,430 C110,360 160,320 210,320 C260,320 310,360 310,430 L310,800 Z" fill="#6a3e1e" ${OL(7)}/>`:'';}
+    if(T>=E.cDoor){const wk=P(T,E.doorOpen,E.exit+.6);fx=lerp(FAX,345,eio(wk));sy*=1+Math.abs(Math.sin(T*10))*.06;}
+    const fIn=P(T,E.exit+.55,E.exit+.85);pl('faW',fx,905-fIn*16,.9*(1-fIn*.25),.9*(1-fIn*.25));$('faW').setAttribute('opacity',(1-fIn).toFixed(2));poseFA('fa',T,{talk:speak('fa',T),dx:.6,dy:-.1,sx,sy,arm:T>=E.cShake&&T<E.cWide2?'shake':null,shx:(595-FAX)/.9,blink:T<FORM+.3?1:null});}
+  // the plate's door swings open (dark doorway + the leaf turned toward us), both go in, it shuts at the slam
+  const dOpen=eo(P(T,E.doorOpen-.2,E.doorOpen+.1))*(1-eo(P(T,E.slam-.18,E.slam)));
+  $('fatDoor').innerHTML=dOpen>.01?`<path d="M256,906 L254,420 Q256,406 270,406 L420,410 Q440,412 440,450 L440,902 Z" fill="#2a1406" opacity="${Math.min(1,dOpen*1.5).toFixed(2)}"/>
+    <path d="M440,904 L440,414 L${(440+86*dOpen).toFixed(0)},${(414-34*dOpen).toFixed(0)} L${(440+86*dOpen).toFixed(0)},${(904+52*dOpen).toFixed(0)} Z" fill="#f0d29a" stroke="#8a5a22" stroke-width="5" stroke-linejoin="round"/>`:'';}
 // ----- the muscle -----
 const HUD=[[0,1,'#E63946'],[E.b4,4,'#9EB25D'],[E.b7,7,'#9EB25D'],[E.b54,54,'#38E54D']];
 const MOUTH=[1500,553],VAN_DOOR=318;
@@ -547,16 +550,15 @@ function rMus(T){const mT=speak('mus',T);let st='tired',gape=0,pump=0;
   if(T>=E.mHype){st='hyped';pump=T>=E.h2&&T<E.mGroup?Math.abs(Math.sin(T*5)):0;}
   poseMuscle('mu',T,{state:st,talk:mT,gape,pump});
   // the porthole door swings open; Fatty Acid and Blood come in TOGETHER
-  const dOpen=eo(P(T,E.mDoor+.02,E.mDoor+.3))*(1-eo(P(T,E.faIn+2.0,E.faIn+2.3)));$('musLeaf').setAttribute('transform',`translate(92,0) scale(${(1-dOpen*.9).toFixed(3)},1) translate(-92,0)`);show('musGlow',dOpen*.3);
   const faOn=T>=E.faIn&&T<E.gulp+.25;vis('fmW',faOn);$('fmClip').setAttribute('clip-path',T>=E.jump+.3?'url(#mouthIn)':'');
-  if(faOn){let x,y,s,sx=1,sy=1;const hk=eo(P(T,E.faIn,E.faIn+.9));x=lerp(210,700,hk);y=lerp(800,905,hk)-Math.sin(hk*Math.PI)*110;s=lerp(.62,.9,hk);
+  if(faOn){let x,y,s,sx=1,sy=1;const hk=eo(P(T,E.faIn,E.faIn+.9));x=lerp(730,700,hk);y=lerp(878,905,hk)-Math.sin(hk*Math.PI)*130;s=lerp(.45,.9,hk);
     if(T>=E.squash&&T<E.jump){const q=P(T,E.squash,E.jump);sx=1+q*.3;sy=1-q*.35;}
     if(T>=E.jump){const j=P(T,E.jump,E.gulp),k=eio(j);x=lerp(700,MOUTH[0],k);y=lerp(905,MOUTH[1]+50,j)-Math.sin(j*Math.PI)*400;s=lerp(.9,.55,j);sx=.88;sy=1.15;
       if(T>=E.gulp){const d=P(T,E.gulp,E.gulp+.22);x=MOUTH[0];y=MOUTH[1]+50+d*170;s=.55*(1-d*.3);}}
     pl('fmW',x,y,s,s,T>=E.jump?Math.sin(P(T,E.jump,E.gulp)*Math.PI)*-25:0);poseFA('fm',T,{talk:speak('fa',T),dx:T>=E.jump?.6:(T>=E.mWide?.8:.4),dy:T>=E.jump?.4:-.2,sx,sy,mood:T>=E.jump?1:.6});}
   // Blood walks in right behind Fatty Acid, stays, then boards the van first (he drives)
   const bIn=E.faIn+.3,bOn=T>=bIn&&!(T>=BOARD.bm[1]+.2);vis('bmW',bOn);
-  if(bOn){const k=P(T,bIn,bIn+1.3);let bx=lerp(210,520,eio(k)),by=lerp(800,905,eio(k)),sc=lerp(.55,.72,eio(k)),op=1;let opt={talk:speak('blood',T),dx:.8,dy:-.3,arms:'down',walk:k>0&&k<1?1:0};
+  if(bOn){const k=P(T,bIn,bIn+1.3);let bx=lerp(690,520,eio(k)),by=lerp(878,905,eio(k)),sc=lerp(.4,.72,eio(k)),op=1;let opt={talk:speak('blood',T),dx:.8,dy:-.3,arms:'down',walk:k>0&&k<1?1:0};
     if(T>=E.mWide2&&T<E.mChew)opt={...opt,dx:.9,dy:-.5,mood:-.2,arms:T>=E.jump&&T<E.gulp+.4?'plead':'down'};
     if(T>=E.pop2&&T<E.mGroup)opt={...opt,dx:.9,dy:-.2,mood:.6};
     if(T>=BOARD.bm[0]){const w=walkBoard('bm',T,520,.72);bx=w.x;by=w.y;sc=w.s;op=w.op;opt={...opt,walk:w.walking?1:0,dx:-.9,arms:'down'};}
@@ -601,27 +603,28 @@ function rRoad(T){let vx=640,sp=0,rot=0;if(T<E.arrive){const k=eo(P(T,E.road,E.a
   if(cOn){const DX=vx-15,a=P(T,E.hopOut-.05,E.hop),h=P(T,E.hop,E.hop+.45),w=P(T,E.walk2,E.walk2+2.2);let x,y,sc;
     if(T<E.hop){x=DX;y=lerp(890,866,eo(a));sc=.7;}                                    // steps into the open side doorway
     else if(w<=0){x=lerp(DX,DX+110,h);y=lerp(866,905,h)-Math.sin(h*Math.PI)*90;sc=lerp(.7,.78,h);} // hops down to the road
-    else{x=lerp(DX+110,1590,w);y=lerp(905,830,w);sc=lerp(.78,.55,w);}                // walks into the tunnel
+    else{const e=eio(w);x=lerp(DX+110,1355,e);y=lerp(905,512,e);sc=lerp(.78,.3,e);}   // walks up the road into the tunnel
     pl('crW',x,y,sc,sc);poseCO2('cr',T,{talk:speak('co2',T),walk:w>0&&w<1?1:0,dx:w>0?.8:(T<E.hop?.6:-.6),dy:0,wave:T>=ST['26_co2']+2.6&&w===0&&T>=E.hop+.45});
     $('crW').setAttribute('opacity',(1-P(T,E.walk2+1.9,E.walk2+2.3)).toFixed(2));}}
 // ----- the lungs -----
 function rOff(T){const w=P(T,E.escort,E.suction);pl('w1W',lerp(760,1100,w),830);pl('coW',lerp(930,1260,w),830,.8,.8);
   poseLW('w1',T,{talk:speak('lw',T),hug:1,walk:w>0&&w<1?1:0,dx:.7,dy:.2});poseCO2('co',T,{talk:speak('co2',T),walk:w>0&&w<1?1:0,dx:-.6,dy:-.2,lid:.4});poseLW('w2',T,{dx:-.6,dy:.1});}
+const PLAT=[1275,760],FUN=[1272,578],CS=.48,LW=.55;
 function rSuc(T){const a=P(T,E.suction,E.onPlat-.4),hp=P(T,E.onPlat-.4,E.onPlat),back=P(T,E.onPlat,E.onPlat+1.0);
-  let cx=lerp(520,1150,a),cy=850;if(hp>0){cx=lerp(1150,1320,hp);cy=lerp(850,832,hp)-Math.sin(hp*Math.PI)*110;}
-  const sk=P(T,E.suck,E.suck+.85),pre=P(T,E.button+.04,E.suck);let sx=.8,sy=.8,op=1,rot=0;
-  if(pre>0&&sk<=0){sx=.8*(1+pre*.12);sy=.8*(1-pre*.12);}                       // a tiny squash: the pull starts
-  if(sk>0){const e=sk*sk;cy=lerp(832,236,e);cx=1320+Math.sin(T*40)*12*(1-sk);sx=.8*(1-sk*.55);sy=.8*(1+sk*.8);rot=Math.sin(T*28)*10*(1-sk);op=1-P(T,E.suck+.68,E.suck+.85);}
-  vis('csW',op>.01);pl('csW',cx,cy,sx*1.25,sy*1.25,rot);$('csW').setAttribute('opacity',op.toFixed(2));
+  let cx=lerp(560,1080,a),cy=930,sc=CS*1.1;if(hp>0){cx=lerp(1080,PLAT[0],hp);cy=lerp(930,PLAT[1],hp)-Math.sin(hp*Math.PI)*110;sc=lerp(CS*1.1,CS,hp);}else if(T>=E.onPlat){cx=PLAT[0];cy=PLAT[1];sc=CS;}
+  const sk=P(T,E.suck,E.suck+.85),pre=P(T,E.button+.04,E.suck);let sx=sc,sy=sc,op=1,rot=0;
+  if(pre>0&&sk<=0){sx=sc*(1+pre*.12);sy=sc*(1-pre*.12);}
+  if(sk>0){const e=sk*sk;cy=lerp(PLAT[1],FUN[1]-40,e);cx=FUN[0]+Math.sin(T*40)*8*(1-sk);sx=sc*(1-sk*.45);sy=sc*(1+sk*.7);rot=Math.sin(T*28)*10*(1-sk);op=1-P(T,E.suck+.75,E.suck+.85);}
+  $('csClip').setAttribute('clip-path',sk>0?'url(#funnelIn)':'');
+  vis('csW',op>.01);pl('csW',cx,cy,sx,sy,rot);$('csW').setAttribute('opacity',op.toFixed(2));
   poseCO2('cs',T,{talk:speak('co2',T),walk:a>0&&a<1?1:0,closed:T>=E.count&&T<E.button+.05,dx:-.5,dy:sk>0?-.9:0,lid:sk>0?0:.4,mood:sk>0?-1:.2});
-  const sl=T>=E.button+.08&&sk<1;$('suLines').innerHTML=sl?Array.from({length:9},(_,i)=>{const x=1200+i*30,y=(920-((T*1100+i*97)%640));return `<path d="M${x},${y.toFixed(0)} v${90+(i%3)*30}" stroke="#fff" stroke-width="${6+(i%2)*3}" stroke-linecap="round" opacity=".75"/>`;}).join('')
-    +`<ellipse cx="1320" cy="${(cy-60).toFixed(0)}" rx="${(110-sk*40).toFixed(0)}" ry="26" fill="none" stroke="#fff" stroke-width="6" opacity=".55" stroke-dasharray="40 30" transform="rotate(${(T*400%360).toFixed(0)},1320,${(cy-60).toFixed(0)})"/>`:'';
+  const sl=T>=E.button+.08&&sk<1;$('suLines').innerHTML=sl?Array.from({length:7},(_,i)=>{const x=FUN[0]-70+i*23,y=(PLAT[1]-((T*700+i*67)%200));return `<path d="M${x},${y.toFixed(0)} v${40+(i%3)*14}" stroke="#fff" stroke-width="${4+(i%2)*2}" stroke-linecap="round" opacity=".8"/>`;}).join(''):'';
   // the workers: one walks CO2 over and comes back; then they huddle, the second holds the remote and presses the red button
-  const huddle=T>=120.0,w1x=T<E.onPlat?cx-220:lerp(980,470,eio(back));pl('s1W',huddle?470:w1x,860,1.3,1.3);pl('s2W',640,860,1.3,1.3);
+  const huddle=T>=120.0,w1x=T<E.onPlat?cx-170:lerp(980,520,eio(back));pl('s1W',huddle?520:w1x,935,LW,LW);pl('s2W',640,935,LW,LW);
   const laugh=T>=ST['34_lw']-.1,press=T>=E.button&&T<E.button+.28?1:0;
   poseLW('s1',T,{talk:speak('lw',T),walk:(a>0&&a<1)||(back>0&&back<1)?1:0,dx:huddle?.9:.7,dy:huddle?.2:0,hug:T<E.onPlat||huddle?1:0,laugh:laugh?1:0});
   poseLW('s2',T,{dx:huddle?(T>=E.button?.9:.2):.6,dy:huddle&&T<E.button?.8:-.1,laugh:laugh?1:0,remote:huddle,press});
-  const pk=P(T,E.button,E.button+.3);show('pressFx',T>=E.button&&pk<1?1-pk:0);$('pressFx').setAttribute('transform',`translate(640,${(860-1.3*130).toFixed(0)}) scale(${(.7+pk*.8).toFixed(2)})`);}
+  const pk=P(T,E.button,E.button+.3);show('pressFx',T>=E.button&&pk<1?1-pk:0);$('pressFx').setAttribute('transform',`translate(640,${(935-LW*130).toFixed(0)}) scale(${((.7+pk*.8)*LW).toFixed(2)})`);}
 // ---------------- overlays ----------------
 function starPath(n,R,r,cx,cy,jit=0,T=0){let d='';for(let i=0;i<n*2;i++){const a=i/(n*2)*Math.PI*2,rr=(i%2?r:R)*(1+jit*Math.sin(i*7.3+T*30)*.06);d+=`${i?'L':'M'}${(cx+Math.cos(a)*rr*1.45).toFixed(0)},${(cy+Math.sin(a)*rr).toFixed(0)}`;}return d+'Z';}
 function overlays(T,sh){const wOn=T>=E.what&&T<E.wide1;show('what',wOn?1:0);

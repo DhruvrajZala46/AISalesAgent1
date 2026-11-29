@@ -51,3 +51,17 @@ When all 8 have finished, tell me "all 8 done" and close the tab you opened.
 | 6 | Lung office | `office.png` |
 | 7 | Suction room | `suction.png` |
 | 8 | Floor close-up | `floor.png` (splash shot) |
+
+## Used in v2 (29 Nov 2026): the user generated 13 images in Higgsfield (Seedream 4.5 / 5.0 lite, Unlimited)
+Pulled with `show_generations` (full res 5120x2880). `use_plate.py <name> <image>` makes `plates/<name>.png` (3840x2160) and the blur.
+| Plate | Higgsfield generation | Why this one |
+|---|---|---|
+| room (+ roomY tinted in code) | 088846fa (hf_20261129_193148) | Wide floor for the bike; the other take had almost no floor |
+| fat | 274a32f2 (hf_20261129_193500) | Door low on the left where Blood starts and exits; open centre for Lord Fat |
+| muscle | 0fb174aa (hf_20261129_193416) | Richest fibres; the dark organic doorway is the way in (no code door); purple corridor behind the Muscle |
+| blood | 477d9c52 (hf_20261129_193448) | The only bloodstream take; its tiny distant van is hidden behind ours |
+| road | 58f953af (hf_20261129_193434) | Tunnel right, vent left; a stray van the model drew was inpainted out |
+| office | d46ff885 (hf_20261129_193511) | Two desks with computers and the pipe, as asked |
+| suction | 28fa3564 (hf_20261129_193520) | Funnel above a stone platform, with clay lungs on the wall |
+| floor | 493a189b (hf_20261129_193529) | Wood floor meeting the baseboard and blue wall, blurred |
+Not used: 72415303 (room), 2a48ffd3 (fat), a73cc9b2, 05d7ddd5, 26284628 (muscle).

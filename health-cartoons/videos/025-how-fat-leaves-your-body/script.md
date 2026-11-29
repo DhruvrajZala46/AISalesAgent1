@@ -1,6 +1,6 @@
 # 025 - Where Does Fat Go When You Burn It? (16:9, 148.5 s)
 
-Status (29 Nov 2026): built and checked; waiting for the user's verdict.
+Status (29 Nov 2026): **v2** (after the user's audit of v1): voices recast, every audited beat re-staged, Higgsfield backgrounds. See LEARNINGS rows 35-36.
 
 **Reference:** the user's mp4 "How Fat Actually Leaves Your Body" (854x480, 24 fps, 148.5 s, -8.3 LUFS). It is a 2D/3D comedy explainer
 with no burned-in captions.
@@ -27,18 +27,28 @@ with no burned-in captions.
 - About 84% of the fat's mass is breathed out as CO2. The rest leaves as water through urine, sweat, breath and other fluids
   (Meerman & Brown, BMJ 2014).
 
-## Cast (eleven_v4 library voices with a light Latin-American accent in English; flow FqOzKAtyPfxAHULaM95c, 2 takes per line)
+## Cast v2 (eleven_v4, one light Latin-American comedic tone; flow qzswI3gpcVBx7BW3RTUE, 2 takes per line; `voices.txt`)
 | Role | Voice | Voice ID | Pitch shift |
 |---|---|---|---|
-| Narrator, exerciser | Ivan | IP2syKL31S2JthzSSfZH | 0 |
-| Blood | GEORGE - perpetually exasperated | O9Nfm6ANLL7Jj3qDdBKR | 0 |
+| Narrator, exerciser | Pedro - Warm & Charismatic Latin Voice | Dn7kHvEWEQXbRGLGqWJV | 0 |
+| Blood | Ivan | IP2syKL31S2JthzSSfZH | +2.5 st |
 | Lord Belly Fat | Paul Urbina #3 | r2goToszgNLUzvFARGqy | -1.5 st |
 | Fatty Acid | Andres - Relaxed & Friendly | CR5fqDWc0nqGXKY6jm0K | +2.5 st |
 | Muscle | Pablo Marshal | OhisAd2u8Q6qSA4xXAAT | 0 |
 | CO2 | Leon - calm warm soothing | 9I8OM7BKDhhx93fHDyDo | 0 |
-| H2O | Carolina - friendly and confident | c2ylF7ASjpIgP0pJz4RK | +1 st |
-| Lung workers | Luis Carlos - Northern Mexican Accent | 5sPGxVw5vqj7a08c5Xbw | +3 st |
-| "WHAAAT?!" | Ivan + George + Paul layered | - | - |
+| H2O | Voz Denisse | JLjbyFxQ9y50fnjDTvoD | 0 |
+| Lung workers | Luis Carlos - Northern Mexican Accent | 5sPGxVw5vqj7a08c5Xbw | +0.5 st |
+| "WHAAAT?!" | Pedro + Ivan + Paul layered | - | - |
+
+## v2 staging fixes (each one checked next to the reference frame at the same second)
+- 0:08 the dive lands on the belly button. 0:34 Blood kneels behind the raised toe, holds the ring with both hands and kisses the gem (hearts, MWAH).
+- 0:38 the navel strains and pops the orb, which flies at the camera, drops into the next shot and splats into Fatty Acid. 0:42 hands meet in the middle.
+- 0:53 Fatty Acid and Blood come out of the muscle room's organic doorway together. 1:06 Fatty Acid arcs into the open mouth (clipped by the lips), the cheeks bulge.
+- 1:10 labels sit clear of the tongue. 1:12 the Muscle puffs its cheeks and spits CO2 and H2O out of its mouth. No yellow zigzag bar. 1:23 hands meet.
+- 1:24 the van is empty until each one boards by the sliding side door; then their window head appears (no clones).
+- 1:36 CO2 steps out of the side door and walks up the road into the tunnel. 2:00 the lung workers have arms; one holds a grey remote and presses the red button; CO2 is pulled up into the funnel.
+- 2:18 a readable shoulder, arm, elbow and hand on the handlebar; the drop slides down and drips off the elbow; 2:23 a crown splash and a smiling puddle.
+- Every shot has a slow camera push and drift, so fewer frames are frozen.
 
 Takes are picked by whisper accuracy, then pitch range (`takes/scores.json`). Each line is placed at the reference's start time, or
 right after the previous line if that one runs long, and is sped up by at most 25% to fit its slot (`prep_voice.py`, `voice_proc.json`).

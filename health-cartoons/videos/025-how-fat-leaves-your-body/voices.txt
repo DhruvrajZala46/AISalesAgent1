@@ -1,10 +1,12 @@
-flow FqOzKAtyPfxAHULaM95c (eleven_v4), 2 takes per line (picked by whisper + pitch range)
-nar, ex=Ivan IP2syKL31S2JthzSSfZH
-blood=GEORGE - perpetually exasperated O9Nfm6ANLL7Jj3qDdBKR
-fat=Paul Urbina #3 r2goToszgNLUzvFARGqy
-fa=Andres - Relaxed & Friendly CR5fqDWc0nqGXKY6jm0K
+v2 (29 Nov 2026): flow qzswI3gpcVBx7BW3RTUE (eleven_v4), 2 takes per line, picked by whisper (scored by key) then pitch range.
+One light Latin-American comedic tone for the whole cast; no British accent on Blood.
+nar, ex=Pedro - Warm & Charismatic Latin Voice Dn7kHvEWEQXbRGLGqWJV
+blood=Ivan IP2syKL31S2JthzSSfZH (+2.5 st)
+fat=Paul Urbina #3 r2goToszgNLUzvFARGqy (-1.5 st)
+fa=Andres - Relaxed & Friendly CR5fqDWc0nqGXKY6jm0K (+2.5 st)
 mus=Pablo Marshal OhisAd2u8Q6qSA4xXAAT
 co2=Leon - calm warm soothing 9I8OM7BKDhhx93fHDyDo
-h2o=Carolina - friendly and confident c2ylF7ASjpIgP0pJz4RK
-lw=Luis Carlos - Northern Mexican Accent 5sPGxVw5vqj7a08c5Xbw
-grp=Ivan + GEORGE + Paul layered
+h2o=Voz Denisse JLjbyFxQ9y50fnjDTvoD
+lw=Luis Carlos - Northern Mexican Accent 5sPGxVw5vqj7a08c5Xbw (+0.5 st)
+grp=Pedro + Ivan (+2.5 st) + Paul (-1.5 st) layered
+v1 cast (rejected): nar Ivan, Blood GEORGE O9Nfm6ANLL7Jj3qDdBKR, H2O Carolina c2ylF7ASjpIgP0pJz4RK, lw +3 st.
