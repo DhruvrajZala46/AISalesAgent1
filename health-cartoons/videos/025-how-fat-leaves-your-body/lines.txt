@@ -1,0 +1,41 @@
+01_nar|Here's something wild: when you exercise, the fat you burn actually leaves your body as gas and water!
+02_grp|WHAAAT?!
+03_nar|Let me show you how it goes.
+04_blood|Your Majesty, Lord Belly Fat... the brain sent me here with a huge request.
+05_fat|Don't tell me. You're out of sugar again, and now you want a little piece of my energy.
+06_blood|Exactly, Your Majesty. The muscle is almost out of power.
+07_fat|Then show me some respect. Kiss my toe ring... and you'll get what you came for.
+08_blood|Ugh... the things I have to do just to help this guy lose weight.
+09_blood|Mwah!
+10_fat|Mmm. Very well. Hnnnngh!
+11_fa|Yo, yo, yo! What's up, Blood?
+12_fa|Fatty Acid. Good to meet ya!
+13_fa|Nothing left for me here. Let's roll when you're ready.
+14_blood|Thank you so much, Lord Fat! See you next time!
+15_fa|Hey hey! It's me!
+16_fa|I made it! Blood got me here as fast as he could.
+17_mus|Finally! I'm down to one percent battery!
+18_fa|Okay, say "aah" then!
+19_mus|Whoa! Yes! Now I can keep on pumping!
+20_co2|Hey there. I'm CO2, nice to meet you.
+21_h2o|I'm H2O, but my friends call me Water!
+22_co2|Water it is. Cool.
+23_blood|Okay team, let's move, we've still got a long way to go!
+24_blood|First stop: the lungs!
+25_blood|Okay CO2, this is where you get off.
+26_co2|Huh, that was a quick trip... but that's fine. Take care, guys!
+27_h2o|And where are you dropping me off?
+28_blood|How do you want to leave? Pee, sweat, or... surprise?
+29_h2o|Hmm... surprise me! I wanna see what happens!
+30_blood|Okay... surprise it is!
+31_lw|Come on in, right this way. Don't be scared.
+32_lw|Just stand on that platform and count to five.
+33_co2|Okay... here goes. One... two...
+33y_co2|Whoa-aaaaaah!
+34_lw|Hahaha! Works every time!
+35x_ex|Hah... hah... hah... Phewwww.
+35_co2|Whoa! I'm out! I'm free!
+36_co2|Next stop: photosynthesis! See ya, amigo!
+37_ex|Ahh, that feels good... there goes a little of my fat.
+38_h2o|Hey! I'm free too!
+39_h2o|Wheee! Subscribe for more!

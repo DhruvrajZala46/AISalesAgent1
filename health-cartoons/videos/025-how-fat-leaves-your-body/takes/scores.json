@@ -1,0 +1,494 @@
+{
+ "takes/01_nara.mp3": {
+  "wer": 0.0,
+  "range": 24.9,
+  "dur": 6.8,
+  "txt": "Here's something wild. When you exercise, the fat you burn actually leaves your body as gas and water."
+ },
+ "takes/01_narb.mp3": {
+  "wer": 0.0,
+  "range": 26.3,
+  "dur": 6.96,
+  "txt": "Here's something wild. When you exercise, the fat you burn actually leaves your body as gas and water."
+ },
+ "takes/02_grpa.mp3": {
+  "wer": 1.0,
+  "range": 34.1,
+  "dur": 1.34,
+  "txt": "What?"
+ },
+ "takes/02_grpb.mp3": {
+  "wer": 1.0,
+  "range": 34.1,
+  "dur": 1.34,
+  "txt": "What?"
+ },
+ "takes/03_nara.mp3": {
+  "wer": 0.0,
+  "range": 26.6,
+  "dur": 2.08,
+  "txt": "Let me show you how it goes"
+ },
+ "takes/03_narb.mp3": {
+  "wer": 0.0,
+  "range": 26.1,
+  "dur": 2.08,
+  "txt": "Let me show you how it goes."
+ },
+ "takes/04_blooda.mp3": {
+  "wer": 0.14,
+  "range": 21.8,
+  "dur": 5.76,
+  "txt": "Your Majesty, Lord Belifat, the brain sent me here with a huge request."
+ },
+ "takes/04_bloodb.mp3": {
+  "wer": 0.14,
+  "range": 17.7,
+  "dur": 5.92,
+  "txt": "Your Majesty, Lord Belifat, the brain sent me here with a huge request."
+ },
+ "takes/05_fata.mp3": {
+  "wer": 0.0,
+  "range": 24.3,
+  "dur": 6.72,
+  "txt": "Don't tell me you're out of sugar again, and now you want a little piece of my energy"
+ },
+ "takes/05_fatb.mp3": {
+  "wer": 0.0,
+  "range": 32.3,
+  "dur": 6.64,
+  "txt": "Don't tell me you're out of sugar again, and now you want a little piece of my energy"
+ },
+ "takes/06_blooda.mp3": {
+  "wer": 0.0,
+  "range": 27.3,
+  "dur": 4.4,
+  "txt": "Exactly, Your Majesty. The muscle is almost out of power."
+ },
+ "takes/06_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 12.5,
+  "dur": 4.48,
+  "txt": "Exactly, Your Majesty. The muscle is almost out of power."
+ },
+ "takes/07_fata.mp3": {
+  "wer": 0.0,
+  "range": 33.6,
+  "dur": 6.16,
+  "txt": "Then show me some respect, kiss my toe ring, and you'll get what you came for."
+ },
+ "takes/07_fatb.mp3": {
+  "wer": 0.0,
+  "range": 32.6,
+  "dur": 6.32,
+  "txt": "Then show me some respect, kiss my toe ring, and you'll get what you came for."
+ },
+ "takes/08_blooda.mp3": {
+  "wer": 0.0,
+  "range": 38.6,
+  "dur": 4.72,
+  "txt": "Ugh, the things I have to do just to help this guy lose weight."
+ },
+ "takes/08_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 41.4,
+  "dur": 5.2,
+  "txt": "Ugh, the things I have to do just to help this guy lose weight."
+ },
+ "takes/09_blooda.mp3": {
+  "wer": 1.0,
+  "range": 14.9,
+  "dur": 2.0,
+  "txt": "Mwah! Mwah!"
+ },
+ "takes/09_bloodb.mp3": {
+  "wer": 1.0,
+  "range": 13.7,
+  "dur": 1.92,
+  "txt": "Mwah! Mwah!"
+ },
+ "takes/10_fata.mp3": {
+  "wer": 0.5,
+  "range": 26.9,
+  "dur": 4.32,
+  "txt": "Hmm, very well."
+ },
+ "takes/10_fatb.mp3": {
+  "wer": 0.5,
+  "range": 30.8,
+  "dur": 4.08,
+  "txt": "Hmm, very well. Ugh!"
+ },
+ "takes/11_faa.mp3": {
+  "wer": 0.0,
+  "range": 29.9,
+  "dur": 2.64,
+  "txt": "Yo, yo, yo! What's up, blood?"
+ },
+ "takes/11_fab.mp3": {
+  "wer": 0.17,
+  "range": 30.2,
+  "dur": 2.72,
+  "txt": "Yo, yo, yo! What's up, Blyat?"
+ },
+ "takes/12_faa.mp3": {
+  "wer": 0.0,
+  "range": 30.7,
+  "dur": 2.24,
+  "txt": "Fatty Acid! Good to meet ya!"
+ },
+ "takes/12_fab.mp3": {
+  "wer": 0.0,
+  "range": 40.2,
+  "dur": 2.24,
+  "txt": "Fatty Acid! Good to meet ya!"
+ },
+ "takes/13_faa.mp3": {
+  "wer": 0.0,
+  "range": 12.0,
+  "dur": 3.36,
+  "txt": "Nothing left for me here. Let's roll when you're ready."
+ },
+ "takes/13_fab.mp3": {
+  "wer": 0.0,
+  "range": 9.8,
+  "dur": 3.36,
+  "txt": "Nothing left for me here. Let's roll when you're ready."
+ },
+ "takes/14_blooda.mp3": {
+  "wer": 0.0,
+  "range": 16.3,
+  "dur": 3.84,
+  "txt": "Thank you so much, Lord Fat! See you next time!"
+ },
+ "takes/14_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 23.6,
+  "dur": 3.68,
+  "txt": "Thank you so much, Lord Fat! See you next time!"
+ },
+ "takes/15_faa.mp3": {
+  "wer": 0.25,
+  "range": 21.7,
+  "dur": 2.0,
+  "txt": "Hey! It's me!"
+ },
+ "takes/15_fab.mp3": {
+  "wer": 0.25,
+  "range": 25.6,
+  "dur": 2.0,
+  "txt": "Hey! It's me!"
+ },
+ "takes/16_faa.mp3": {
+  "wer": 0.0,
+  "range": 27.0,
+  "dur": 3.76,
+  "txt": "I made it! Blood got me here as fast as he could."
+ },
+ "takes/16_fab.mp3": {
+  "wer": 0.0,
+  "range": 20.3,
+  "dur": 3.76,
+  "txt": "I made it! Blood got me here as fast as he could."
+ },
+ "takes/17_musa.mp3": {
+  "wer": 0.29,
+  "range": 12.8,
+  "dur": 3.76,
+  "txt": "Finally, I'm down to 1% battery!"
+ },
+ "takes/17_musb.mp3": {
+  "wer": 0.29,
+  "range": 13.3,
+  "dur": 3.84,
+  "txt": "Finally, I'm down to 1% battery!"
+ },
+ "takes/18_faa.mp3": {
+  "wer": 0.25,
+  "range": 30.9,
+  "dur": 2.4,
+  "txt": "Okay, say, ah, then"
+ },
+ "takes/18_fab.mp3": {
+  "wer": 0.25,
+  "range": 26.8,
+  "dur": 2.4,
+  "txt": "Okay, say ah then!"
+ },
+ "takes/19_musa.mp3": {
+  "wer": 0.0,
+  "range": 18.4,
+  "dur": 4.16,
+  "txt": "Whoa! Yes! Now I can keep on pumping!"
+ },
+ "takes/19_musb.mp3": {
+  "wer": 0.0,
+  "range": 16.5,
+  "dur": 4.08,
+  "txt": "Whoa! Yes! Now I can keep on pumping!"
+ },
+ "takes/20_co2a.mp3": {
+  "wer": 0.0,
+  "range": 40.6,
+  "dur": 3.6,
+  "txt": "Hey there, I'm CO2. Nice to meet you."
+ },
+ "takes/20_co2b.mp3": {
+  "wer": 0.0,
+  "range": 18.6,
+  "dur": 3.6,
+  "txt": "Hey there, I'm CO2. Nice to meet you."
+ },
+ "takes/21_h2oa.mp3": {
+  "wer": 0.0,
+  "range": 21.7,
+  "dur": 3.36,
+  "txt": "I'm H2O, but my friends call me water."
+ },
+ "takes/21_h2ob.mp3": {
+  "wer": 0.0,
+  "range": 17.8,
+  "dur": 3.28,
+  "txt": "I'm H2O, but my friends call me water."
+ },
+ "takes/22_co2a.mp3": {
+  "wer": 0.0,
+  "range": 21.9,
+  "dur": 2.16,
+  "txt": "Water it is. Cool."
+ },
+ "takes/22_co2b.mp3": {
+  "wer": 0.0,
+  "range": 26.6,
+  "dur": 2.24,
+  "txt": "Water it is. Cool."
+ },
+ "takes/23_blooda.mp3": {
+  "wer": 0.0,
+  "range": 31.2,
+  "dur": 3.68,
+  "txt": "Okay team, let's move. We've still got a long way to go."
+ },
+ "takes/23_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 36.9,
+  "dur": 3.68,
+  "txt": "Okay team, let's move. We've still got a long way to go."
+ },
+ "takes/24_blooda.mp3": {
+  "wer": 0.0,
+  "range": 24.5,
+  "dur": 2.16,
+  "txt": "First stop, the lungs."
+ },
+ "takes/24_bloodb.mp3": {
+  "wer": 0.25,
+  "range": 25.2,
+  "dur": 2.16,
+  "txt": "First up, the lungs."
+ },
+ "takes/25_blooda.mp3": {
+  "wer": 0.0,
+  "range": 19.7,
+  "dur": 2.56,
+  "txt": "Okay, CO2, this is where you get off."
+ },
+ "takes/25_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 18.0,
+  "dur": 2.64,
+  "txt": "Okay, CO2, this is where you get off."
+ },
+ "takes/26_co2a.mp3": {
+  "wer": 0.0,
+  "range": 27.4,
+  "dur": 3.92,
+  "txt": "Huh, that was a quick trip, but that's fine. Take care guys!"
+ },
+ "takes/26_co2b.mp3": {
+  "wer": 0.0,
+  "range": 31.2,
+  "dur": 4.16,
+  "txt": "Huh, that was a quick trip. But that's fine. Take care, guys!"
+ },
+ "takes/27_h2oa.mp3": {
+  "wer": 0.0,
+  "range": 12.6,
+  "dur": 2.4,
+  "txt": "And where are you dropping me off?"
+ },
+ "takes/27_h2ob.mp3": {
+  "wer": 0.0,
+  "range": 9.7,
+  "dur": 2.24,
+  "txt": "And where are you dropping me off?"
+ },
+ "takes/28_blooda.mp3": {
+  "wer": 0.1,
+  "range": 26.1,
+  "dur": 5.12,
+  "txt": "How do you want to leave? Pea, sweat or surprise?"
+ },
+ "takes/28_bloodb.mp3": {
+  "wer": 0.1,
+  "range": 21.7,
+  "dur": 5.04,
+  "txt": "How do you want to leave? P, sweat or surprise?"
+ },
+ "takes/29_h2oa.mp3": {
+  "wer": 0.25,
+  "range": 22.5,
+  "dur": 3.76,
+  "txt": "Hmm, surprise me! I want to see what happens!"
+ },
+ "takes/29_h2ob.mp3": {
+  "wer": 0.25,
+  "range": 20.5,
+  "dur": 3.68,
+  "txt": "Hmm, surprise me! I want to see what happens!"
+ },
+ "takes/30_blooda.mp3": {
+  "wer": 0.0,
+  "range": 24.9,
+  "dur": 2.88,
+  "txt": "Okay, surprise it is!"
+ },
+ "takes/30_bloodb.mp3": {
+  "wer": 0.0,
+  "range": 23.1,
+  "dur": 2.88,
+  "txt": "Okay, surprise it is!"
+ },
+ "takes/31_lwa.mp3": {
+  "wer": 0.0,
+  "range": 17.5,
+  "dur": 3.28,
+  "txt": "Come on in. Right this way. Don't be scared."
+ },
+ "takes/31_lwb.mp3": {
+  "wer": 0.0,
+  "range": 18.4,
+  "dur": 3.36,
+  "txt": "Come on in, right this way. Don't be scared."
+ },
+ "takes/32_lwa.mp3": {
+  "wer": 0.0,
+  "range": 32.0,
+  "dur": 3.36,
+  "txt": "Just stand on that platform and count to five."
+ },
+ "takes/32_lwb.mp3": {
+  "wer": 0.0,
+  "range": 29.8,
+  "dur": 3.28,
+  "txt": "Just stand on that platform and count to five."
+ },
+ "takes/33_co2a.mp3": {
+  "wer": 0.4,
+  "range": 35.3,
+  "dur": 7.44,
+  "txt": "Okay. Here goes. One, two. One, two."
+ },
+ "takes/33_co2b.mp3": {
+  "wer": 0.0,
+  "range": 33.1,
+  "dur": 5.2,
+  "txt": "Okay, here goes. One, two..."
+ },
+ "takes/33y_co2a.mp3": {
+  "wer": 1.0,
+  "range": 16.6,
+  "dur": 2.0,
+  "txt": "Waaaaaah!"
+ },
+ "takes/33y_co2b.mp3": {
+  "wer": 1.0,
+  "range": 21.0,
+  "dur": 2.08,
+  "txt": "WHAAAA!"
+ },
+ "takes/34_lwa.mp3": {
+  "wer": 4.5,
+  "range": 26.7,
+  "dur": 4.16,
+  "txt": "Ha ha ha ha ha ha! Works every time!"
+ },
+ "takes/34_lwb.mp3": {
+  "wer": 4.0,
+  "range": 21.2,
+  "dur": 4.16,
+  "txt": "Ha-ha-ha-ha-ha, works every time."
+ },
+ "takes/35_co2a.mp3": {
+  "wer": 1.25,
+  "range": 16.8,
+  "dur": 3.2,
+  "txt": "Whoa! I'm out! I'm free!"
+ },
+ "takes/35_co2b.mp3": {
+  "wer": 1.25,
+  "range": 13.9,
+  "dur": 3.2,
+  "txt": "Whoa! I'm out! I'm free!"
+ },
+ "takes/35x_exa.mp3": {
+  "wer": 1.75,
+  "range": 22.8,
+  "dur": 8.64,
+  "txt": "Ah, ah, ah, ah, ah, ah, whew."
+ },
+ "takes/35x_exb.mp3": {
+  "wer": 1.25,
+  "range": 25.3,
+  "dur": 8.32,
+  "txt": "Ah, ah, ah, ah, whew."
+ },
+ "takes/36_co2a.mp3": {
+  "wer": 1.5,
+  "range": 17.9,
+  "dur": 3.52,
+  "txt": "Next up, photosynthesis. See ya amigo!"
+ },
+ "takes/36_co2b.mp3": {
+  "wer": 1.5,
+  "range": 21.7,
+  "dur": 3.52,
+  "txt": "Next up, photosynthesis! See ya amigo!"
+ },
+ "takes/37_exa.mp3": {
+  "wer": 2.2,
+  "range": 28.4,
+  "dur": 4.4,
+  "txt": "Ah, that feels good. There goes a little of my fat."
+ },
+ "takes/37_exb.mp3": {
+  "wer": 2.2,
+  "range": 27.0,
+  "dur": 4.24,
+  "txt": "Ah, that feels good. There goes a little of my fat."
+ },
+ "takes/38_h2oa.mp3": {
+  "wer": 1.0,
+  "range": 19.3,
+  "dur": 2.08,
+  "txt": "Hey! I'm free too!"
+ },
+ "takes/38_h2ob.mp3": {
+  "wer": 1.0,
+  "range": 19.8,
+  "dur": 2.08,
+  "txt": "Hey! I'm free too!"
+ },
+ "takes/39_h2oa.mp3": {
+  "wer": 1.0,
+  "range": 17.2,
+  "dur": 2.72,
+  "txt": "Wee! Subscribe for more!"
+ },
+ "takes/39_h2ob.mp3": {
+  "wer": 1.0,
+  "range": 18.7,
+  "dur": 2.8,
+  "txt": "Wee! Subscribe for more!"
+ }
+}
