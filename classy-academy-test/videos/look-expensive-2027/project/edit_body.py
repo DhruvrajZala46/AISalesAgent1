@@ -16,9 +16,9 @@ def build():
     # ---------- HOOK ----------
     t1 = Wd('H1', 'simplest')
     sc.append(Scene(INTRO, t1 - 0.1, None, [FS('whitecream42', 0.5, INTRO, t1)], trans='dissolve', tdur=0.5, name='hook_greycoat'))
-    sc.append(Scene(t1 - 0.1, S('H1b') - 0.1, None, [FS('over50walk14', 12.0, t1 - 0.1, S('H1b'))], trans='dissolve', name='hook_trench'))
+    sc.append(Scene(t1 - 0.1, S('H1b') - 0.1, None, [FS('over50walk14', 8.4, t1 - 0.1, S('H1b'))], trans='dissolve', name='hook_trench'))
     tw = Wd('H1b', 'moment')
-    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('hookwalk18', 0.5, S('H1b') - 0.1, tw)], trans='dissolve', name='not_flashy'))
+    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('ivorycamel48', 0.3, S('H1b') - 0.1, tw)], trans='dissolve', name='not_flashy'))
     sc.append(Scene(tw - 0.1, S('H2') - 0.1, None, [FS('hookwalk12', 0.3, tw - 0.1, S('H2'))], trans='dissolve', name='walk_by'))
     tb, tm = Wd('H2', 'beige'), Wd('H2', 'minimalism')
     sc.append(Scene(S('H2') - 0.1, S('H2b') - 0.1, 'caramel',
@@ -108,7 +108,11 @@ def build():
     sc.append(rsplit('ivorycamel43', 12.0, tp - 0.1, S('C3') - 0.1, [('Head-to-toe pale beige', 'serif', 54, tp), ('can wash you out.', 'script', 92, Wd('C2', 'wash') - 0.2)],
                      name='pale_beige'))
     sc.append(white_quote([('Don\'t erase colour.', 'serif', 56, S('C3') + 0.2),
-                           ('Deepen it.', 'script', 130, Wd('C3', 'deepening') - 0.3)], S('C3') - 0.1, S('C4') - 0.1, trans='dissolve'))
+                           ('Deepen it.', 'script', 130, Wd('C3', 'deepening') - 0.5)], S('C3') - 0.1, Wd('C3', 'anchoring') + 0.1, trans='dissolve'))
+    tby = Wd('C3', 'anchoring') + 0.1
+    sc.append(rsplit('plum29', 4.3, tby, S('C4') - 0.1, [('Anchor your neutrals', 'serif', 54, tby + 0.1),
+                                                          ('with one rich shade.', 'script', 92, Wd('C3', 'rich') - 0.2)],
+                     side='white', name='anchor_rich'))
     q1, q2, q3, q4 = Wd('C4', 'plum'), Wd('C4', 'forest'), Wd('C4', 'espresso'), Wd('C4', 'cherry')
     qs = [q1 - 0.1, q2 - 0.1, q3 - 0.1, q4 - 0.1]
     sc.append(Scene(S('C4') - 0.1, S('C5') - 0.1, 'caramel',
@@ -137,7 +141,7 @@ def build():
                                                 Text('split down the middle', 'script', 100, INK, W / 2, 480, Wd('D5', 'split') - 0.2, tf, wdur=0.7, fout=0)],
                     logo=False, trans='dissolve', name='split_middle'))
     tR = Wd('D6', 'instead') - 0.1
-    sc.append(compare(('tuck4', 0.6, dict(crop=(0, 300, 720, 980), hold=2.4)), ('tuck4', 7.2, dict(crop=(0, 300, 720, 980), hold=3.0)),
+    sc.append(compare(('tuck4', 0.4, dict(crop=(0, 300, 720, 980), hold=1.8, zoom=0.07, zfocus=(0.5, 0.79))), ('tuck4', 6.6, dict(crop=(0, 300, 720, 980), hold=2.6, zoom=0.05, zfocus=(0.5, 0.69))),
                       'fifty-fifty', 'one-third, two-thirds', tf, S('D7') - 0.1, tR, name='rule_compare',
                       lines=[('L', 0.79, Wd('D5', 'middle') - 0.2, True, ''), ('R', 0.69, Wd('D6', 'third') - 0.2, False, '')]))
     sc[-1].layers[1].t0 = tR; sc[-1].layers[3].t0 = tR + 0.2
@@ -230,7 +234,7 @@ def build():
     sc.append(Scene(tph + 0.4, tcalm - 0.4, None, [FS('phonerush12', 0.5, tph + 0.4, tcalm - 0.3)], trans='dissolve', name='phone'))
     sc.append(Scene(tcalm - 0.4, S('I3') - 0.1, None, [FS('cafe44', 9.5, tcalm - 0.4, S('I3'))], trans='dissolve', name='calm_luxury'))
     ta, tsd = Wd('I3', 'walk'), Wd('I3', 'shoulders')
-    sc.append(Scene(S('I3') - 0.1, ta - 0.1, 'white', [Text('the two-second', 'serif', 56, INK, W / 2, 400, S('I3') + 1.0, ta - 0.1, wdur=0.5, fout=0),
+    sc.append(Scene(S('I3') - 0.1, ta - 0.1, 'white', [Text('the two-second', 'serif', 56, INK, W / 2, 400, S('I3') + 0.15, ta - 0.1, wdur=0.5, fout=0),
                                                        Text('arrival pause', 'script', 120, INK, W / 2, 480, Wd('I3', 'arrival') - 0.2, ta - 0.1, wdur=0.7, fout=0)],
                     logo=False, trans='dissolve', name='arrival_title'))
     sc.append(Scene(ta - 0.1, tsd - 0.3, None, [FS('cafe15', 0.3, ta - 0.1, tsd - 0.2)], trans='dissolve', name='walk_in'))

@@ -15,6 +15,12 @@ Runner-ups for Test & compare:
 2. The Old Rules / **ARE OUT** / \*what looks rich in 2027\*
 3. 8 Quiet Shifts / **NEW RULES** / \*at any age\*
 
+Thumbnail frames, left to right. All of them come from posts already in `ASSET-REGISTER.csv`, so the same
+permission covers them:
+- **T1:** ivorycamel0, silver29, plum28
+- **T2:** ivorycamel5, over50walk33, texture42
+- **T3:** texture1, silver29, whitecream42
+
 ## Description
 ```
 How to actually look expensive in 2027, no matter your budget. 8 subtle style shifts for women of any age: texture, craftsmanship, rich colour, the one-third rule, one heirloom piece, colour temperature, well-rested grooming and calm presence.
@@ -59,10 +65,10 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - **AI disclosure:** tick "Altered or synthetic content" (AI narration).
 - **Credits:** replace the credits placeholder with the handles of creators who agreed.
 
-## The 77 original posts used
+## The 78 original posts used (in order of first appearance)
 - https://www.instagram.com/reel/DYat-Nmh3JN/
 - https://www.instagram.com/reel/DfIJlJFMXJM/
-- https://www.instagram.com/reel/DRKXli2jMEV/
+- https://www.instagram.com/reel/Ddi5hl3APQn/
 - https://www.instagram.com/reel/DTVTSFaklY8/
 - https://www.instagram.com/reel/DFhFTI8C1ED/
 - https://www.instagram.com/reel/DT1aqRwD0xc/
@@ -91,6 +97,7 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - https://www.instagram.com/reel/DZ7GVWXsttO/
 - https://www.instagram.com/reel/DVV2pS_jHtd/
 - https://www.instagram.com/reel/DO3S42KDNgB/
+- https://www.instagram.com/reel/DF5D_JJNKXM/
 - https://www.instagram.com/reel/DfZxI-6No4m/
 - https://www.instagram.com/reel/DO_oGs8CIRs/
 - https://www.instagram.com/reel/DdpJUNwNBHq/

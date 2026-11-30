@@ -9,8 +9,9 @@ class Layer:
 
 class Clip(Layer):
     """A footage layer. box=None -> full frame. appear: none | top (reveal from top, the panel move) | fade | grow"""
-    def __init__(self, key, tin, t0, t1, box=None, mode='cover', crop=None, appear='none', adur=0.35, speed=1.0, focus=(0.5, 0.5), hold=None, radius=0):
+    def __init__(self, key, tin, t0, t1, box=None, mode='cover', crop=None, appear='none', adur=0.35, speed=1.0, focus=(0.5, 0.5), hold=None, radius=0, zoom=0.0, zfocus=(0.5, 0.5)):
         self.key, self.tin, self.t0, self.t1 = key, tin, t0, t1; self.focus = focus; self.hold = hold; self.radius = radius; self._mask = None
+        self.zoom, self.zfocus = zoom, zfocus  # slow push-in: scale grows from 1 to 1+zoom over the layer's life (keeps held frames alive)
         self.box = box or (0, 0, W, H); self.mode, self.crop = mode, crop
         self.appear, self.adur = appear, adur; self.r = None; self.speed = speed
     def draw(self, f, t):
@@ -18,6 +19,11 @@ class Clip(Layer):
         if self.r is None:
             self.r = Reader(self.key, self.tin, w, h, self.mode, self.crop, dur=self.hold if self.hold else (self.t1 - self.t0) * self.speed + 1.5, focus=self.focus)
         img = self.r.get(int((t - self.t0) * FPS * self.speed)).astype(np.float32)
+        if self.zoom:
+            z = 1.0 + self.zoom * min(1.0, max(0.0, (t - self.t0) / max(0.1, self.t1 - self.t0)))
+            ax, ay = self.zfocus[0] * w, self.zfocus[1] * h  # this point stays fixed while the image grows
+            M = np.float32([[z, 0, ax * (1 - z)], [0, z, ay * (1 - z)]])
+            img = cv2.warpAffine(img, M, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT)
         p = 1.0 if self.appear == 'none' else ease((t - self.t0) / self.adur)
         if self.appear == 'top':
             hv = max(1, int(h * (0.55 + 0.45 * p)))  # grows down from its top edge while fading in
