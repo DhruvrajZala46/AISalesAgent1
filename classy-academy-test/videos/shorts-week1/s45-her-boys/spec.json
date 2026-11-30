@@ -1,0 +1,149 @@
+{
+ "name": "S45_her_boys",
+ "shade": true,
+ "segs": [
+  {
+   "clip": "sons45",
+   "start": 0.1,
+   "dur": 2.6,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.4:0:ih*0.28"
+  },
+  {
+   "clip": "sons45",
+   "start": 4.0,
+   "dur": 3.0,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.4:0:ih*0.28"
+  },
+  {
+   "clip": "hug1_2",
+   "start": 6.8,
+   "dur": 3.0,
+   "mode": "fit",
+   "slow": 1.2
+  },
+  {
+   "clip": "kneel29",
+   "start": 11.9,
+   "dur": 2.8,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.9:0:ih*0.08"
+  },
+  {
+   "clip": "kneel29",
+   "start": 10.3,
+   "dur": 2.4,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.9:0:ih*0.08",
+   "slow": 1.6
+  },
+  {
+   "clip": "sons45",
+   "start": 16.8,
+   "dur": 3.6,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.4:0:ih*0.28"
+  }
+ ],
+ "texts": [
+  {
+   "text": "She was a princess.",
+   "a": 0,
+   "b": 2.6,
+   "y": 1170,
+   "size": 80
+  },
+  {
+   "text": "But first, a mum.",
+   "a": 0,
+   "b": 2.6,
+   "y": 1262,
+   "size": 82
+  },
+  {
+   "text": "Diana wanted her boys",
+   "a": 2.6,
+   "b": 5.6,
+   "y": 1170,
+   "size": 74
+  },
+  {
+   "text": "to have a normal childhood.",
+   "a": 2.6,
+   "b": 5.6,
+   "y": 1262,
+   "size": 64
+  },
+  {
+   "text": "Theme parks, burgers,",
+   "a": 5.6,
+   "b": 8.6,
+   "y": 1170,
+   "size": 76
+  },
+  {
+   "text": "and queuing like everyone else.",
+   "a": 5.6,
+   "b": 8.6,
+   "y": 1262,
+   "size": 58
+  },
+  {
+   "text": "William said she wanted them",
+   "a": 8.6,
+   "b": 11.4,
+   "y": 1170,
+   "size": 60
+  },
+  {
+   "text": "to see \u201cthe rawness of real life\u201d.",
+   "a": 8.6,
+   "b": 11.4,
+   "y": 1262,
+   "size": 58
+  },
+  {
+   "text": "And she never",
+   "a": 11.4,
+   "b": 13.8,
+   "y": 1170,
+   "size": 82
+  },
+  {
+   "text": "hid her love.",
+   "a": 11.4,
+   "b": 13.8,
+   "y": 1262,
+   "size": 82
+  },
+  {
+   "text": "Love was her",
+   "a": 13.8,
+   "b": 99,
+   "y": 1170,
+   "size": 82
+  },
+  {
+   "text": "greatest elegance.",
+   "a": 13.8,
+   "b": 99,
+   "y": 1262,
+   "size": 80
+  }
+ ],
+ "music": {
+  "file": "m711",
+  "start": 13.0
+ },
+ "check": [
+  0.5,
+  2.8,
+  5.2,
+  7.5,
+  9.9,
+  12.2,
+  14.6,
+  16.9
+ ]
+}
