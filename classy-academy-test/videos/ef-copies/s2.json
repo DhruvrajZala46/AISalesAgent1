@@ -1,0 +1,239 @@
+{
+ "name": "EF2_never_buy",
+ "lines": "v/s2_lines.json",
+ "words": "v/s2_words.json",
+ "voice": "v/s2.wav",
+ "music": {
+  "file": "../short-b1/assets/m716.mp3",
+  "start": 0,
+  "gain": -21
+ },
+ "scenes": [
+  {
+   "line": 0,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": null,
+   "label": "\u2026and what to choose instead",
+   "imgs": [
+    "img/b_slouchy_2.jpg",
+    "img/b_bermuda_6.jpg",
+    "img/b_cap_9.jpg",
+    "img/b_birk_3.jpg"
+   ]
+  },
+  {
+   "line": 1,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": null,
+   "label": "The last one may surprise you",
+   "imgs": [
+    "img/b_struct_0.jpg",
+    "img/b_tshorts_1.jpg",
+    "img/b_baker2_0.jpg",
+    "img/b_slides_0.jpg"
+   ]
+  },
+  {
+   "line": 2,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "1. Shapeless Bags",
+   "imgs": [
+    "img/b_slouchy_2.jpg",
+    "img/b_slouchy_4.jpg",
+    "img/b_slouchy_6.jpg",
+    "img/b_slouchy_23.jpg"
+   ]
+  },
+  {
+   "line": 4,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "1. Shapeless Bags",
+   "imgs": [
+    "img/b_slouchy_13.jpg",
+    "img/b_slouchy_15.jpg"
+   ]
+  },
+  {
+   "line": 5,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Structured Bags",
+   "imgs": [
+    "img/b_struct_0.jpg",
+    "img/b_struct_9.jpg",
+    "img/b_struct_4.jpg",
+    "img/b_struct_22.jpg"
+   ]
+  },
+  {
+   "line": 6,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Structured Bags",
+   "imgs": [
+    "img/b_struct_37.jpg",
+    "img/b_struct_41.jpg"
+   ]
+  },
+  {
+   "line": 7,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "2. Bermuda Shorts",
+   "imgs": [
+    "img/b_bermuda_6.jpg",
+    "img/b_bermuda_23.jpg",
+    "img/b_bermuda_29.jpg",
+    "img/b_bermuda_35.jpg"
+   ]
+  },
+  {
+   "line": 9,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Tailored Shorts",
+   "imgs": [
+    "img/b_tshorts_1.jpg",
+    "img/b_tshorts_13.jpg",
+    "img/b_tshorts_29.jpg",
+    "img/b_tshorts_24.jpg"
+   ]
+  },
+  {
+   "line": 10,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Slim Capri Pants",
+   "imgs": [
+    "img/b_capri_1.jpg",
+    "img/b_capri_14.jpg",
+    "img/b_capri_16.jpg",
+    "img/b_capri_26.jpg"
+   ]
+  },
+  {
+   "line": 11,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "3. Flimsy Duster Cardigans",
+   "imgs": [
+    "img/b_duster_4.jpg",
+    "img/b_duster_39.jpg",
+    "img/b_duster_21.jpg",
+    "img/b_duster_32.jpg"
+   ]
+  },
+  {
+   "line": 13,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "3. Flimsy Duster Cardigans",
+   "imgs": [
+    "img/b_duster_14.jpg",
+    "img/b_duster_44.jpg"
+   ]
+  },
+  {
+   "line": 14,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Long Coats & Structured Cardigans",
+   "imgs": [
+    "img/b_coat_1.jpg",
+    "img/b_coat_16.jpg",
+    "img/b_cardi_2.jpg",
+    "img/b_cardi_14.jpg"
+   ]
+  },
+  {
+   "line": 15,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "4. Baseball Caps",
+   "imgs": [
+    "img/b_cap_9.jpg",
+    "img/b_cap_18.jpg",
+    "img/b_cap_2.jpg",
+    "img/b_cap_10.jpg"
+   ]
+  },
+  {
+   "line": 17,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Baker Boy Hats",
+   "imgs": [
+    "img/b_baker2_0.jpg",
+    "img/b_baker2_4.jpg",
+    "img/b_baker2_3.jpg",
+    "img/b_baker2_28.jpg"
+   ]
+  },
+  {
+   "line": 18,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Baker Boy Hats",
+   "imgs": [
+    "img/b_baker2_40.jpg",
+    "img/b_baker2_30.jpg"
+   ]
+  },
+  {
+   "line": 19,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "avoid",
+   "label": "5. Birkenstocks",
+   "imgs": [
+    "img/b_birk_3.jpg",
+    "img/b_birk_0.jpg",
+    "img/b_birk_16.jpg",
+    "img/b_birk_19.jpg"
+   ]
+  },
+  {
+   "line": 22,
+   "type": "collage",
+   "banner": "5 things an elegant woman would never buy",
+   "tag": "instead",
+   "label": "Leather Slides",
+   "imgs": [
+    "img/b_slides_0.jpg",
+    "img/b_slides_8.jpg",
+    "img/b_slides_37.jpg",
+    "img/b_slides_36.jpg"
+   ]
+  },
+  {
+   "line": 23,
+   "type": "collage",
+   "banner": "Tell me one thing you would never buy",
+   "tag": null,
+   "label": "Part two?",
+   "imgs": [
+    "img/b_struct_0.jpg",
+    "img/b_coat_1.jpg",
+    "img/b_baker2_0.jpg",
+    "img/b_slides_0.jpg"
+   ]
+  }
+ ]
+}

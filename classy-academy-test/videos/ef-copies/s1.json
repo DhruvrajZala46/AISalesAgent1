@@ -1,0 +1,232 @@
+{
+ "name": "EF1_elegant_every_day",
+ "lines": "v/s1_lines.json",
+ "words": "v/s1_words.json",
+ "voice": "v/s1.wav",
+ "music": {
+  "file": "../short-b1/assets/m712.mp3",
+  "start": 0,
+  "gain": -20
+ },
+ "scenes": [
+  {
+   "line": 0,
+   "type": "split",
+   "banner": "How to look elegant every day effortlessly",
+   "L": [
+    {
+     "img": "img/a_tee_4.jpg",
+     "h": 1.0
+    },
+    {
+     "img": "img/a_jeans_11.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_sneakers_2.jpg",
+     "h": 0.62
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_top_2.jpg",
+     "h": 1.0,
+     "s": 0.8
+    },
+    {
+     "img": "img/a_trousers_45.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_loafers_36.jpg",
+     "h": 0.62
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "type": "split",
+   "banner": "How to look elegant every day effortlessly",
+   "L": [
+    {
+     "img": "img/a_tee_4.jpg",
+     "h": 1.0
+    },
+    {
+     "img": "img/a_leggings_6.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_sneakers_3.jpg",
+     "h": 0.62
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_top_21.jpg",
+     "h": 1.0,
+     "s": 0.8
+    },
+    {
+     "img": "img/a_linen_14.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_flats_12.jpg",
+     "h": 0.62
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "type": "grid",
+   "banner": "Elevate your basics",
+   "items": [
+    "img/a_trousers_45.jpg",
+    "img/a_top_2.jpg",
+    "img/a_linen_14.jpg",
+    "img/a_loafers_36.jpg"
+   ]
+  },
+  {
+   "line": 4,
+   "type": "grid",
+   "banner": "Elevate your basics",
+   "items": [
+    "img/a_trousers_9.jpg",
+    "img/a_top_21.jpg",
+    "img/a_flats_12.jpg",
+    "img/a_loafers_14.jpg"
+   ]
+  },
+  {
+   "line": 5,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_jeans_11.jpg"
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_trousers_45.jpg"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_leggings_6.jpg"
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_linen_14.jpg"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_tee_4.jpg"
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_top_2.jpg",
+     "s": 0.85
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_sneakers_2.jpg"
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_loafers_36.jpg"
+    },
+    {
+     "img": "img/a_flats_12.jpg"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_tee_4.jpg",
+     "h": 1.0
+    },
+    {
+     "img": "img/a_jeans_11.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_sneakers_2.jpg",
+     "h": 0.62
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_top_2.jpg",
+     "h": 1.0,
+     "s": 0.8
+    },
+    {
+     "img": "img/a_trousers_45.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_loafers_36.jpg",
+     "h": 0.62
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "type": "split",
+   "L": [
+    {
+     "img": "img/a_tee_4.jpg",
+     "h": 1.0
+    },
+    {
+     "img": "img/a_leggings_6.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_sneakers_3.jpg",
+     "h": 0.62
+    }
+   ],
+   "R": [
+    {
+     "img": "img/a_top_21.jpg",
+     "h": 1.0,
+     "s": 0.8
+    },
+    {
+     "img": "img/a_linen_14.jpg",
+     "h": 1.4
+    },
+    {
+     "img": "img/a_flats_12.jpg",
+     "h": 0.62
+    }
+   ]
+  }
+ ],
+ "tols": {
+  "img/a_tee_4.jpg": 7
+ }
+}
