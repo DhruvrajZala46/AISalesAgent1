@@ -1,0 +1,3 @@
+beigeburg=beige coat burgundy outfit video
+camelwine=camel coat burgundy sweater outfit video
+burgbag=burgundy bag neutral outfit video

@@ -10,9 +10,9 @@
 - **Music:** Chopin Nocturnes Op. 55 No. 2 and Op. 72 No. 1 (Musopen, CC0), 12.5 dB under the voice. No sound
   effects.
 - **Edit:** `project/edit_body.py`, 9:21.9.
-- **Render v4:** 1920x1080, 30 fps, -14 LUFS. Every second was checked on contact sheets.
+- **Render v5:** 1920x1080, 30 fps, -14 LUFS. Every clip segment was checked for captions, logos, talking and resolution.
 - **Thumbnails v2:** 3 options, see `PACKAGE.md`. T1 "Quietly Expensive / 2027 RULES" is the one recommended.
-- **Asset register:** `ASSET-REGISTER.csv`, 108 clip uses from 80 creator posts, plus 1 post used only in the
+- **Asset register:** `ASSET-REGISTER.csv`, 107 clip uses from 79 creator posts, plus 1 post used only in the
   thumbnail. It is rebuilt from the edit by `project/register.py`.
 
 ## v4: what changed after the user's review (1 Dec 2026)
@@ -65,6 +65,18 @@ The review was pasted by the user. Every point was checked on the frames before 
 | A dinner with glasses on the table, 10 fps (the goodbye, 9:06) | cafe39: calm, at a café in an ivory coat |
 
 The same woman, hookwalk36, now opens and closes the video.
+
+## v5 (1 Dec 2026, later): problems found while making the winter video
+A frame-by-frame check of every clip segment found four more problems in v4. All are fixed.
+
+| Time | Problem in v4 | Fix in v5 |
+|---|---|---|
+| 0:08 | the last fraction of a second showed the creator's split-screen effect | the shot now ends before it |
+| 0:44 | 360p clip (over50walk36), soft when enlarged | tortoise3 coat close-up, 720p |
+| 2:27 | 360p clip (tortoise36) | navycream39: a navy coat, 720p |
+| 5:46 | 360p brooch clip (brooch6) | scarf23: a printed silk scarf being tied, 720p |
+| 8:31 | a YSL-logo bag close-up and a split-screen effect | only the clean long-coat seconds (8.4-12.6 s) |
+| T1 thumbnail | the left photo was from the 360p clip | tortoise3, 720p |
 
 ## Waiting on: creator permission (nothing has been granted yet)
 - **The status:** every row in `ASSET-REGISTER.csv` says "NOT GRANTED - request pending". The video stays a private

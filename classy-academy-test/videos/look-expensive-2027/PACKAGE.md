@@ -29,7 +29,7 @@ Files: `thumb/out2/` in the work folder. They're built by `project/make2.py`.
 came from AI-generated clips. Both were found on 1 Dec and replaced with real footage.
 
 **Thumbnail frames, left to right** (source clip @ second):
-- **T1:** tortoise36 @5.6, silver29 (frame from earlier), plum28 (frame from earlier).
+- **T1:** tortoise3 @10.6, silver29 (frame from earlier), plum28 (frame from earlier).
 - **T2:** tortoise23 @7.8, silver29 @12.8, plum29 @4.4.
 - **T3:** hookwalk12 @2.0, over50walk14 @9.0, cafe44 @13.2.
 
@@ -80,7 +80,7 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - **AI disclosure:** tick "Altered or synthetic content" (AI narration).
 - **Credits:** replace the credits placeholder with the handles of creators who agreed.
 
-## The 80 original posts used in the video (in order of first appearance)
+## The 79 original posts used in the video (in order of first appearance)
 - https://www.instagram.com/reel/DYat-Nmh3JN/
 - https://www.instagram.com/reel/DfIJlJFMXJM/
 - https://www.instagram.com/reel/DDz9WOFyN0z/
@@ -91,7 +91,7 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - https://www.instagram.com/reel/C7sA7FAATyv/
 - https://www.instagram.com/reel/DVdPUggjIjK/
 - https://www.instagram.com/reel/C2ouZdWIMqf/
-- https://www.instagram.com/reel/DRPcMyZAVgz/
+- https://www.instagram.com/reel/DWlOKOVlFm3/
 - https://www.instagram.com/reel/Dac_sd3t5qJ/
 - https://www.instagram.com/reel/DCMzGLSoZ7A/
 - https://www.instagram.com/reel/Dc1Z_iutSDW/
@@ -105,9 +105,8 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - https://www.instagram.com/reel/DOaCoTgDLEf/
 - https://www.instagram.com/reel/DIZq31_TQZa/
 - https://www.instagram.com/reel/DfGURH8o9eb/
-- https://www.instagram.com/reel/DWlOKOVlFm3/
 - https://www.instagram.com/reel/Da3tDZpCNEj/
-- https://www.instagram.com/reel/DOQOa9Nkgb3/
+- https://www.instagram.com/reel/DRCiOjpDB51/
 - https://www.instagram.com/reel/DXy7fPjtYOk/
 - https://www.instagram.com/reel/C4d5_xZLKJ2/
 - https://www.instagram.com/reel/DK89zfHsbud/
@@ -138,7 +137,7 @@ how to look expensive, how to look expensive in 2027, how to look expensive on a
 - https://www.instagram.com/reel/DXePhIpj90w/
 - https://www.instagram.com/reel/DOf9AYcjSqu/
 - https://www.instagram.com/reel/C_I-uYxIG92/
-- https://www.instagram.com/reel/DSDAYD5k5UK/
+- https://www.instagram.com/reel/DSIYEkbiKCG/
 - https://www.instagram.com/reel/DXBpt1rxXS2/
 - https://www.instagram.com/reel/C7HZqoitbw7/
 - https://www.instagram.com/reel/DTf4fwjDqr-/

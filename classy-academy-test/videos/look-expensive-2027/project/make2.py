@@ -35,9 +35,28 @@ def finish(im):  # the channel's grade (same as the shared template)
     im = ImageEnhance.Brightness(im).enhance(0.86); im = ImageEnhance.Sharpness(im).enhance(1.25)
     return Image.blend(im, Image.new('RGB', im.size, (205, 170, 140)), 0.05)
 
-def panel(src, w, cx=0.5, ty=0.05, s=1.0, bright=1.0, contrast=1.0):
+def face_fit(im, w, fh=96, fy=118):
+    """scale/crop so the face is ~fh px tall and centred at y=fy: every face sits above the text block"""
+    import cv2, numpy as np
+    cc = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    f = cc.detectMultiScale(cv2.cvtColor(np.asarray(im), cv2.COLOR_RGB2GRAY), 1.1, 6, minSize=(30, 30))
+    if not len(f): return None
+    x, y, fw, fhh = max(f, key=lambda z: z[2]); W0, H0 = im.size
+    sc = max(H / H0, w / W0, fh / fhh)
+    im = im.resize((round(W0 * sc), round(H0 * sc)), Image.LANCZOS)
+    fx, fyc = (x + fw / 2) * sc, (y + fhh / 2) * sc
+    L = int(min(max(0, fx - w / 2), im.width - w)); T = int(min(max(0, fyc - fy), im.height - H))
+    return im.crop((L, T, L + w, T + H))
+
+def panel(src, w, cx=0.5, ty=0.05, s=1.0, bright=1.0, contrast=1.0, face=False, fh=96):
     """src = (key, second) or a PIL image. cx = centre x (0-1), ty = top of the crop (0-1 of the scaled height), s = zoom."""
     im = frame(*src) if isinstance(src, tuple) else src
+    ff = face_fit(im, w, fh) if face else None
+    if ff is not None:
+        p = finish(ff)
+        if contrast != 1.0: p = ImageEnhance.Contrast(p).enhance(contrast)
+        if bright != 1.0: p = ImageEnhance.Brightness(p).enhance(bright)
+        return p
     W0, H0 = im.size; sc = max(H / H0, w / W0) * s
     im = im.resize((round(W0 * sc), round(H0 * sc)), Image.LANCZOS)
     L = min(max(0, round(cx * im.width - w / 2)), im.width - w); T = min(max(0, round(ty * im.height)), im.height - H)
@@ -58,6 +77,7 @@ def build(panels, top, big, small, out):
     c.paste(Image.new('RGB', (W, H), (16, 11, 8)), (0, 0), g.filter(ImageFilter.GaussianBlur(70)))
     ft = sized(WF + 'CormorantSC-Regular.ttf', 48, probe='E')
     fb = sized(WF + 'Montserrat.ttf', 110, 700, 'N')
+    while fb.getlength(big) > 1180: fb = ImageFont.truetype(WF + 'Montserrat.ttf', fb.size - 2); fb.set_variation_by_axes([700])
     fs = sized(f'{ROOT}/fonts/PlayfairDisplay-Italic.ttf', 33, 600, 'N')
     def top_y(f, txt, ytop): return ytop - f.getbbox(txt)[1]
     lines = [(ft, top, top_y(ft, top, 198)), (fb, big, top_y(fb, big, 292))]
@@ -74,7 +94,7 @@ def build(panels, top, big, small, out):
 if __name__ == '__main__':
     # T1: the review's four fixes; left panel replaced (the old one came from an AI clip)
     mreal = lambda k: Image.open(f'{ROOT}/thumb/mreal/{k}.jpg').convert('RGB')
-    build([(('tortoise36', 5.6), dict(cx=0.5, ty=0.05, s=1.15)),   # was ivorycamel0 = AI (found 1 Dec), replaced
+    build([(('tortoise3', 10.6), dict(face=True, fh=100)),   # ivorycamel0 (AI) and tortoise36 (360p) both replaced, 1 Dec
            (mreal('silver29'), dict(cx=0.5, ty=0.04, s=1.1, bright=1.15, contrast=1.10)),
            (mreal('plum28'), dict(cx=0.5, ty=0.04, s=1.08))],
           'Quietly Expensive', '2027 RULES', 'no matter your budget', 'T1_2027-rules.jpg')

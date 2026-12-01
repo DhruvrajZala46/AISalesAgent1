@@ -170,7 +170,7 @@ def build():
     sc.append(Scene(START, t1 - 0.1, None, [FS('whitecream42', 0.5, START, t1)], trans='cut', name='hook_greycoat'))
     sc.append(Scene(t1 - 0.1, S('H1b') - 0.1, None, [FS('over50walk14', 8.4, t1 - 0.1, S('H1b'))], trans='dissolve', name='hook_trench'))
     tw = Wd('H1b', 'moment')
-    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('hookwalk36', 0.3, S('H1b') - 0.1, tw)], trans='dissolve', name='not_flashy'))
+    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('hookwalk36', 0.3, S('H1b') - 0.1, tw, speed=0.78)], trans='dissolve', name='not_flashy'))
     sc.append(Scene(tw - 0.1, S('H2') - 0.1, None, [FS('hookwalk12', 0.3, tw - 0.1, S('H2'))], trans='dissolve', name='walk_by'))
     tb, tm = Wd('H2', 'beige'), Wd('H2', 'minimalism')
     sc.append(Scene(S('H2') - 0.1, S('H2b') - 0.1, 'caramel',
@@ -180,7 +180,7 @@ def build():
     tsh, tdw, tdt = Wd('H3', 'shifted'), Wd('H3', 'designer'), Wd('H3', 'details')
     sc.append(Scene(S('H3') - 0.1, tsh + 0.6, None, [FS('texture42', 7.5, S('H3') - 0.1, tsh + 0.7)], trans='dissolve', name='shifted'))
     sc.append(Scene(tsh + 0.6, tdt - 1.0, None, [FS('over50walk3', 1.0, tsh + 0.6, tdt - 0.9)], trans='dissolve', name='no_designer'))
-    sc.append(Scene(tdt - 1.0, S('H4') - 0.1, None, [FS('over50walk36', 9.8, tdt - 1.0, S('H4'))], trans='dissolve', name='small_details'))
+    sc.append(Scene(tdt - 1.0, S('H4') - 0.1, None, [FS('tortoise3', 8.0, tdt - 1.0, S('H4'), speed=0.48)], trans='dissolve', name='small_details'))
     tt = S('H4') - 0.1; te = E('H4') + 0.3; tmid = Wd('H4', 'today')
     T1 = Text('The Classy Elegance', 'serif', 46, WHITE, W / 2, 330, tt + 0.4, te, wdur=0.3, fout=0.4, shadow=True, fade_in=True)
     T2 = Text('How to Actually Look', 'script', 112, WHITE, W / 2, 400, tmid, te, wdur=0.7, fout=0.4, shadow=True)
@@ -232,7 +232,7 @@ def build():
     sc.append(rsplit('over50walk33', 15.0, S('B3') - 0.1, S('B4') - 0.1, [('It often isn\'t the fabric.', 'serif', 54, S('B3') + 0.2),
                                                                         ('It\'s the buttons.', 'script', 110, Wd('B3', 'buttons') - 0.3)], name='its_buttons'))
     tsw = Wd('B4', 'tortoise')
-    sc.append(Scene(S('B4') - 0.1, tsw - 0.1, None, [FS('tortoise36', 0.2, S('B4') - 0.1, tsw)], trans='dissolve', name='coat_you_own'))
+    sc.append(Scene(S('B4') - 0.1, tsw - 0.1, None, [FS('navycream39', 0.2, S('B4') - 0.1, tsw, speed=0.88)], trans='dissolve', name='coat_you_own'))
     b1, b2, b3 = Wd('B4', 'tortoise'), Wd('B4', 'horn'), Wd('B4', 'gold')
     sc.append(Scene(tsw - 0.1, S('B5') - 0.1, 'caramel',
                     P([('tortoise3', 2.2), ('tortoise0', 0.0), ('blazerbutton7', 1.0)], tsw - 0.1, S('B5'), [b1 - 0.1, b2 - 0.1, b3 - 0.1], PANEL3) +
@@ -323,7 +323,7 @@ def build():
     sc.append(rsplit('silver29', 8.0, S('E4') - 0.1, S('E5') - 0.1, [('Keep the outfit calm.', 'serif', 54, S('E4')),
                                                                     ('Let one piece speak.', 'script', 96, Wd('E4', 'focal') - 0.6)], name='restraint'))
     tst = Wd('E5', 'story')
-    sc.append(Scene(S('E5') - 0.1, tst - 1.0, None, [FS('brooch6', 6.2, S('E5') - 0.1, S('E5') + 2.5, speed=0.36), FS('brooch6', 10.0, S('E5') + 2.4, tst - 0.9, speed=0.4)], trans='dissolve', name='vintage_brooch'))
+    sc.append(Scene(S('E5') - 0.1, tst - 1.0, None, [FS('scarf23', 1.0, S('E5') - 0.1, tst - 0.9, speed=0.85)], trans='dissolve', name='vintage_brooch'))
     sc.append(rsplit('pearls20', 0.5, tst - 1.0, E('E5') + 0.45, [('When it has a story,', 'serif', 54, tst - 0.9),
                                                                  ('nobody wonders what it cost.', 'script', 84, Wd('E5', 'wonders') - 0.3)],
                      out_white=0.5, name='story'))
@@ -395,7 +395,7 @@ def build():
                         S('I4') - 0.1, S('I5') - 0.1, name='apology'))
     sc.append(Scene(S('I5') - 0.1, S('I6') - 0.1, None, [FS('cafe3', 4.0, S('I5') - 0.1, S('I6'))], trans='dissolve', name='same_warmth'))
     tch, tqc = Wd('I6', 'choosing'), Wd('I6', 'quiet')
-    sc.append(Scene(S('I6') - 0.1, tch - 0.1, None, [FS('hookwalk36', 6.0, S('I6') - 0.1, tch, speed=0.85)], trans='dissolve', name='not_perfection'))
+    sc.append(Scene(S('I6') - 0.1, tch - 0.1, None, [FS('hookwalk36', 8.4, S('I6') - 0.1, tch, speed=0.55)], trans='dissolve', name='not_perfection'))
     sc.append(Scene(tch - 0.1, tqc - 0.3, None, [FS('whitenavy5', 12.0, tch - 0.1, tqc - 0.2)], trans='dissolve', name='intention'))
     sc.append(Scene(tqc - 0.3, E('I6') + 0.5, None, [FS('hookwalk33', 12.9, tqc - 0.3, E('I6') + 0.6)], trans='dissolve', name='quiet_confidence'))
 

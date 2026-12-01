@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PINS = {}
 OLD = {r['clip']: r for r in csv.DictReader(open(f'{ROOT}/ASSET-REGISTER.csv'))}   # clips reused from earlier projects
 
-PIN_DIRS = [f'{ROOT}/pin', f'{ROOT}/../perm/pin']   # this video's searches, then the earlier permission-shortlist searches
+PIN_DIRS = [f'{ROOT}/pin', f'{ROOT}/../perm/pin', f'{ROOT}/../nw8/pin']   # this video's searches, then the earlier permission-shortlist searches
 def pin_file(g):
     for d in PIN_DIRS:
         if os.path.exists(f'{d}/{g}.json'): return f'{d}/{g}.json'
