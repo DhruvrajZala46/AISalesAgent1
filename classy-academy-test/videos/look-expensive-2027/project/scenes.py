@@ -133,6 +133,21 @@ def user_logo(width):
     spr = np.zeros_like(a); spr[..., :3] = a[..., :3]; spr[..., 3] = a[..., 3] / 255.0
     _ul[width] = spr; return spr
 
+LOGO_KEYED = os.path.join(os.path.dirname(LOGO_PATH), 'user_logo_keyed.png')
+_cl = {}
+def corner_logo(width):
+    """The corner mark: the user's logo with only its black background removed (user_logo_keyed.png), plus a faint shadow sprite."""
+    if width in _cl: return _cl[width]
+    if not os.path.exists(LOGO_KEYED): _cl[width] = None; return None
+    from PIL import ImageFilter
+    im = Image.open(LOGO_KEYED).convert('RGBA'); h = round(width * im.height / im.width)
+    im = im.resize((width, h), Image.LANCZOS)
+    mk = np.asarray(im, np.float32).copy(); mk[..., 3] /= 255.0
+    pad = 12; sa = Image.new('L', (width + 2 * pad, h + 2 * pad), 0); sa.paste(im.getchannel('A'), (pad, pad))
+    sa = np.asarray(sa.filter(ImageFilter.GaussianBlur(5)), np.float32) / 255.0 * 0.45
+    sh = np.zeros((h + 2 * pad, width + 2 * pad, 4), np.float32); sh[..., 3] = sa
+    _cl[width] = (sh, mk); return _cl[width]
+
 class UserLogo(Layer):
     """Centred logo for the black intro / outro cards; fades with the card only."""
     def __init__(self, t0, t1, width=460, fin=0.6, fout=0.6):
@@ -167,8 +182,11 @@ class Scene:
         for L in self.layers:
             if L.live(t): L.draw(f, t)
         if self.logo:
-            ul = user_logo(LOGO_CORNER)
-            if ul is not None: blend_sprite(f, ul, 40, 32, opacity=1.0, anchor='left')
+            ul = corner_logo(LOGO_CORNER)
+            if ul is not None:
+                sh, mk = ul
+                blend_sprite(f, sh, 40 - 12 + 2, 32 - 12 + 3, opacity=1.0, anchor='left')   # very soft shadow so the light mark reads on bright footage
+                blend_sprite(f, mk, 40, 32, opacity=1.0, anchor='left')
         return f
     def close(self):
         for L in self.layers:

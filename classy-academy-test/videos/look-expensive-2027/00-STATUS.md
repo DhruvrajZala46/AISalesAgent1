@@ -1,4 +1,4 @@
-# Status: How to Actually Look Expensive in 2027 (30 Nov 2026)
+# Status: How to Actually Look Expensive in 2027 (1 Dec 2026)
 
 ## Done
 - **Script:** `03-SCRIPT.md`, 1,313 words, trimmed from the user's 2,543-word script (option a, ~10 min).
@@ -6,41 +6,69 @@
   - No guide plug.
   - Unsourced "what stylists call" claims removed.
   - What was checked in the pasted plan: `00-REFERENCE-CHECK.md`.
-- **Voice:** Kokoro af_heart at speed 0.86. A Whisper check matched the script word for word (98.2%; the differences
-  are only number formatting).
+- **Voice:** Kokoro af_heart at speed 0.86. A Whisper check matched the script word for word (98.2%).
 - **Music:** Chopin Nocturnes Op. 55 No. 2 and Op. 72 No. 1 (Musopen, CC0), 12.5 dB under the voice. No sound
-  effects, matching the reference.
-- **Edit:** `project/edit_body.py`, 90 scenes, 9:23.8.
-  - Built with the Classy layouts: number cards, caramel panels, rounded-clip splits, the white comparison
-    screen, colour circles and swap cards.
-  - The user's own logo: black intro and outro, plus a small mark top-left.
-- **Render v3:** 1920x1080, 30 fps, -14 LUFS. Every second of the video was checked on contact sheets.
-- **Thumbnails:** 3 options. T1 "Quietly Expensive / 2027 RULES" is the one recommended.
-- **Package:** `PACKAGE.md` holds the title, description with chapters, 15 tags, and the list of creator posts.
-- **Asset register:** `ASSET-REGISTER.csv` has 106 clip uses from 78 creator posts. It is rebuilt from the edit
-  by `project/register.py`.
+  effects.
+- **Edit:** `project/edit_body.py`, 9:21.9.
+- **Render v4:** 1920x1080, 30 fps, -14 LUFS. Every second was checked on contact sheets.
+- **Thumbnails v2:** 3 options, see `PACKAGE.md`. T1 "Quietly Expensive / 2027 RULES" is the one recommended.
+- **Asset register:** `ASSET-REGISTER.csv`, 108 clip uses from 80 creator posts, plus 1 post used only in the
+  thumbnail. It is rebuilt from the edit by `project/register.py`.
 
-## What changed in v3 (after the v2 review)
-- **0:08-0:10 (trench shot):** the far-away, soft part of the clip was replaced with the close, sharp part (8.4 s
-  in).
-- **0:10-0:14 ("Not flashy..."):**
-  - Before: in hookwalk18 a white car filled the frame for half a second, and then a lip gesture could read as
-    smoking.
-  - Now: ivorycamel48, a camel coat over ivory, walking out through a doorway.
-- **3:15-3:26 ("Deepen it"):**
-  - Before: the white quote stayed on screen for 10 s.
-  - Now: "Deepen it." holds for about 2 s. At "anchoring" it cuts to a rounded-clip screen, "Anchor your
-    neutrals / with one rich shade" (plum29: a white shirt with burgundy, then with a chocolate skirt).
-- **4:25-4:39 (the one-third comparison):**
-  - Before: the left freeze showed the hair-tie moment, the "do this" half of the source, and the right freeze
-    showed her turned sideways.
-  - Now: both freezes are front-facing and show the correct state. A slow push-in (5-7%) is anchored on each
-    guide line, so the lines stay on the waist.
-- **8:05 (arrival pause):** 1.1 s of empty white before the text. The text now starts with the scene.
+## v4: what changed after the user's review (1 Dec 2026)
+The review was pasted by the user. Every point was checked on the frames before anything was changed.
+
+### Opening and logo
+- **Opening:** the 2-second black logo intro was removed. The video now opens straight on the street walk; the
+  voice starts at 0:00.3.
+- **Corner logo:** the user's logo now sits without its black square. Only the black background was keyed out;
+  the mark's shape and colour are untouched (`assets/user_logo_keyed.png`), with a faint soft shadow so it reads
+  on bright footage. The outro card still uses the original file.
+
+### AI clips found and removed (never use AI)
+- **With the ✦ AI-video watermark:**
+  - blazerbutton12: the "HORN" panel and the "CUFFS" panel.
+  - goldhoops7: the "mini earrings" shot at 5:09.
+- **No watermark, but AI** (24 fps, exact 10 or 15 s lengths, product-ad polish, a face that changes mid-clip):
+  - ivorycamel48: 0:08.
+  - ivorycamel0: the title, 3:36, 4:49, and the old T1 thumbnail.
+  - crocbag38: 0:44 and the "LEATHER" panel.
+  - brooch12: the vintage brooch shot.
+  - watchwrist15: the "WATCH" panel.
+- **The check:** every remaining clip passed `aiscan.py` (all ≤ 0.06), the fps/length check, and a face-consistency
+  sheet.
+
+### Talking-to-camera clips replaced
+- over50walk33: the title and "coat you own".
+- over50walk3: the 7:04 shot, and the 4:06 shot now ends before she talks.
+- redjeans26: the "cherry & indigo" and "deep sweater" panels.
+
+### Picture now matches the words
+| Line | Now shown |
+|---|---|
+| "plum with charcoal" | plumgrey0: a burgundy sweater with grey trousers |
+| "horn" | tortoise0: a trench with horn buttons |
+| "have a tailor do it" | tailor45: a real tailor fitting |
+| "cuffs" | tailor45: the tailor pinning a sleeve |
+| "natural skin" | glowskin2 |
+| "brushed brows" | browgel46: spoolie brushing, branded tube never shown |
+| "mini earrings" | earring29 |
+| "healthy, rested" | freshface24 |
+
+### Off-brand moments removed
+| Removed | Replaced with |
+|---|---|
+| The Loewe-logo basket bag (0:33) | the montage now stops before it |
+| Wine at a bar (8:11) | cafe27: a calm pause at a café door |
+| The mini skirt (8:31) | hookwalk36 |
+| A grey mini skirt (8:43) | the long-coat part of the same clip (hookwalk33 from 12.9 s) |
+| A dinner with glasses on the table, 10 fps (the goodbye, 9:06) | cafe39: calm, at a café in an ivory coat |
+
+The same woman, hookwalk36, now opens and closes the video.
 
 ## Waiting on: creator permission (nothing has been granted yet)
-- **The status:** every row in `ASSET-REGISTER.csv` says "NOT GRANTED - request pending". The video stays a
-  private draft until each creator agrees.
+- **The status:** every row in `ASSET-REGISTER.csv` says "NOT GRANTED - request pending". The video stays a private
+  draft until each creator agrees.
 - **The message to send:** `../old-fashioned-habits/07-PERMISSION-REQUESTS.md`. Change the video name to "How to
   Actually Look Expensive in 2027".
 - **What to collect:** keep each "yes" as a screenshot and ask for the original file. Our copies are Pinterest's

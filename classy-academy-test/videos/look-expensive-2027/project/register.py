@@ -9,13 +9,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PINS = {}
 OLD = {r['clip']: r for r in csv.DictReader(open(f'{ROOT}/ASSET-REGISTER.csv'))}   # clips reused from earlier projects
 
+PIN_DIRS = [f'{ROOT}/pin', f'{ROOT}/../perm/pin']   # this video's searches, then the earlier permission-shortlist searches
+def pin_file(g):
+    for d in PIN_DIRS:
+        if os.path.exists(f'{d}/{g}.json'): return f'{d}/{g}.json'
 def pin(key):
     g, i = re.match(r'([a-z0-9]*[a-z])(\d+)$', key).groups()
-    if g not in PINS: PINS[g] = json.load(open(f'{ROOT}/pin/{g}.json'))
+    if g not in PINS: PINS[g] = json.load(open(pin_file(g)))
     return PINS[g][int(i)]
 
 def mmss(t): return f'{int(t // 60)}:{t % 60:05.2f}'
 
+OFF = getattr(edit, 'START', 0.0)
 rows = []
 for s in edit.build():
     for L in s.layers:
@@ -24,8 +29,9 @@ for s in edit.build():
         a, b = max(L.t0, s.t0), min(L.t1, s.t1)
         if b <= a: continue
         src_out = L.tin + (b - a) * L.speed
+        a, b = a - OFF, b - OFF   # times in the published video (the first OFF seconds of the timeline are cut)
         if L.hold: src_out = min(src_out, L.tin + L.hold)
-        if os.path.exists(f"{ROOT}/pin/{re.match(r'([a-z0-9]*[a-z])(\d+)$', key).group(1)}.json"):
+        if key not in OLD and pin_file(re.match(r'([a-z0-9]*[a-z])(\d+)$', key).group(1)):
             p = pin(key); link = p['src_link']; who = f"{p['creator']} (@{p['creator_user']})"
             plat = 'Instagram' if 'instagram.com' in link else 'TikTok' if 'tiktok.com' in link else 'other'
         else:

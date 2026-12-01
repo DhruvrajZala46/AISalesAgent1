@@ -151,37 +151,41 @@ def swap_card(pairs, t0, t1, name='swap'):
 def P(keys, t0, t1, ts, boxes, crops=None):
     crops = crops or [None] * len(keys)
     ts = [min(ts[0], t0 + 0.05)] + list(ts[1:])
-    return [Clip(V(k), tin, t, t1, b, 'cover', c, 'top') for (k, tin), t, b, c in zip(keys, ts, boxes, crops)]
+    # keys: (clip, in-point) or (clip, in-point, speed)
+    return [Clip(V(kk[0]), kk[1], t, t1, b, 'cover', c, 'top', speed=(kk[2] if len(kk) > 2 else 1.0)) for kk, t, b, c in zip(keys, ts, boxes, crops)]
 
 def labels(texts, ts, boxes, t1, col=None):
     col = WHITE if col is None else col
     return [Text(s, 'caps', 30, col, b[0] + b[2] / 2, b[1] + b[3] + 18, t + 0.2, t1, wdur=0.5, fout=0, tracking=6) for s, t, b in zip(texts, ts, boxes)]
 
+START = round(S('H1') - 0.3, 3)   # first rendered second: the voice starts 0.3 s into the video
+
 def build():
     sc = []
-    INTRO = S('H1') - 0.25
-    sc.append(Scene(0, INTRO, 'black', [UserLogo(0.0, INTRO + 0.3, width=470, fin=0.5, fout=0.0)], logo=False, name='intro'))
+    # The video now opens directly on the street walk (the black logo intro was removed after the user's review).
+    # The timeline before START is cut off at render/mux time (frames from START*30, audio from START).
+    sc.append(Scene(0, START, 'black', [], logo=False, name='pre_roll_cut'))
     # ---------- HOOK ----------
     t1 = Wd('H1', 'simplest')
-    sc.append(Scene(INTRO, t1 - 0.1, None, [FS('whitecream42', 0.5, INTRO, t1)], trans='dissolve', tdur=0.5, name='hook_greycoat'))
+    sc.append(Scene(START, t1 - 0.1, None, [FS('whitecream42', 0.5, START, t1)], trans='cut', name='hook_greycoat'))
     sc.append(Scene(t1 - 0.1, S('H1b') - 0.1, None, [FS('over50walk14', 8.4, t1 - 0.1, S('H1b'))], trans='dissolve', name='hook_trench'))
     tw = Wd('H1b', 'moment')
-    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('ivorycamel48', 0.3, S('H1b') - 0.1, tw)], trans='dissolve', name='not_flashy'))
+    sc.append(Scene(S('H1b') - 0.1, tw - 0.1, None, [FS('hookwalk36', 0.3, S('H1b') - 0.1, tw)], trans='dissolve', name='not_flashy'))
     sc.append(Scene(tw - 0.1, S('H2') - 0.1, None, [FS('hookwalk12', 0.3, tw - 0.1, S('H2'))], trans='dissolve', name='walk_by'))
     tb, tm = Wd('H2', 'beige'), Wd('H2', 'minimalism')
     sc.append(Scene(S('H2') - 0.1, S('H2b') - 0.1, 'caramel',
                     P([('ivorycamel43', 0.4), ('ivorycamel15', 0.4), ('ivorycamel19', 1.0)], S('H2') - 0.1, S('H2b'),
                       [S('H2') + 0.4, tb - 0.1, tm - 0.1], PANEL3), trans='dissolve', name='beige_formula'))
-    sc.append(Scene(S('H2b') - 0.1, S('H3') - 0.1, None, [FS('beige42', 1.0, S('H2b') - 0.1, S('H3'))], trans='dissolve', name='same_uniform'))
+    sc.append(Scene(S('H2b') - 0.1, S('H3') - 0.1, None, [FS('beige42', 0.3, S('H2b') - 0.1, S('H3'), speed=0.68)], trans='dissolve', name='same_uniform'))
     tsh, tdw, tdt = Wd('H3', 'shifted'), Wd('H3', 'designer'), Wd('H3', 'details')
     sc.append(Scene(S('H3') - 0.1, tsh + 0.6, None, [FS('texture42', 7.5, S('H3') - 0.1, tsh + 0.7)], trans='dissolve', name='shifted'))
     sc.append(Scene(tsh + 0.6, tdt - 1.0, None, [FS('over50walk3', 1.0, tsh + 0.6, tdt - 0.9)], trans='dissolve', name='no_designer'))
-    sc.append(Scene(tdt - 1.0, S('H4') - 0.1, None, [FS('crocbag38', 0.5, tdt - 1.0, S('H4'))], trans='dissolve', name='small_details'))
+    sc.append(Scene(tdt - 1.0, S('H4') - 0.1, None, [FS('over50walk36', 9.8, tdt - 1.0, S('H4'))], trans='dissolve', name='small_details'))
     tt = S('H4') - 0.1; te = E('H4') + 0.3; tmid = Wd('H4', 'today')
     T1 = Text('The Classy Elegance', 'serif', 46, WHITE, W / 2, 330, tt + 0.4, te, wdur=0.3, fout=0.4, shadow=True, fade_in=True)
     T2 = Text('How to Actually Look', 'script', 112, WHITE, W / 2, 400, tmid, te, wdur=0.7, fout=0.4, shadow=True)
     T3 = Text('Expensive in 2027', 'script', 124, WHITE, W / 2, 540, tmid + 0.6, te, wdur=0.7, fout=0.4, shadow=True)
-    sc.append(Scene(tt, te, None, [FS('over50walk33', 1.2, tt, tmid + 0.2), FS('texture38', 10.0, tmid, te), Dim(0.25, tt, te), T1, T2, T3],
+    sc.append(Scene(tt, te, None, [FS('whitecream6', 1.0, tt, tmid + 0.2), FS('texture38', 10.0, tmid, te), Dim(0.25, tt, te), T1, T2, T3],
                     trans='dissolve', name='title'))
     sc.append(Scene(te, E('H5') + 0.45, 'caramel',
                     P([('cableknit29', 1.0), ('texture42', 3.0), ('beltcoat24', 1.0)], te, E('H5') + 0.5,
@@ -202,7 +206,7 @@ def build():
     k1, k2, k3, k4 = Wd('A4', 'ribbed'), Wd('A4', 'satin'), Wd('A4', 'suede'), Wd('A4', 'croc')
     ts = [k1 - 0.1, k2 - 0.1, k3 - 0.1, k4 - 0.1]
     sc.append(Scene(S('A4') - 0.1, S('A5') - 0.1, 'caramel',
-                    P([('cableknit29', 9.0), ('texture13', 7.0), ('suedeboots41', 4.4), ('crocbag38', 5.0)], S('A4') - 0.1, S('A5'), ts, P4,
+                    P([('cableknit29', 9.0), ('texture13', 7.0), ('suedeboots41', 4.4), ('crocbag20', 6.0)], S('A4') - 0.1, S('A5'), ts, P4,
                       [None, (0, 400, 720, 880), (0, 500, 720, 780), None]) +
                     labels(['KNIT', 'SATIN', 'SUEDE', 'LEATHER'], ts, P4, S('A5')), trans='dissolve', name='three_textures'))
     c1, c2, c3 = Wd('A5', 'black'), Wd('A5', 'cream'), Wd('A5', 'chocolate')
@@ -228,18 +232,18 @@ def build():
     sc.append(rsplit('over50walk33', 15.0, S('B3') - 0.1, S('B4') - 0.1, [('It often isn\'t the fabric.', 'serif', 54, S('B3') + 0.2),
                                                                         ('It\'s the buttons.', 'script', 110, Wd('B3', 'buttons') - 0.3)], name='its_buttons'))
     tsw = Wd('B4', 'tortoise')
-    sc.append(Scene(S('B4') - 0.1, tsw - 0.1, None, [FS('over50walk33', 4.7, S('B4') - 0.1, tsw)], trans='dissolve', name='coat_you_own'))
+    sc.append(Scene(S('B4') - 0.1, tsw - 0.1, None, [FS('tortoise36', 0.2, S('B4') - 0.1, tsw)], trans='dissolve', name='coat_you_own'))
     b1, b2, b3 = Wd('B4', 'tortoise'), Wd('B4', 'horn'), Wd('B4', 'gold')
     sc.append(Scene(tsw - 0.1, S('B5') - 0.1, 'caramel',
-                    P([('tortoise3', 2.2), ('blazerbutton12', 3.4), ('blazerbutton7', 1.0)], tsw - 0.1, S('B5'), [b1 - 0.1, b2 - 0.1, b3 - 0.1], PANEL3) +
+                    P([('tortoise3', 2.2), ('tortoise0', 0.0), ('blazerbutton7', 1.0)], tsw - 0.1, S('B5'), [b1 - 0.1, b2 - 0.1, b3 - 0.1], PANEL3) +
                     labels(['TORTOISESHELL', 'HORN', 'BRUSHED GOLD'], [b1 - 0.1, b2 - 0.1, b3 - 0.1], PANEL3, S('B5')), trans='cut', name='buttons'))
     tsu = Wd('B5', 'suddenly')
-    sc.append(Scene(S('B5') - 0.1, tsu - 0.1, None, [FS('sewing17', 0.6, S('B5') - 0.1, tsu)], trans='dissolve', name='swap_buttons'))
+    sc.append(Scene(S('B5') - 0.1, tsu - 0.1, None, [FS('tailor45', 0.5, S('B5') - 0.1, tsu)], trans='dissolve', name='swap_buttons'))
     sc.append(Scene(tsu - 0.1, S('B6') - 0.1, None, [FS('ivorycamel5', 1.8, tsu - 0.1, S('B6'))], trans='dissolve', name='custom_made'))
     s1, s2, s3 = Wd('B6', 'seams'), Wd('B6', 'cuffs'), Wd('B6', 'pleats')
     tw_ = Wd('B6', 'whispers')
     sc.append(Scene(S('B6') - 0.1, tw_ - 0.6, 'caramel',
-                    P([('blazerbutton26', 4.0), ('blazerbutton12', 0.4), ('pleats6', 1.0)], S('B6') - 0.1, tw_ - 0.5, [s1 - 0.1, s2 - 0.1, s3 - 0.1], PANEL3,
+                    P([('blazerbutton26', 4.0), ('tailor45', 5.0), ('pleats6', 1.0)], S('B6') - 0.1, tw_ - 0.5, [s1 - 0.1, s2 - 0.1, s3 - 0.1], PANEL3,
                       [None, None, (0, 300, 720, 980)]) +
                     labels(['SEAMS', 'CUFFS', 'PLEATS'], [s1 - 0.1, s2 - 0.1, s3 - 0.1], PANEL3, tw_ - 0.5), trans='dissolve', name='seams_cuffs_pleats'))
     sc.append(rsplit('blazerbutton26', 1.0, tw_ - 0.6, E('B6') + 0.45, [('True elegance', 'serif', 56, tw_ - 0.6), ('whispers in the details.', 'script', 92, tw_ - 0.2)],
@@ -264,13 +268,13 @@ def build():
     q1, q2, q3, q4 = Wd('C4', 'plum'), Wd('C4', 'forest'), Wd('C4', 'espresso'), Wd('C4', 'cherry')
     qs = [q1 - 0.1, q2 - 0.1, q3 - 0.1, q4 - 0.1]
     sc.append(Scene(S('C4') - 0.1, S('C5') - 0.1, 'caramel',
-                    P([('plum28', 0.3), ('texture7', 10.0), ('texture1', 7.5), ('redjeans26', 0.8)], S('C4') - 0.1, S('C5'), qs, P4) +
+                    P([('plumgrey0', 24.0, 0.82), ('texture7', 10.0), ('texture1', 7.5), ('redjeans25', 3.0)], S('C4') - 0.1, S('C5'), qs, P4) +
                     labels(['PLUM & CHARCOAL', 'FOREST & CAMEL', 'ESPRESSO & IVORY', 'CHERRY & INDIGO'], qs, P4, S('C5')), trans='dissolve', name='colour_pairs'))
     tk = Wd('C5', 'burgundy')
-    sc.append(Scene(S('C5') - 0.1, tk - 0.1, None, [FS('ivorycamel0', 5.6, S('C5') - 0.1, tk)], trans='dissolve', name='keep_neutrals'))
+    sc.append(Scene(S('C5') - 0.1, tk - 0.1, None, [FS('tortoise23', 7.5, S('C5') - 0.1, tk)], trans='dissolve', name='keep_neutrals'))
     r1, r2, r3 = Wd('C5', 'burgundy'), Wd('C5', 'green'), Wd('C5', 'chocolate')
     sc.append(Scene(tk - 0.1, E('C5') + 0.45, 'caramel',
-                    P([('redjeans26', 6.5), ('texture7', 6.0), ('burgundybag16', 2.6)], tk - 0.1, E('C5') + 0.5, [r1 - 0.1, r2 - 0.1, r3 - 0.1], PANEL3) +
+                    P([('cherryindigo20', 6.0), ('texture7', 6.0), ('burgundybag16', 2.6)], tk - 0.1, E('C5') + 0.5, [r1 - 0.1, r2 - 0.1, r3 - 0.1], PANEL3) +
                     labels(['A DEEP SWEATER', 'A GREEN PIECE', 'A RICH BAG'], [r1 - 0.1, r2 - 0.1, r3 - 0.1], PANEL3, E('C5') + 0.5),
                     trans='dissolve', out_white=0.5, name='one_rich_piece'))
 
@@ -281,7 +285,7 @@ def build():
     sc.append(Scene(t0, S('D3') - 0.1, 'caramel',
                     P([('boxy9', 0.4), ('boxy22', 0.5), ('tuck39', 0.5)], t0, S('D3'), [t0 + 0.1, o1 - 0.1, o2 - 0.1], PANEL3,
                       [None, None, (0, 330, 720, 950)]), trans='cut', name='oversized'))
-    sc.append(Scene(S('D3') - 0.1, S('D4') - 0.1, None, [FS('over50walk3', 11.0, S('D3') - 0.1, S('D4'))], trans='dissolve', name='hides_shape'))
+    sc.append(Scene(S('D3') - 0.1, S('D4') - 0.1, None, [FS('over50walk3', 9.5, S('D3') - 0.1, S('D4'), speed=0.8)], trans='dissolve', name='hides_shape'))
     tf = Wd('D5', 'middle') + 0.5
     sc.append(white_quote([('If you remember only one trick,', 'serif', 54, S('D4')), ('make it this one.', 'script', 100, Wd('D4', 'make') - 0.2)],
                           S('D4') - 0.1, S('D5') - 0.1, trans='dissolve'))
@@ -298,7 +302,7 @@ def build():
                     P([('tuck31', 6.0), ('beltcoat18', 14.0), ('cardigan13', 6.0)], S('D7') - 0.1, S('D8'), [S('D7') + 0.3, tie - 0.1, card_ - 0.1], PANEL3,
                       [None, (0, 0, 720, 1050), None]) +
                     labels(['TUCK', 'BELT', 'CROP'], [S('D7') + 0.3, tie - 0.1, card_ - 0.1], PANEL3, S('D8')), trans='dissolve', name='tuck_belt_crop'))
-    sc.append(Scene(S('D8') - 0.1, S('D9') - 0.1, None, [FS('ivorycamel0', 0.5, S('D8') - 0.1, S('D9'))], trans='dissolve', name='longer_legs'))
+    sc.append(Scene(S('D8') - 0.1, S('D9') - 0.1, None, [FS('cardigan13', 2.0, S('D8') - 0.1, S('D9'))], trans='dissolve', name='longer_legs'))
     tj = Wd('D9', 'pair')
     sc.append(Scene(S('D9') - 0.1, E('D9') + 0.45, 'caramel',
                     P([('midi3', 1.0), ('cableknit2', 9.0)], S('D9') - 0.1, E('D9') + 0.5, [S('D9') + 0.2, tj - 0.1], PANEL2),
@@ -308,18 +312,18 @@ def build():
     sc.append(card(5, 'One Heirloom Piece', E('D9') + 0.45, E('E1') + 0.45))
     t0 = E('E1') + 0.45; tpz = Wd('E2', 'personal')
     tm2 = (t0 + tpz - 1.5) / 2
-    sc.append(Scene(t0, tm2, None, [FS('goldhoops7', 1.0, t0, tm2 + 0.1)], name='mini_earrings'))
+    sc.append(Scene(t0, tm2, None, [FS('earring29', 0.0, t0, tm2 + 0.1)], name='mini_earrings'))
     sc.append(Scene(tm2, tpz - 1.5, None, [FS('goldjewelry21', 0.5, tm2, tpz - 1.4)], trans='dissolve', name='mini_chains'))
     sc.append(Scene(tpz - 1.5, S('E3') - 0.1, None, [FS('silver29', 1.5, tpz - 1.5, S('E3'))], trans='dissolve', name='personal_piece'))
     e1, e2, e3, e4 = Wd('E3', 'brooch'), Wd('E3', 'scarf'), Wd('E3', 'watch'), Wd('E3', 'pearls')
     sc.append(Scene(S('E3') - 0.1, S('E4') - 0.1, 'caramel',
-                    P([('brooch25', 2.0), ('scarfbag3', 0.8), ('watchwrist15', 2.0), ('pearls1', 0.4)], S('E3') - 0.1, S('E4'),
+                    P([('brooch25', 2.0), ('scarfbag3', 0.8), ('twotone0', 4.8), ('pearls1', 0.4)], S('E3') - 0.1, S('E4'),
                       [e1 - 0.1, e2 - 0.1, e3 - 0.1, e4 - 0.1], P4) +
                     labels(['BROOCH', 'SILK SCARF', 'WATCH', 'PEARLS'], [e1 - 0.1, e2 - 0.1, e3 - 0.1, e4 - 0.1], P4, S('E4')), trans='dissolve', name='heirlooms'))
     sc.append(rsplit('silver29', 8.0, S('E4') - 0.1, S('E5') - 0.1, [('Keep the outfit calm.', 'serif', 54, S('E4')),
                                                                     ('Let one piece speak.', 'script', 96, Wd('E4', 'focal') - 0.6)], name='restraint'))
     tst = Wd('E5', 'story')
-    sc.append(Scene(S('E5') - 0.1, tst - 1.0, None, [FS('brooch12', 0.5, S('E5') - 0.1, tst - 0.9)], trans='dissolve', name='vintage_brooch'))
+    sc.append(Scene(S('E5') - 0.1, tst - 1.0, None, [FS('brooch6', 6.2, S('E5') - 0.1, S('E5') + 2.5, speed=0.36), FS('brooch6', 10.0, S('E5') + 2.4, tst - 0.9, speed=0.4)], trans='dissolve', name='vintage_brooch'))
     sc.append(rsplit('pearls20', 0.5, tst - 1.0, E('E5') + 0.45, [('When it has a story,', 'serif', 54, tst - 0.9),
                                                                  ('nobody wonders what it cost.', 'script', 84, Wd('E5', 'wonders') - 0.3)],
                      out_white=0.5, name='story'))
@@ -358,11 +362,10 @@ def build():
     gl[0].t0 = min(gl[0].t0, t0 + 0.2)
     gl.append(Text('high effort, not effortless polish', 'script', 84, INK, W / 2, 640, Wd('G2', 'signal') - 0.2, tx - 0.4, wdur=0.8, fout=0))
     sc.append(Scene(t0, tx - 0.4, 'white', gl, logo=False, trans='cut', name='overdone'))
-    sc.append(Scene(tx - 0.4, S('G3') - 0.1, None, [FS('over50walk3', 20.0, tx - 0.4, S('G3'))], trans='dissolve', name='healthy_rested'))
+    sc.append(Scene(tx - 0.4, S('G3') - 0.1, None, [FS('freshface24', 0.5, tx - 0.4, S('G3'))], trans='dissolve', name='healthy_rested'))
     g1, g2, g3 = Wd('G3', 'hydrated'), Wd('G3', 'brushed'), Wd('G3', 'nails')
     sc.append(Scene(S('G3') - 0.1, S('G4') - 0.1, 'caramel',
-                    P([('naturalmakeup22', 11.0), ('naturalmakeup49', 9.0), ('milkynails4', 1.0)], S('G3') - 0.1, S('G4'), [g1 - 0.1, g2 - 0.1, g3 - 0.1], PANEL3,
-                      [(0, 40, 720, 860), (0, 300, 720, 980), None]) +
+                    P([('glowskin2', 0.0, 0.41), ('browgel46', 8.4, 0.6), ('milkynails4', 1.0)], S('G3') - 0.1, S('G4'), [g1 - 0.1, g2 - 0.1, g3 - 0.1], PANEL3) +
                     labels(['NATURAL SKIN', 'BRUSHED BROWS', 'CLEAN NAILS'], [g1 - 0.1, g2 - 0.1, g3 - 0.1], PANEL3, S('G4')), trans='dissolve', name='basics'))
     sc.append(Scene(S('G4') - 0.1, S('G5') - 0.1, 'caramel',
                     P([('lowbun3', 17.5), ('blowout11', 5.0)], S('G4') - 0.1, S('G5'), [S('G4'), Wd('G4', 'blowout') - 0.1], PANEL2), trans='dissolve', name='hair'))
@@ -385,16 +388,16 @@ def build():
     sc.append(Scene(S('I3') - 0.1, ta - 0.1, 'white', [Text('the two-second', 'serif', 56, INK, W / 2, 400, S('I3') + 0.15, ta - 0.1, wdur=0.5, fout=0),
                                                        Text('arrival pause', 'script', 120, INK, W / 2, 480, Wd('I3', 'arrival') - 0.2, ta - 0.1, wdur=0.7, fout=0)],
                     logo=False, trans='dissolve', name='arrival_title'))
-    sc.append(Scene(ta - 0.1, tsd - 0.3, None, [FS('cafe15', 0.3, ta - 0.1, tsd - 0.2)], trans='dissolve', name='walk_in'))
-    sc.append(Scene(tsd - 0.3, S('I4') - 0.1, None, [FS('restaurant6', 1.0, tsd - 0.3, S('I4'))], trans='dissolve', name='breathe'))
+    sc.append(Scene(ta - 0.1, tsd - 0.3, None, [FS('tortoise23', 0.3, ta - 0.1, tsd - 0.2)], trans='dissolve', name='walk_in'))
+    sc.append(Scene(tsd - 0.3, S('I4') - 0.1, None, [FS('cafe27', 0.2, tsd - 0.3, S('I4'), speed=0.85)], trans='dissolve', name='breathe'))
     sc.append(swap_card([('"Sorry I\'m late."', '"Thank you for waiting."', S('I4') + 0.2, Wd('I4', 'thank') - 0.1),
                          ('"Sorry to bother you."', '"Do you have a quick moment?"', Wd('I4', 'sorry', 2) - 0.1, Wd('I4', 'quick') - 0.6)],
                         S('I4') - 0.1, S('I5') - 0.1, name='apology'))
     sc.append(Scene(S('I5') - 0.1, S('I6') - 0.1, None, [FS('cafe3', 4.0, S('I5') - 0.1, S('I6'))], trans='dissolve', name='same_warmth'))
     tch, tqc = Wd('I6', 'choosing'), Wd('I6', 'quiet')
-    sc.append(Scene(S('I6') - 0.1, tch - 0.1, None, [FS('plum21', 1.0, S('I6') - 0.1, tch)], trans='dissolve', name='not_perfection'))
+    sc.append(Scene(S('I6') - 0.1, tch - 0.1, None, [FS('hookwalk36', 6.0, S('I6') - 0.1, tch, speed=0.85)], trans='dissolve', name='not_perfection'))
     sc.append(Scene(tch - 0.1, tqc - 0.3, None, [FS('whitenavy5', 12.0, tch - 0.1, tqc - 0.2)], trans='dissolve', name='intention'))
-    sc.append(Scene(tqc - 0.3, E('I6') + 0.5, None, [FS('hookwalk33', 9.0, tqc - 0.3, E('I6') + 0.6)], trans='dissolve', name='quiet_confidence'))
+    sc.append(Scene(tqc - 0.3, E('I6') + 0.5, None, [FS('hookwalk33', 12.9, tqc - 0.3, E('I6') + 0.6)], trans='dissolve', name='quiet_confidence'))
 
     # ---------- ENDING ----------
     tn = Wd('Z1', 'neutrals')
@@ -403,8 +406,8 @@ def build():
                     trans='dissolve', name='which_shift'))
     sc.append(Scene(tn - 0.6, S('Z2') - 0.1, None, [FS('texture10', 10.0, tn - 0.6, S('Z2'))], trans='dissolve', name='colour_texture'))
     tth = Wd('Z2', 'thank')
-    sc.append(Scene(S('Z2') - 0.1, tth - 0.2, None, [FS('cafe40', 0.3, S('Z2') - 0.1, tth - 0.1)], trans='dissolve', name='like_subscribe'))
-    sc.append(Scene(tth - 0.2, E('Z2') + 0.5, None, [FS('restaurant2', 0.5, tth - 0.2, E('Z2') + 0.6)], trans='dissolve', name='goodbye'))
+    sc.append(Scene(S('Z2') - 0.1, tth - 0.2, None, [FS('cafe40', 0.1, S('Z2') - 0.1, tth - 0.1, speed=0.56)], trans='dissolve', name='like_subscribe'))
+    sc.append(Scene(tth - 0.2, E('Z2') + 0.5, None, [FS('cafe39', 3.0, tth - 0.2, tth + 2.8, speed=0.9), FS('cafe39', 7.4, tth + 2.7, E('Z2') + 0.6, speed=0.45)], trans='dissolve', name='goodbye'))
     sc.append(Scene(E('Z2') + 0.5, DUR, 'black', [UserLogo(E('Z2') + 0.5, DUR, width=470, fin=0.8, fout=0.8)], logo=False, trans='dissolve', tdur=0.8, name='outro'))
     for a, b in zip(sc, sc[1:]):
         assert b.t0 > a.t0, (a.name, b.name, a.t0, b.t0)
