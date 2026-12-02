@@ -7,24 +7,32 @@ To try with Test & compare:
 - *8 Winter Color Combos That Look Expensive (Stop Wearing Only Black)*
 - *8 Winter Color Combos That Look Expensive*: the short one, which shows in full on phones.
 
-## Thumbnails
-Files: `thumb/out2/` in the work folder. They're built by `project/make2.py`.
+## Thumbnails v2 (2 Dec 2026, rebuilt to the user's brief)
+Files: `thumb/out3/` in the work folder. Built by `project/thumbv2.py`; frames found with `project/framefind.py`.
 
-1. **T1 (recommended):** "Winter Color Combos" / **LOOK EXPENSIVE** / *no matter your budget*.
-2. **T2:** "Stop Wearing" / **ONLY BLACK** / *8 winter colours that look expensive*.
-3. **T3:** "8 Winter" / **COLOR COMBOS** / *that instantly look expensive*.
+**Layout:** 1280x720, 3 panels split by two 2 px white lines. All panels use the same waist-up scale with the eye line at
+22% from the top. A feathered dark band (32%-72%, peak 0.38) sits behind the text only, inside a 7.5% side margin.
+**Grade:** brightness matched per panel, contrast +11%, saturation +7%, slight warmth.
 
-**How they're made:**
-- real frames from clips that passed every AI check;
-- every face sits above the text;
-- no logo, no asterisks, no underline, and a soft shadow behind the text.
+1. **T1_winter-combos_v2:** WINTER COLOR COMBOS / **LOOK EXPENSIVE** / *no matter your budget*
+   - plumgreyb0 @30.25: plum knit + light grey trousers;
+   - **plumgreycoat21 @8.9 (center):** smiling woman over 50, cranberry knit + heather charcoal coat;
+   - greyoverplum29 @19.25: burgundy knit + grey tweed jacket.
+2. **T2_only-black_v2 (primary hook):** STOP WEARING / **ONLY BLACK** / *8 winter colors that look expensive*
+   - greyoverplum29 @16.75: burgundy knit + grey jacket;
+   - **ivorycamel15 @4.0 (center):** smiling woman over 50, camel knit + creamy ivory trousers;
+   - burgbag4 @12.5: warm taupe blazer + ivory + cranberry bag.
+3. **T3_color-combos_v2:** 8 WINTER / **COLOR COMBOS** / *that instantly look expensive*
+   - plumgreyb0 @28.75: plum knit + light grey trousers;
+   - **plumgreycoat21 @9.2 (center):** the same woman as T1, cranberry + charcoal;
+   - ivorycamel15 @4.25: camel knit + creamy ivory.
 
-**Frames, left to right** (clip @ second):
-- **T1:** tortoise23 @12, silverplum21 @7, emeraldcoat41 @3.5
-- **T2:** charcoalblack14 @2.4, ivorycamel15 @0.8, beigeburg29 @10
-- **T3:** plumgreyb8 @2, greyoverplum29 @14.5, bluecharcoal30 @2.5
+**Note on plumgreycoat21:** her head is near the top of the source frame. To give the same headroom as the other
+panels, 55 px of the plain white wall above her was extended by repeating the frame's top rows and blurring them.
+Nothing about her or her outfit was changed.
 
-All of these posts are in `ASSET-REGISTER.csv`.
+All of these posts are in `ASSET-REGISTER.csv` except plumgreycoat21
+(https://www.instagram.com/reel/DBVnMy6ITBg/, Blog4over40), which is used only in the thumbnails and needs permission too.
 
 ## Description
 ```
