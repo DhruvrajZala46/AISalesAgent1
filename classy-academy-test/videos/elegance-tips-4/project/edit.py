@@ -103,7 +103,7 @@ def build():
     sc.append(single(('modestoutfit36', 2.0), S('s31') - 0.1, S('s32') - 0.1, 'what_you_reveal'))
     sc.append(single(('tailored3', 0.3), S('s32') - 0.1, S('s33') - 0.1, 'women_you_admire'))
     sc.append(single(('tailored47', 1.5), S('s33') - 0.1, S('s34') - 0.1, 'no_attention'))
-    sc.append(thirds([('knitdress21', 0.5), ('necklinedress3', 1.0), ('slitskirt3', 0.3)],
+    sc.append(thirds([('knitdress21', 0.5), ('necklinedress3', 1.0), ('slitskirt44', 3.5)],
                      [0, at('s34', 'neckline'), at('s34', 'slit')], S('s34') - 0.1, S('s35') - 0.1, 'skims_neckline_slit'))
     sc.append(qsplit(('knitdress23', 15.0), [([('a quiet ', SER), ('confidence', SCR)], S('s35') + 0.2),
                                               ([('in leaving something', SER)], at('s35', 'leaving')),
@@ -120,7 +120,7 @@ def build():
     sc.append(qalone([([('the easiest trick of all', SER)], S('s44') + 0.1),
                       ([('neutral colors & ', SER), ('monochrome', SCR)], S('s45'))], S('s44') - 0.1, S('s46') - 0.1, 'monochrome'))
     ta = at('s46', 'attention', pre=0.5)
-    sc.append(thirds([('whitewalk39', 1.0, 0.9), ('camelmono43', 0.3, 0.8), ('blackoutfit4', 2.5, 0.75)],
+    sc.append(thirds([('gettingready15', 1.0), ('camelmono43', 0.3, 0.8), ('blackoutfit4', 2.5, 0.75)],
                      [0, at('s46', 'camel'), at('s46', 'black')], S('s46') - 0.1, ta, 'cream_camel_black'))
     sc.append(single(('blackdress24', 0.5), ta, S('s47') - 0.1, 'shape_and_fabric'))
     sc.append(qsplit(('elegwalk21', 0.1, 0.8), [([("true elegance isn't about", SER)], S('s47') + 0.2),
@@ -135,6 +135,7 @@ def build():
     sc.append(single(('silverhair31', 18.0), S('s53') - 0.1, S('s54') - 0.1, 'only_grows'))
     sc.append(single(('readbed36', 1.0), S('s54') - 0.1, S('s55') - 0.1, 'reading'))
     sc.append(single(('readbed40', 0.5), S('s55') - 0.1, S('s56') - 0.1, 'nonfiction'))
+    sc[-1].layers[0].crop = (0, 560, 720, 720)   # the open book and hands only; the laptop screen above is left out
     sc.append(single(('readingbook30', 1.0), S('s56') - 0.1, S('s57') - 0.1, 'wiser'))
     sc.append(qalone([([('The ', SER), ('7 Habits', SCR), (' of', SER)], at('s57', 'seven', pre=0.3)),
                       ([('Highly Effective People', SER)], at('s57', 'highly', pre=0.2)),
