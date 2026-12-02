@@ -1,0 +1,54 @@
+[
+ {
+  "out": "T1_something_about_her.jpg",
+  "photo": "coffeecafe16_2.2.png",
+  "crop": [
+   0,
+   215,
+   600,
+   568
+  ],
+  "top": "Something",
+  "script": "about her",
+  "top_size": 112,
+  "script_size": 150,
+  "top_y": 215,
+  "script_y": 345,
+  "text_cx": 300
+ },
+ {
+  "out": "T2_she_has_class.jpg",
+  "photo": "blackoutfit32_5.6.png",
+  "crop": [
+   0,
+   40,
+   720,
+   682
+  ],
+  "top": "She Has",
+  "script": "Class",
+  "top_size": 120,
+  "script_size": 220,
+  "top_y": 175,
+  "script_y": 300,
+  "text_cx": 290,
+  "bright": 1.0
+ },
+ {
+  "out": "T3_ageless_grace.jpg",
+  "photo": "silverhair8_3.6.png",
+  "crop": [
+   140,
+   0,
+   580,
+   550
+  ],
+  "top": "Ageless",
+  "script": "grace",
+  "top_size": 120,
+  "script_size": 210,
+  "top_y": 185,
+  "script_y": 310,
+  "text_cx": 290
+ }
+]

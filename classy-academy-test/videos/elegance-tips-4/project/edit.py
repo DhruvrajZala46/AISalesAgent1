@@ -60,7 +60,7 @@ def build():
     sc.append(single(('tailored48', 0.5), 0.0, S('s1') - 0.1, 'met_a_woman', grow=True))
     sc.append(thirds([('whitewalk29', 5.0), ('whitewalk37', 0.5), ('elegwalk13', 0.3)],
                      [0, at('s1', 'trying'), at('s1', 'polished')], S('s1') - 0.1, S('s2') - 0.1, 'not_flashy'))
-    sc.append(single(('oldmoney43', 0.3), S('s2') - 0.1, S('s3') - 0.1, 'not_one_big_thing'))
+    sc.append(single(('gettingready4', 0.0, 0.85), S('s2') - 0.1, S('s3') - 0.1, 'not_one_big_thing'))
     sc.append(single(('handcream43', 2.0), S('s3') - 0.1, S('s4') - 0.2, 'small_habits'))
     t0, t1 = S('s4') - 0.2, S('s6') - 0.1      # title over the clip (B 0:18); a vertical source is shown sharp over its own blurred copy
     T1 = Text('Welcome to', 'serif', 40, WHITE, W / 2, 400, t0 + 0.3, t1, wdur=0.4, fout=0.4, shadow=True, fade_in=True)
@@ -99,10 +99,10 @@ def build():
     # ---------------- 2. DRESS MODESTLY ----------------
     sc += point_break('s26', 's27', '2. Dress Modestly', 'card2')
     sc.append(single(('knitdress35', 8.0), E('s27') + 0.75, S('s30') - 0.1, 'lets_be_honest', grow=True))
-    sc.append(pair([('knitdress0', 0.5), ('modestoutfit29', 9.0)], [0, at('s30', 'following')], S('s30') - 0.1, S('s31') - 0.1, 'not_hiding'))
+    sc.append(pair([('camelmono17', 4.8, 0.95), ('modestoutfit29', 9.0)], [0, at('s30', 'following')], S('s30') - 0.1, S('s31') - 0.1, 'not_hiding'))
     sc.append(single(('modestoutfit36', 2.0), S('s31') - 0.1, S('s32') - 0.1, 'what_you_reveal'))
     sc.append(single(('tailored3', 0.3), S('s32') - 0.1, S('s33') - 0.1, 'women_you_admire'))
-    sc.append(single(('tailored47', 1.5), S('s33') - 0.1, S('s34') - 0.1, 'no_attention'))
+    sc.append(single(('modestdress29', 0.2, 0.9), S('s33') - 0.1, S('s34') - 0.1, 'no_attention'))
     sc.append(thirds([('knitdress21', 0.5), ('necklinedress3', 1.0), ('slitskirt44', 3.5)],
                      [0, at('s34', 'neckline'), at('s34', 'slit')], S('s34') - 0.1, S('s35') - 0.1, 'skims_neckline_slit'))
     sc.append(qsplit(('knitdress23', 15.0), [([('a quiet ', SER), ('confidence', SCR)], S('s35') + 0.2),
@@ -111,8 +111,8 @@ def build():
                      S('s35') - 0.1, S('s36') - 0.1, 'quiet_confidence'))
     sc.append(qalone([([("Here's a simple rule I love", SER)], S('s36') + 0.1),
                       ([('show ', SER), ('one thing', SCR), (' at a time', SER)], S('s37') + 0.05)], S('s36') - 0.1, S('s38') - 0.1, 'one_thing'))
-    sc.append(pair([('skirtknit12', 5.0), ('modestoutfit39', 1.0)], [0, at('s38', 'soft')], S('s38') - 0.1, S('s39') - 0.1, 'skirt_and_knit'))
-    sc.append(pair([('offshoulder4', 1.0), ('offshoulder14', 0.2, 0.75)], [0, at('s39', 'pair')], S('s39') - 0.1, S('s40') - 0.1, 'off_shoulder'))
+    sc.append(single(('slitskirt35', 9.0), S('s38') - 0.1, S('s39') - 0.1, 'skirt_and_knit'))
+    sc.append(pair([('offshoulder4', 1.0), ('offshoulder35', 2.0)], [0, at('s39', 'pair')], S('s39') - 0.1, S('s40') - 0.1, 'off_shoulder'))
     sc.append(single(('offshoulder19', 1.0), S('s40') - 0.1, S('s41') - 0.1, 'one_focal_point'))
     sc.append(single(('offshoulder16', 9.0), S('s41') - 0.1, S('s42') - 0.1, 'too_much'))
     sc.append(single(('tailored0', 2.0), S('s42') - 0.1, S('s43') - 0.1, 'fit_matters'))
@@ -123,7 +123,7 @@ def build():
     sc.append(thirds([('gettingready15', 1.0), ('camelmono43', 0.3, 0.8), ('blackoutfit4', 2.5, 0.75)],
                      [0, at('s46', 'camel'), at('s46', 'black')], S('s46') - 0.1, ta, 'cream_camel_black'))
     sc.append(single(('blackdress24', 0.5), ta, S('s47') - 0.1, 'shape_and_fabric'))
-    sc.append(qsplit(('elegwalk21', 0.1, 0.8), [([("true elegance isn't about", SER)], S('s47') + 0.2),
+    sc.append(qsplit(('blackoutfit32', 0.5, 0.9), [([("true elegance isn't about", SER)], S('s47') + 0.2),
                                                   ([('how much you ', SER), ('show', SCR)], at('s47', 'much', pre=0.3)),
                                                   ([("it's how ", SER), ('confident', SCR), (' you feel', SER)], S('s48') + 0.2)],
                      S('s47') - 0.1, E('s48') + 0.35, 'confident', fout=0.8))
@@ -131,7 +131,7 @@ def build():
     sc += point_break('s48', 's49', '3. Intelligence Is Beauty', 'card3')
     sc.append(single(('readingbook47', 0.3, 0.7), E('s49') + 0.75, S('s51') - 0.1, 'my_favorite', grow=True))
     sc.append(single(('talkhands39', 2.0), S('s51') - 0.1, S('s52') - 0.1, 'the_way_she_spoke'))
-    sc.append(pair([('dinnerfriends10', 0.8), ('handshake22', 0.3)], [0, at('s52', 'listened')], S('s52') - 0.1, S('s53') - 0.1, 'curiosity'))
+    sc.append(pair([('dinnerfriends10', 0.8), ('listening29', 4.0)], [0, at('s52', 'listened')], S('s52') - 0.1, S('s53') - 0.1, 'curiosity'))
     sc.append(single(('silverhair31', 18.0), S('s53') - 0.1, S('s54') - 0.1, 'only_grows'))
     sc.append(single(('readbed36', 1.0), S('s54') - 0.1, S('s55') - 0.1, 'reading'))
     sc.append(single(('readbed40', 0.5), S('s55') - 0.1, S('s56') - 0.1, 'nonfiction'))
