@@ -28,3 +28,9 @@
   #elegance #classystyle #timelessstyle #styletips #whattowear
 - Tags: elegant woman, things I would never buy, classy style, style tips, timeless wardrobe, style over 40,
   structured bag, baker boy hat, what to wear instead
+
+## Posted (2 Dec 2026, owner said "ship it")
+| Short | Id | Goes public (UTC) |
+|---|---|---|
+| EF1 How to Look Elegant Every Day, Effortlessly | p5cWK1iY_S0 | 2 Dec 17:30 |
+| EF2 5 Things an Elegant Woman Would Never Buy | RpOFthqquLw | 2 Dec 21:00 |
