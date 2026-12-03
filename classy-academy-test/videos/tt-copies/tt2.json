@@ -1,0 +1,112 @@
+{
+ "name": "TT2_5_cheap_things",
+ "segs": [
+  {
+   "src": "img/r2_hook_3.jpg",
+   "dur": 4.0
+  },
+  {
+   "src": "img/r2_jeans_14.jpg",
+   "dur": 1.5
+  },
+  {
+   "src": "img/r2_jeans_24.jpg",
+   "dur": 1.5
+  },
+  {
+   "src": "img/r2_sneakers_13.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r2_sneakers_14.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "clips/r2_denim_34.mp4",
+   "start": 0,
+   "dur": 1.5,
+   "crop": "crop=iw:ih*0.84:0:0"
+  },
+  {
+   "src": "img/r2_denim_10.jpg",
+   "dur": 1.0
+  },
+  {
+   "src": "img/r2_hoodie_25.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r2_hoodie_7.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r2_jersey_16.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r2_jersey_21.jpg",
+   "dur": 1.25
+  }
+ ],
+ "texts": [
+  {
+   "text": "5 Cheap Things [Classy] women Never Wear",
+   "maxw": 620,
+   "a": 0,
+   "b": 4.0,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6
+  },
+  {
+   "text": "Ripped Jeans",
+   "a": 4,
+   "b": 7,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6,
+   "maxw": 520
+  },
+  {
+   "text": "Colorful Sneakers",
+   "a": 7,
+   "b": 9.5,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6,
+   "maxw": 520
+  },
+  {
+   "text": "Denim Outfits",
+   "a": 9.5,
+   "b": 12,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6,
+   "maxw": 520
+  },
+  {
+   "text": "Oversize Hoodies",
+   "a": 12,
+   "b": 14.5,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6,
+   "maxw": 520
+  },
+  {
+   "text": "Jersey Tops",
+   "a": 14.5,
+   "b": 17,
+   "style": "outline",
+   "size": 78,
+   "y": 0.6,
+   "maxw": 520
+  }
+ ],
+ "music": {
+  "file": "../short-b1/assets/m716.mp3",
+  "start": 0,
+  "gain": -6
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "name": "TT3_look_cheap",
+ "segs": [
+  {
+   "src": "img/r3_hook_17.jpg",
+   "dur": 3.0
+  },
+  {
+   "src": "img/r3_pierce_10.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r3_pierce_15.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r3_lash_30.jpg",
+   "dur": 1.0
+  },
+  {
+   "src": "img/r3_lash_14.jpg",
+   "dur": 1.0
+  },
+  {
+   "src": "img/r3_nails_6.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r3_nails_13.jpg",
+   "dur": 1.25
+  },
+  {
+   "src": "img/r3_tattoo_1.jpg",
+   "dur": 1.0
+  },
+  {
+   "src": "img/r3_tattoo_13.jpg",
+   "dur": 1.0
+  },
+  {
+   "src": "img/r3_tiedye_15.jpg",
+   "dur": 2.5
+  }
+ ],
+ "texts": [
+  {
+   "text": "5 Things That\nMake You Look\nCHEAP",
+   "a": 0,
+   "b": 3.0,
+   "style": "shadow",
+   "size": 80,
+   "y": 0.5
+  },
+  {
+   "text": "A lot of piercings",
+   "a": 3,
+   "b": 5.5,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  },
+  {
+   "text": "Very long & thick\nfake lashes",
+   "a": 5.5,
+   "b": 7.5,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  },
+  {
+   "text": "Chipped nail polish",
+   "a": 7.5,
+   "b": 10,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  },
+  {
+   "text": "Too many tattoos",
+   "a": 10,
+   "b": 12,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  },
+  {
+   "text": "Tie dye clothing",
+   "a": 12,
+   "b": 13,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  },
+  {
+   "text": "Follow for more",
+   "a": 13,
+   "b": 14.5,
+   "style": "box",
+   "size": 52,
+   "y": 0.65,
+   "maxw": 520
+  }
+ ],
+ "music": {
+  "file": "../short-b1/assets/m717.mp3",
+  "start": 0,
+  "gain": -6
+ }
+}

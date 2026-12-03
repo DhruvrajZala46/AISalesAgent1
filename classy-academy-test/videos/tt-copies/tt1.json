@@ -1,0 +1,125 @@
+{
+ "name": "TT1_10_habits",
+ "segs": [
+  {
+   "src": "clips/r1_balcony_9.mp4",
+   "start": 0,
+   "dur": 5.0
+  },
+  {
+   "src": "clips/r1_pool_21.mp4",
+   "start": 0,
+   "dur": 4.5
+  },
+  {
+   "src": "clips/r1_pool_30.mp4",
+   "start": 0,
+   "dur": 4.5
+  },
+  {
+   "src": "clips/r1_pool_44.mp4",
+   "start": 0,
+   "dur": 7.5
+  },
+  {
+   "src": "clips/r1_pool_21.mp4",
+   "start": 7,
+   "dur": 3.5
+  }
+ ],
+ "texts": [
+  {
+   "text": "10 habits of an elegant lady",
+   "a": 0,
+   "b": 2.2,
+   "style": "sans",
+   "size": 58,
+   "y": 0.17
+  },
+  {
+   "text": "1. Never pay for a man.",
+   "a": 2.3,
+   "b": 4.4,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "2. Think before you speak.",
+   "a": 5.3,
+   "b": 6.9,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "3. Be wise with your money.",
+   "a": 7.9,
+   "b": 9.4,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "4. Wake up early.",
+   "a": 10.0,
+   "b": 11.4,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "5. Educate yourself.",
+   "a": 12.0,
+   "b": 12.9,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "6. Invest in your health\n(food, exercise)",
+   "a": 13.4,
+   "b": 14.4,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "7. Keep boundaries and\nlearn to say no.",
+   "a": 16.2,
+   "b": 17.0,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "8. Network.",
+   "a": 17.9,
+   "b": 18.9,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "9. Watch less Netflix.",
+   "a": 20.0,
+   "b": 21.4,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  },
+  {
+   "text": "10. Be active in your daily\nlife. Elegant women are not\nlazy.",
+   "a": 22.4,
+   "b": 23.9,
+   "style": "sans",
+   "size": 58,
+   "y": 0.19
+  }
+ ],
+ "music": {
+  "file": "../short-b1/assets/m711.mp3",
+  "start": 0,
+  "gain": -6
+ }
+}
