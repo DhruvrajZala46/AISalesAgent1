@@ -11,7 +11,8 @@ Two to try in Test & compare:
 - *10 Habits I Quit to Become More Elegant*
 - *I Quit These 10 Habits and Became More Elegant*
 
-Thumbnail: not made yet (the next step, if the user wants it).
+Thumbnails: three options in `THUMBNAIL.md` (T1 recommended: Elegant Ladies / **Never Do This** / let these go).
+Upload all three to Test & compare.
 
 ## Description (2,899 characters of 5,000)
 ```
@@ -43,6 +44,9 @@ VISUAL CREDITS (all footage belongs to its creators, used with permission, thank
 Music: "Echoes Of Home" by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au
 Narration: AI-generated voice.
 ```
+
+The four thumbnail photos come from @pontevecchioge, @sophiiaisabella, @nn07gonzalez and @sabrinaluzph, who are already in the
+credit list. Mention the thumbnail when you ask them for permission.
 
 ### Chapters
 - Each chapter starts when its white number card appears (`project/edit.py`, the `point_break` scenes).

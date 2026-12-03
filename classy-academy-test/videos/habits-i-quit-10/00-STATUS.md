@@ -64,7 +64,23 @@
   - every search list.
 - Media (clips, audio, renders) stay in the work folder and are never committed.
 
+## Thumbnails (3 Dec 2026)
+- Three options, waiting for the user's review: T1 (recommended), T2, T3. `THUMBNAIL.md` gives the reasoning for every choice.
+- **Structure:** Classy Academy's triptych and fonts (Cinzel, Poppins Bold), in the TikTok cover's warm low light.
+- **Words:** T1 and T2 use the niche's strongest pattern ("Elegant Ladies Never...": 17.4% of such videos passed 1M,
+  against 2.2% of all others). T3 uses the video's own first line ("Do Less").
+- **Photos:** four frames from clips already in the video. All 375 vetted clips were searched for faces first.
+- **Checks:**
+  - OCR: clean;
+  - logos: none;
+  - every face: above the text;
+  - brightness: 96-109;
+  - feed test: done at 320x180 and 168x94.
+
 ## Open
-- The user's review of v1.
-- Thumbnails (not started).
-- Creator permissions, before publishing.
+- The user's review of v1 and of the thumbnails.
+- **windowthink11 (0:31-0:37) looks AI-generated on a close view.**
+  - What it shows: flawless golden-hour light, airbrushed skin, a back view that cuts to a close-up inside one 10.9 s post.
+  - It passed every automatic check.
+  - Replace it in v2.
+- Creator permissions, before publishing. Include the 4 thumbnail creators.
