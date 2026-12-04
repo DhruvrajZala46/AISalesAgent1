@@ -16,4 +16,4 @@ The real song can only be added legally from the YouTube app's sound library. TT
 Same text, font look (Inter ~ TikTok Sans), size, position and 0-5 s timing; 8 looks cut at the same rhythm
 (5 s opening walk, then 2 s and 1 s cuts). Her own clips (reposted on Pinterest) are not used; other creators' real
 street-style clips instead. Original song: Adele "Skyfall" - placeholder Mixkit Classical 4. TikTok end card dropped.
-Status: sent for review, not posted.
+Posted 4 Dec 2026 (owner said "upload"): 7giaWZ6rU1U, goes public 5 Dec 21:00 UTC.
