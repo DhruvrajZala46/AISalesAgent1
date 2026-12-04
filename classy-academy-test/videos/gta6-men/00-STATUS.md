@@ -1,6 +1,6 @@
 # Elegant Women Don't Date Men Who Play GTA 6: status (4 Dec 2026)
 
-**Stage:** v1 of the full video is built and waiting for the user's review ("ship it, or change it?").
+**Stage:** v1 of the full video and two thumbnails are built and waiting for the user's review ("ship it, or change it?").
 
 ## What was built
 - **Script:** `03-SCRIPT.md` v3, the version the user chose as final.
@@ -63,4 +63,6 @@
 
 ## Open
 - **Creator permission:** none granted yet (every row of `ASSET-REGISTER.csv`). See `PACKAGE.md`.
-- **Thumbnail:** not made yet.
+- **Thumbnail:** two options built, waiting for the user's review (`THUMBNAIL.md`).
+  - T1 (recommended) and T2 use the same words, "Elegant women don't date / GTA 6 Men / it's not about the game", and swap the hero photo, for YouTube's Test & compare.
+  - The three photos are new creators, not in the video: rows T01-T03 of `ASSET-REGISTER.csv`, added to the description's credits.

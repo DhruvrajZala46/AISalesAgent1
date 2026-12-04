@@ -34,6 +34,7 @@ Which sign matters most to you? Comment the number, and let us know if you'd lik
 — — —
 VISUAL CREDITS (all footage belongs to its creators, used with permission, thank you 🤍):
 @fatemehsira @skufani @samikshapal30 @musarvilakazi @chelseaisarttt_ @thedeveloperadam @snokchis @xxtuubaxx @kamilnizinski @Diarinnas @Kheradpazhouh @Onanasky @najibasma @naska_2000 @raniazworld @elivatan99 @jeannettecardiff @wasitdanny @bamtechzone @kkuleshh @mmmivvv3 @anvvvmd @MyCuteHomes @shvedovaa_ph @LinaPaciello @peacefulkeepers @kleivstuahotell @blondinomindset @ozod7810 @TheHeadPlan @seasiis @priyanshimaurya85984 @diegoromeroag2003 @sahamaln @reginjung @Mishal001jk @elenim0095 @4ndr0m7d4 @ucnrite2me @longingforanotherworld @vkuskakao @dariaval7 @hksaini589 @gaurihehoon @tomaiva54 @ambitiousjude @beradndar @annasteffeyy @melhornarchcon @saktikusumah2 @indrailen @gqdgqd777 @swastikpatel193 @marisanoni @Anthonykendricklll @camjacksonceo @terrencebjr @trakadi09 @yulianakernel17 @calanitito1996 @oascate @ora108 @aknoraa @nasiba2320 @simo_basuc @l_taymour @kaklu2110 @jessyedmisten @Bushrapatel882 @sarok_aram @RituuBharadwaj @MisterDaveyJones @handartfirst @kamusasahbanova @constantine031889362 @marwaelbazzar @jasmina_966 @goodboykoda @vidyakatkar7474 @eerikajinadou @RuthDecorDream @kikulia
+Thumbnail photos: @biancabrownmua @micaelavaldez2 @kalinkavs
 
 Music: "Our Open Sky" and "First Flowers in the Sun" by Ignacio Tapia Carmagnani – released under CC BY 4.0.
 https://freemusicarchive.org/music/ignacio-tapia-carmagnani/summer-is-on-its-way/our-open-sky/
