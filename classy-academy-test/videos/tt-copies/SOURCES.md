@@ -28,3 +28,15 @@ Real photos/clips found on Pinterest (no AI). Media not committed.
 | r3_tattoo_1 | mf01mariefrance |  |
 | r3_tattoo_13 | milabeato |  |
 | r3_tiedye_15 | MAR00N1975 |  |
+
+## TT4 clips
+| File | Pinner | Pin |
+|---|---|---|
+| v2_16 | deborahjackson1 |  |
+| v2_17 | LOLOH2727 |  |
+| v2_28 | nadinelove7560 |  |
+| v2_39 | avelinajaime |  |
+| v5_14 | angelmarketingpro |  |
+| v5_20 | gavetadeideias |  |
+| v5_34 | missliotriss |  |
+| v5_45 | b3ml43ry |  |

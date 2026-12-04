@@ -11,3 +11,9 @@ The real song can only be added legally from the YouTube app's sound library. TT
 | TT1 10 Habits of an Elegant Lady | 3L3obp-XicE | 4 Dec 17:30 |
 | TT2 5 Cheap Things Classy Women Never Wear | tFdA_6i3OdE | 4 Dec 21:00 |
 | TT3 5 Things That Make You Look Cheap | 8956EO_NjyQ | 5 Dec 17:30 |
+
+## TT4 "POV: you dress "too elegant" for your age" (15.5 s, 4 Dec 2026) - original @u.iulianiya
+Same text, font look (Inter ~ TikTok Sans), size, position and 0-5 s timing; 8 looks cut at the same rhythm
+(5 s opening walk, then 2 s and 1 s cuts). Her own clips (reposted on Pinterest) are not used; other creators' real
+street-style clips instead. Original song: Adele "Skyfall" - placeholder Mixkit Classical 4. TikTok end card dropped.
+Status: sent for review, not posted.
