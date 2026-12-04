@@ -40,7 +40,7 @@ points, behaviour, not clothes). Its structure is copied:
 | Part two | "So, if you'd like a part two, let us know." (317K) | "And if you'd like a part two, let us know." |
 
 ## Measured against the proven scripts
-The same sentence splitter is used for every row ().
+The same sentence splitter is used for every row (`videos/habits-i-quit-10/project/metrics.py`).
 
 | | Words | Sentences | Average sentence | Median sentence | Short (6 words or fewer) | Long (25+ words) | Questions |
 |---|---|---|---|---|---|---|---|
