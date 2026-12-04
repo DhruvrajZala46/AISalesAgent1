@@ -16,8 +16,12 @@ pairs; YouTube keeps the one with the most watch time). The reasoning is in `THU
 - Don't edit a title or thumbnail while the test runs: an edit stops the test.
 
 ## Description
+One description serves all three titles in the test, so its first two lines carry the words of all three, and the
+words people really type into YouTube search (see "Search" below).
+
 ```
-Elegant women don't date men who play GTA 6. But this isn't really about video games. It's about what a man chooses to fill his mind with, and how it shows up in the way he talks, spends his evenings, and treats the woman beside him. 🤍
+7 things elegant women notice in a man: the quiet signs of a good man who is worth your time.
+Elegant women don't date men who play GTA 6. But this isn't really about video games. It's about what he fills his mind with, and how it shows up in the way he treats you. 🤍
 
 00:00 How elegant women choose
 00:50 1. What he fills his mind with
@@ -29,11 +33,13 @@ Elegant women don't date men who play GTA 6. But this isn't really about video g
 04:12 7. How he shows up
 04:41 Remember this
 
-In this video: seven things elegant women notice in a man, and the simple words that reveal them. What he could talk about for hours, how he speaks about his mother and the waitress, where his evenings go, whether he's pursuing God, what he's building right now, how he sleeps, eats and handles stress, and whether he calls his mother back.
+In this video: what to look for in a man, gently. What he could talk about for hours. How he talks about his mother, his ex, even the waitress. Where his evenings go when the screen is calling. Whether he's pursuing God. What he's building right now. How he sleeps, eats and handles stress. And whether he calls his mother back.
+
+For women of every age who want calm, steady love, whether you're dating, already with someone, or simply deciding what you deserve. Most signs come with simple words to try, so you can notice them without judging or arguing.
 
 Which sign matters most to you? Comment the number, and let us know if you'd like a part two. 🤍
 
-#elegance #elegantwoman #datingadvice
+#datingadvice #elegantwoman #elegance
 
 — — —
 VISUAL CREDITS (all footage belongs to its creators, used with permission, thank you 🤍):
@@ -59,10 +65,33 @@ Narration: AI-generated voice.
   - Confirm each handle when you send the permission request.
 - **Anyone who says no:** remove them, then replace their clip before publishing.
 
-## Tags (15, 323 characters of 500)
+## Tags (15, 351 characters of 500)
 ```
-elegant women dont date men who play gta 6, gta 6, what elegant women notice in a man, dating advice for women, how to choose a good man, high value man, signs of a good man, elegant woman, how to be elegant, classy woman, feminine dating advice, red flags in men, green flags in men, timeless elegance, The Classy Elegance
+what women notice in a man, things women notice in a man, signs of a good man, signs he's a good man, what to look for in a man, how a man treats his mother, how to choose a good man, men who play video games, dating a gamer boyfriend, gta 6, high value man signs, green flags in men, dating advice for women, feminine dating tips, The Classy Elegance
 ```
+- Every tag except the channel name is a phrase YouTube suggests as people type it (checked 4 Dec 2026, below).
+- Tags are a weak signal; they are here for the exact phrases and spellings, not as a strategy.
+- Dropped from the last draft: "elegant women dont date men who play gta 6" (YouTube suggests nothing for it),
+  "red flags in men" (the video is not about red flags), "how to be elegant", "classy woman" and "timeless
+  elegance" (off this video's subject).
+
+## Search
+**The queries this video should win**, all taken from YouTube's own search suggestions (US, English, 4 Dec 2026):
+
+| People type | In the titles | In the first two lines |
+|---|---|---|
+| what women notice in a man / things women notice in a man / what women notice first in a man | pair 2 | "7 things elegant women notice in a man" |
+| signs of a good man / signs he's a good man | pair 3 ("signs") | "the quiet signs of a good man" |
+| men who play video games / men playing video games instead of dating / dating a gamer boyfriend | pair 1 ("GTA 6") | "men who play GTA 6... video games" |
+| what to look for in a man | - | first line of the long part |
+| how a man treats his mother | thumbnail 3 | the long part |
+
+- **"Elegant women don't date..." has no search suggestions.** Title 1 is a feed title (curiosity), not a search
+  title. Its search words come from the description.
+- **"Signs he's worth your time" has none either.** People type "signs he's a good man". If you want pair 3 to win
+  search as well as the feed, "7 Signs He's A Good Man" is the searched wording. "Worth Your Time" mirrors the 813K
+  winner, so it is kept for the test.
+- **"gta 6 dating" is about dating inside the game** (Lucia, a dating simulator), so it is not a tag.
 
 ## Pinned comment
 ```
