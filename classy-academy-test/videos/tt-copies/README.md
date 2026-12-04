@@ -5,4 +5,9 @@ matching each item (the originals' own footage is not re-uploaded). Built with s
 - TT2 "5 Cheap Things Classy women Never Wear" (17 s) - original @blenin38. Original song: Indila "Derniere Danse". Placeholder: Mixkit Classical 9.
 - TT3 "5 Things That Make You Look CHEAP" (14.5 s) - original @elegancemajesty. Original song: Indila "Derniere Danse". Placeholder: Mixkit Classical 10.
 The real song can only be added legally from the YouTube app's sound library. TT2/TT3 use "cheap" framing (channel red line: shaming) - owner decides.
-Status: sent for review, not posted.
+## Posted (4 Dec 2026, owner said "upload")
+| Short | Id | Goes public (UTC) |
+|---|---|---|
+| TT1 10 Habits of an Elegant Lady | 3L3obp-XicE | 4 Dec 17:30 |
+| TT2 5 Cheap Things Classy Women Never Wear | tFdA_6i3OdE | 4 Dec 21:00 |
+| TT3 5 Things That Make You Look Cheap | 8956EO_NjyQ | 5 Dec 17:30 |
