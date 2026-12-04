@@ -1,15 +1,19 @@
 # Elegant Women Don't Date Men Who Play GTA 6: title, description, tags
 
 ## Title
-**Elegant Women Don't Date Men Who Play GTA 6** (43 characters)
+Three title + thumbnail pairs, for YouTube Studio's **Test & compare in "Title and thumbnail" mode** (up to three
+pairs; YouTube keeps the one with the most watch time). The reasoning is in `THUMBNAIL.md`.
 
-- It is the on-screen text of the TikTok the user saved, kept as it is (see `03-SCRIPT.md`).
-- It shows in full on desktop search (60) but is cut on a mobile feed (40), after "...Who Play". The subject,
-  "Elegant Women Don't Date Men", stays visible.
+| # | Title | Thumbnail | `title.py` |
+|---|---|---|---|
+| 1 (upload first) | **Elegant Women Don't Date Men Who Play GTA 6** (43) | `T1_gta6-men.jpg`: ELEGANT WOMEN DON'T DATE / **GTA 6 Men** / it's not about the game | 98 |
+| 2 | **7 Things Elegant Women Notice In A Man** (38) | `T2_his-habits.jpg`: ELEGANT WOMEN WATCH / **His Habits** / not his promises | 100 |
+| 3 | **7 Signs He's Worth Your Time** (28) | `T3_his-mother.jpg`: HOW HE TALKS ABOUT / **His Mother** / and the waitress | 100 |
 
-Two to try in Test & compare:
-- *Why Elegant Women Don't Date Men Who Play GTA 6*
-- *7 Things Elegant Women Notice in a Man*
+- Title 1 is the on-screen text of the TikTok the user saved, kept as it is (see `03-SCRIPT.md`). A mobile feed cuts
+  it after "...Who Play"; the thumbnail's big words carry "GTA 6" back.
+- If no pair clearly wins, YouTube keeps the first one uploaded, so upload pair 1 first.
+- Don't edit a title or thumbnail while the test runs: an edit stops the test.
 
 ## Description
 ```

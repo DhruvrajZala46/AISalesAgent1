@@ -1,31 +1,99 @@
-# Elegant Women Don't Date Men Who Play GTA 6: thumbnails
+# Elegant Women Don't Date Men Who Play GTA 6: titles and thumbnails
 
 Built with the `yt-package` skill (title and thumbnail are one unit).
 
 The user asked for:
 - the psychology of the TikTok the idea came from: "Elegant women don't date men who play GTA 6";
 - Classy Academy's proven fonts and structure;
-- the best real visuals, every choice reasoned, nothing random.
+- the best real visuals, every choice reasoned, nothing random;
+- then (second round) **three thumbnails, each with its own proven title**, because of Gemini's warning:
+  > "GTA 6" may bring clicks, but if viewers feel the video only makes gaming the villain, retention can fall. The real
+  > angle is habits, priorities and emotional maturity; GTA 6 is only the example, the starting point.
 
-## The two
+## The three pairs
 
-| | T1 (recommended) | T2 |
-|---|---|---|
-| File | `T1_blowout-hero.jpg` | `T2_redlip-hero.jpg` |
-| Words | Elegant women don't date / **GTA 6 Men** / it's not about the game | the same as T1 |
-| Left | brunette blowout, champagne satin, warm lamp-lit room (@micaelavaldez2) | 90s blowout, black top, gold hoops (@biancabrownmua) |
-| Centre | 90s blowout, black top, gold hoops (@biancabrownmua) | red lips, pearl earrings, cream lace cardigan (@kalinkavs) |
-| Right | red lips, pearl earrings, cream lace cardigan (@kalinkavs) | brunette blowout, champagne satin, lamp-lit room (@micaelavaldez2) |
-| What it tests | the TikTok's twin in the centre | the same words: does the classic red-lip look win as the hero? |
-| Mean brightness (0-255) | 105 | 104 |
-| Warmth (red ÷ blue) | 1.50 | 1.51 |
+YouTube Studio's **Test & compare now tests titles too**: up to three title + thumbnail pairs, and it keeps the pair
+with the **most watch time**, not the most clicks
+([YouTube Help](https://support.google.com/youtube/answer/16391400)). That answers Gemini's point with data: if "GTA 6"
+wins clicks but loses viewers, it loses the test.
 
-**Upload both to YouTube Studio's Test & compare.** The words are the same, so the test isolates the hero photo.
+| | 1. The TikTok hook | 2. What she notices | 3. The signs |
+|---|---|---|---|
+| Title | **Elegant Women Don't Date Men Who Play GTA 6** | **7 Things Elegant Women Notice In A Man** | **7 Signs He's Worth Your Time** |
+| Thumbnail | `T1_gta6-men.jpg` | `T2_his-habits.jpg` | `T3_his-mother.jpg` |
+| Words | Elegant women don't date / **GTA 6 Men** / it's not about the game | Elegant women watch / **His Habits** / not his promises | How he talks about / **His Mother** / and the waitress |
+| Copies | the GTA 6 TikTok (millions of views) | Anna Bey, "7 Things Men Notice First In Women": 2.6M, 9.7x her median | Anna Bey, "7 Signs He's Wasting Your Time": 813K, 3.0x |
+| Hook | a pattern break: elegance next to a video game | insider knowledge: what do they see that I miss? | one concrete, surprising test anyone can try |
+| Centre photo | 90s blowout, black and gold (@biancabrownmua) | red lips, pearls, cream lace (@kalinkavs) | soft smile in a lamp-lit room (@micaelavaldez2) |
+| `title.py` | 98 (the mobile cut, see below) | 100 | 100 |
+| Brightness / warmth | 105 / 1.50 | 104 / 1.51 | 105 / 1.50 |
+
+- **Upload pair 1 first.** If no pair clearly wins, YouTube keeps the first one.
+- **Don't edit a title or thumbnail while the test runs.** An edit stops it.
+- Each pair also has its own centre photo, so the test compares whole packages, not one variable. That is what the
+  user asked for: the best package, not a lab result.
 
 Files are in the work folder `gtathumb/`:
-- `out/T1_blowout-hero.jpg` and `out/T2_redlip-hero.jpg`;
-- `qc/compare_refs.jpg`: the TikTok's first frame, T1, T2 and two Classy Academy thumbnails side by side;
+- `out/T1_gta6-men.jpg`, `out/T2_his-habits.jpg` and `out/T3_his-mother.jpg`;
+- `qc/three_packages.jpg`: each thumbnail with its title, as a viewer sees it;
+- `qc/compare_refs.jpg`: the TikTok's first frame next to two Classy Academy thumbnails (first round);
 - `qc/feed_desktop_light.jpg`, `feed_desktop_dark.jpg`, `feed_phone_light.jpg` and `feed_phone_dark.jpg`.
+
+## 0. Why these three angles (second round)
+
+Every title in the research set, cut by pattern (4,131 videos from 22 elegance channels; multiple = views ÷ the
+channel's median):
+
+| Title pattern | Videos | Median multiple | Share passing 1M |
+|---|---|---|---|
+| "N things" + men / man | 9 | 1.30x | **22.2%** |
+| "Elegant / classy women don't..." | 101 | 1.69x | 10.9% |
+| "signs" + he / man | 12 | **2.13x** | 8.3% |
+| "habits" (any) | 143 | 1.76x | 2.1% |
+| "habits" + men / man | 6 | 2.54x | 0.0% |
+| "mature" / "maturity" | 6 | **0.61x** | 0.0% |
+| All titles | 4,131 | 1.35x | 2.5% |
+
+- **Three different hooks, three different proven winners.** A real test needs real alternatives, not three versions
+  of one idea.
+- **Gemini's angle is in pairs 2 and 3, in the words that win:**
+  - "habits" is proven (1.76x across 143 videos);
+  - "maturity" is the weakest word in the set (0.61x), so it is not used;
+  - neither pair mentions GTA 6 or gaming. Both put the man's character first: his habits, how he speaks about women.
+- **Pair 1 keeps the TikTok's hook**, the proven reason this idea exists. Its small line, "it's not about the game",
+  answers Gemini's concern on the thumbnail itself.
+- **Every title matches the video's first minute:**
+  - Pair 1 is its first line.
+  - Pair 2 is its own sentence: "we're uncovering seven things elegant women notice in a man".
+  - Pair 3: the seven things are seven signs of a man worth choosing. The kind mirror of Anna Bey's "Wasting Your
+    Time" fits the channel's calm, kind voice ("Not by judging, but by listening").
+- **The thumbnail words come from the script:**
+  - "His Habits / not his promises": "Watch what he does, not only what he promises" (sign 7). "Habits" is Gemini's
+    own word.
+  - "How he talks about / His Mother / and the waitress": "Listen to how he talks about his mother, his sister,
+    his ex, even the waitress" (sign 2). A concrete noun beats any adjective, and almost every woman has heard
+    "watch how he treats his mother".
+  - `title.py`: titles and big words carry different words in pairs 2 and 3. In pair 1 the repeat is on purpose,
+    because the mobile feed cuts "GTA 6" from the title.
+
+**Ten titles were linted; the three kept are the best of each angle:**
+
+| Title | Score | Why not kept |
+|---|---|---|
+| 7 Things Elegant Women Notice In A Man | 100 | kept |
+| 7 Signs He's Worth Your Time | 100 | kept |
+| Elegant Women Don't Date Men Who Play GTA 6 | 98 | kept |
+| 7 Signs a Man Is Worth Your Time | 100 | the same as pair 3, a word longer |
+| 7 Signs He Will Treat You Well | 100 | no proven winner to mirror |
+| 7 Quiet Signs He's Worth Choosing | 100 | "quiet" titles: 1.03x (29 videos) |
+| 7 Signs He's Husband Material | 100 | promises marriage; the video is about choosing |
+| It's Not About GTA 6: 7 Things Elegant Women Notice In Men | 98 | the mobile feed cuts it at "Elegant..." |
+| 7 Things Elegant Women Notice In A Man (Before Dating Him) | 94 | "before" titles: 0.90x (34 videos) |
+| 7 Signs He's Worth Your Time (Elegant Women Know) | 94 | cut on mobile; the tail adds nothing |
+| What Elegant Women Notice In A Man (Not His Looks) | 76 | no number |
+
+Sections 1-6 below are the first round's work, and they still hold for all three: the TikTok's psychology, Classy
+Academy's structure, the photos and the design.
 
 ## 1. Why the TikTok stopped millions of women
 
@@ -66,7 +134,7 @@ Every signal in its first frame, what it does to the viewer, and where it is in 
   - Our photos are frames from vertical phone videos.
   - Lower, every face stays above the words (our rule). It also puts the words across the chest, where the TikTok put its text.
 
-## 3. The words
+## 3. The words of pair 1
 
 **The pattern that wins in this niche.** Every title in the research set: 4,131 videos from 22 elegance channels (`thumbres/thumbstats.json`).
 - **Multiple** = the video's views ÷ its channel's median.
@@ -110,7 +178,7 @@ Our title, "Elegant Women Don't Date Men Who Play GTA 6", combines the two stron
 | Panel | Creator | Frame | Why this frame |
 |---|---|---|---|
 | 90s blowout, black top, gold hoops | @biancabrownmua | 10.8 s | The TikTok's twin: brunette 90s blowout, soft glam, direct gaze. Black and gold is the channel's quiet luxury. It is a makeup artist's own backstage reel (the stylists' hands appear in other frames), so it is real footage, not AI. |
-| Blowout in a lamp-lit room | @micaelavaldez2 | 0.4 s | The TikTok's room: warm lamps, a round mirror light, cream walls. A soft smile, direct gaze, champagne satin. The counter bottles behind her are blurred, with no readable label at 2x. |
+| Blowout in a lamp-lit room | @micaelavaldez2 | 0.4 s | The TikTok's room: warm lamps, a round mirror light, cream walls. A soft smile, direct gaze, champagne satin. The counter behind her (a tap, a wall socket, glasses) is blurred, with no readable label at 3x, also in T3 where she is the larger centre panel. |
 | Red lips, pearls, cream lace | @kalinkavs | 11.2 s | Classic French elegance, and it echoes the TikTok's cream knit. Direct gaze. The panel is zoomed so a gold belt buckle below the cardigan falls out of frame. |
 
 **Rejected, and why** (the top of the CLIP ranking; sheet in `qc/runnersup.jpg`):
@@ -142,7 +210,7 @@ Our title, "Elegant Women Don't Date Men Who Play GTA 6", combines the two stron
 
 ## 6. Feed test
 
-Both were placed among ten real thumbnails from the niche's dating and "never" winners:
+All three, each with its own title, were placed among real thumbnails from the niche's dating and "never" winners:
 - Anna Bey's "7 Signs He's A Low-Value Man" (1.2M) and "7 Things Men Notice First" (2.6M);
 - Jillz Guerin's red flags, green flags and harsh truths;
 - Woman of Elegance (820K), Lisa Glamour, Feminine Universe;
@@ -150,7 +218,7 @@ Both were placed among ten real thumbnails from the niche's dating and "never" w
 
 Two sizes: YouTube's desktop grid (320x180) and the phone list (168x94), each in light and dark mode.
 
-- **"GTA 6 Men" reads at both sizes.**
+- **"GTA 6 Men", "His Habits" and "His Mother" all read at both sizes.**
 - **Ours are the only warm cream-and-brown tiles in the dating set.** The competitors are bright, red or pink, many with a man in the picture. Next to Classy Academy's own two, ours look like the same family.
 - **The top line was small at phone size**, so it was raised from 36 to 40 px capital height.
 
@@ -160,9 +228,9 @@ None of the three is in the video, so they are new rows in `ASSET-REGISTER.csv` 
 
 | Creator | Post | Frame | Used in |
 |---|---|---|---|
-| biancabrownmua (@biancabrownmua) | https://www.instagram.com/reel/DIN-BAvzk1W/ | 10.8 s | T1 centre, T2 left |
-| Micaela Valdez (@micaelavaldez2) | https://www.instagram.com/reel/DfksV2uBvvU/ | 0.4 s | T1 left, T2 right |
-| Kalinka (@kalinkavs) | https://www.instagram.com/reel/Depi7P5tlx4/ | 11.2 s | T1 right, T2 centre |
+| biancabrownmua (@biancabrownmua) | https://www.instagram.com/reel/DIN-BAvzk1W/ | 10.8 s | T1 centre, T2 left, T3 right |
+| Micaela Valdez (@micaelavaldez2) | https://www.instagram.com/reel/DfksV2uBvvU/ | 0.4 s | T1 left, T2 right, T3 centre |
+| Kalinka (@kalinkavs) | https://www.instagram.com/reel/Depi7P5tlx4/ | 11.2 s | T1 right, T2 centre, T3 left |
 
 All three handles are added to the description's credit list. When you send the permission requests, ask about the thumbnail.
 
@@ -170,7 +238,7 @@ All three handles are added to the description's credit list. When you send the 
 
 In the work folder `gtathumb/`:
 - `make.py`: the builder (panels, grade, Classy Academy type);
-- `make_final.py`: T1 and T2;
+- `make3.py`: the three thumbnails (`make_final.py` was the first round's two);
 - `feed.py`: the feed test;
 - `rank2.py`: the CLIP ranking;
 - `facesheet.py`: review sheets.
