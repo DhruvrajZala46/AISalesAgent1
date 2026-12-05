@@ -1,0 +1,34 @@
+{
+ "name": "AL2_casual_vs_classy",
+ "segs": [
+  {
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/tt4/clips/v2_16.mp4",
+   "start": 12.9,
+   "dur": 3.0
+  },
+  {
+   "src": "slides/b1.png",
+   "dur": 3.0
+  },
+  {
+   "src": "slides/b2.png",
+   "dur": 3.0
+  },
+  {
+   "src": "slides/b3.png",
+   "dur": 3.0
+  }
+ ],
+ "texts": [
+  {
+   "png": "slides/h2.png",
+   "a": 0,
+   "b": 3.0
+  }
+ ],
+ "music": {
+  "file": "../short-b1/assets/m712.mp3",
+  "start": 0,
+  "gain": -6
+ }
+}
