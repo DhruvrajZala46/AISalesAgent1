@@ -1,8 +1,12 @@
 # 5 Secret Ways Rich People Do Christmas: title, description, tags
 
 ## Title
-Three titles for YouTube Studio's **Test & compare** (up to three; YouTube keeps the one with the most watch time). The
-reasoning and the niche numbers are in `03-SCRIPT.md`. The thumbnails are the next stage, after you approve the video.
+**Final: 5 Secret Ways Rich People Do Christmas**, with the three thumbnails in YouTube Studio's **Test & compare**
+(T1 MEMBERS ONLY as the main one, then T2 NO MANSION NEEDED and T3 TWO TREES?). The research, the reasons and the feed test
+are in `THUMBNAIL.md`.
+
+Titles 2 and 3 below stay as spares. Test the thumbnails first, with one title, so the result shows which picture works.
+The title reasoning and the niche numbers are in `03-SCRIPT.md`.
 
 | # | Title | `title.py` | Note |
 |---|---|---|---|

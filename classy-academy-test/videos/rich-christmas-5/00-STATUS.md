@@ -83,4 +83,6 @@ come next, once the video is approved.
 ## Open
 - **Creator permission:** none granted yet (every row of `ASSET-REGISTER.csv`). See `PACKAGE.md`, which also lists
   the 10 shop and brand accounts whose clips are kept.
-- **Thumbnails:** next stage, after the video is approved.
+- **Thumbnails:** 3 built, with the final title, waiting for the user (`THUMBNAIL.md`).
+- **One clip looks AI:** onegift36 at 3:15-3:19.6 (24 fps, shots of exactly 10.0 s, a ribbon that changes shape).
+  It is being replaced with a real clip (`THUMBNAIL.md`, last section).
