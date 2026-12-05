@@ -19,7 +19,7 @@ About **6:00** voiced: 895 words. The GTA 6 video's 844 words ran 5:40 at the sa
 | 5. The Family Aperitivo Hour: "On Christmas Eve, instead of noise, it's candlelight, champagne, and conversation before dinner." | Number five: "instead of noise, it's candlelight, something sparkling, and conversation before dinner" |
 
 **The one change: "champagne" is said as "something sparkling".**
-- The channel shows no alcohol (, Look Expensive 2027: "Reject... alcohol").
+- The channel shows no alcohol (`workflow/LEARNINGS.md`, Look Expensive 2027: "Reject... alcohol").
 - If the voice says "champagne", the picture has to show it. "Something sparkling" keeps the tip and its picture
   (bubbles in a coupe), and works for every viewer, children included.
 
@@ -35,8 +35,8 @@ lines are copied:
 | Promise | "In today's video, we're revealing easy ways to instantly elevate your appearance..." (706K) | "In today's video, we're revealing five secret ways rich people do Christmas, and how to bring each one into your own home." |
 | End of video | "And by the end of this video, you'll have everything you need to refine your style with ease. Let's get started." (706K) | "And by the end of this video, you'll have everything you need to make this Christmas feel calm, meaningful, and quietly elegant. Let's get started." |
 | Points | "Number one, loud, oversized logos." (1.2M) | "Number one, the aperitif Christmas party." |
-| Moves in each point | the common behaviour without blame; why it matters; "Instead of X, try Y"; "Try..."; several small options; one payoff line, worded differently each time ( section 2) | the same moves |
-| Transitions | "Now, this first one is so powerful." "I love this one." () | "Now, this one is so lovely." "I love this one." |
+| Moves in each point | the common behaviour without blame; why it matters; "Instead of X, try Y"; "Try..."; several small options; one payoff line, worded differently each time (`CHANNEL-DNA.md` section 2) | the same moves |
+| Transitions | "Now, this first one is so powerful." "I love this one." (`CHANNEL-DNA.md`) | "Now, this one is so lovely." "I love this one." |
 | Empathy, once | "We've all had those days." (169K) | "We've all been there." |
 | The "rich" line | "Elegance has never been reserved for the wealthy." (the channel's own words) | the same, word for word |
 | Recap | "And if there's one thing to take from this video, let it be this." (504K) | the same, word for word |
@@ -46,7 +46,7 @@ lines are copied:
 **Not copied:** the post's "Save to for Christmas this year!". The channel never says "save"; it asks for a comment and
 a like.
 
-## Each tip, made something she can do (the value test,  section 7)
+## Each tip, made something she can do (the value test, `CHANNEL-DNA.md` section 7)
 
 | Tip | Why it works | What she does this week, and where |
 |---|---|---|
@@ -57,7 +57,7 @@ a like.
 | 5. Aperitivo hour | one quiet hour sets a slower, softer evening | big lights off, candles on, phones in a basket by the door, one question: "What was your favorite moment this year?" |
 
 ## Measured against the proven scripts
-The same sentence splitter as the GTA 6 script ().
+The same sentence splitter as the GTA 6 script (`videos/habits-i-quit-10/project/metrics.py`).
 
 | | Words | Sentences | Average sentence | Median sentence | Short (6 words or fewer) | Long (25+ words) | Questions |
 |---|---|---|---|---|---|---|---|
@@ -69,7 +69,7 @@ The same sentence splitter as the GTA 6 script ().
 | **This script** | **895** | **80** | **11.2** | **11** | **24%** | **3%** | **1** |
 
 - **Shorter on purpose:** the user's 5 to 6 minute ask. Every proven video is 1,042 to 1,483 words.
-- **dna.py** (a smoke alarm, not the standard:  section 9):
+- **dna.py** (a smoke alarm, not the standard: `CHANNEL-DNA.md` section 9):
   - "you/your" 39.1 per 1,000 words (channel 33-52);
   - inner world (calm, ease, intention, polish) 10.1 (channel 6.3-13.7);
   - "why" 17.9: low against the wardrobe videos it was built on (24-32), but above the 504K behaviour video (14.4);
@@ -88,7 +88,7 @@ Check these in `words.json` after Kokoro: "aperitif" (ah-peh-ree-TEEF), "aperiti
 
 ## Title
 The post's own title, fixed: **5 Secret Ways Rich People Do Christmas** (38 characters, whole on a mobile feed).
-- `title.py`: 94. It flags "secret" as vague, but in the niche's 4,131 titles "secret" averages 1.61x the channel's
+- `title.py`: 94. It flags "secret" as vague, but in the niche's 4,131 titles the median for "secret" is 1.61x the channel's
   median, "rich / wealthy" 1.67x and "ways" 1.57x (all titles: 1.35x).
 - Two to try in Test & compare:
   - *5 Christmas Traditions of Rich Families (On Any Budget)*: "budget" titles pass 1M views 14.3% of the time
