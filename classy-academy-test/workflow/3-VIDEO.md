@@ -70,6 +70,9 @@ python3 $T/grid.py x          # contact sheets, one frame per shot, to check con
 1. **AI scan:** `python3 $T/aiscan.py` -> `aiscan.json`. Score >= 0.40 = do not use, unless you
    open the full-size corner frames, see no sparkle, and write the key and why in `aiok.txt`.
    The build refuses any flagged clip that is not in `aiok.txt`.
+   Then `python3 $T/shotlen.py ASSET-REGISTER.csv raw`: AI video tools export 24 fps clips cut into shots of exactly
+   5, 6, 8, 10 or 15 s. View every LOOK at full size and replace it unless it is clearly real (a polished AI clip
+   passed the watermark scan in the Christmas video; `LEARNINGS.md`).
 2. **By eye:** AI tells - waxy skin, morphing hands or jewellery, text that melts, a too-perfect
    cinematic look, "AI" in the pin text, content-farm accounts, uploader names with gemini / veo /
    sora / ai in them (`raw/meta.json`). When in doubt, leave it out.

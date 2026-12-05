@@ -1,7 +1,7 @@
 # 5 Secret Ways Rich People Do Christmas: status (5 Dec 2026)
 
-**Stage:** v1 of the full video is built and waiting for the user's review ("ship it, or change it?"). The thumbnails
-come next, once the video is approved.
+**Stage:** v2 of the full video and the 3 thumbnails are built and waiting for the user's review ("ship it, or change
+it?"). v2 is v1 with one clip replaced: onegift36 looked AI (see Render QC).
 
 ## What was built
 - **Script:** `03-SCRIPT.md`, the version the user approved ("ship it... ae script mujhe pasand aaya").
@@ -68,7 +68,8 @@ come next, once the video is approved.
 - **Render QC:** see below.
 
 ## Render QC
-`5-Secret-Ways-Rich-People-Do-Christmas_v1.mp4`, 1920x1080, 30 fps, 268 MB, shared at https://gofile.io/d/AvHaB9Pz
+`5-Secret-Ways-Rich-People-Do-Christmas_v2.mp4`, 1920x1080, 30 fps, 269 MB, shared at https://gofile.io/d/IsIg3JO4
+(v1, with the AI clip, was https://gofile.io/d/AvHaB9Pz; don't use it)
 - Length 6:11.4.
 - Loudness -14.2 LUFS, true peak -1.3 dB.
 - No black frames, no freezes over 4 s, no silences over 1.5 s.
@@ -76,7 +77,17 @@ come next, once the video is approved.
   - a contact sheet with a frame every 6 s;
   - every swapped scene;
   - the joins between rendered pieces.
-- **Fixed in this check:** the last dissolve, from the window shot into the white logo card, dipped to grey for about
+- **v2: the AI clip replaced.**
+  - onegift36 (3:15.13-3:19.57, the middle panel for "It feels personal, intentional...") looked AI: 24 fps, shots of
+    exactly 10.0 s, a ribbon that changes shape. It is now ribbontie43, a real reel by @mama_mila_au (`THUMBNAIL.md`,
+    last section).
+  - Only frames 5572-8358 (3:05.7-4:38.6) were rendered again; the rest of v1 was reused as it was.
+  - v2 against v1, frame by frame: only 3:15.13-3:19.57 changed. Elsewhere in the new piece the difference is
+    invisible (mean squared error under 3, from the encoder restarting at each piece).
+  - The same length (11,142 frames, 6:11.4) and loudness (-14.2 LUFS, true peak -1.3 dB). The new scene and the joins
+    were viewed by eye.
+  - The repeat database now also holds ribbontie43; onegift36 stays in it, so the AI clip can't come back.
+- **Fixed in this check:** the last dissolve, from the window shot into the white logo card, dipped to gray for about
   0.2 s, because the clip stopped being drawn before the 0.8 s dissolve ended. The last shot is now slowed to 0.85x
   (it stays inside one shot) and drawn through the whole dissolve.
 
@@ -84,5 +95,3 @@ come next, once the video is approved.
 - **Creator permission:** none granted yet (every row of `ASSET-REGISTER.csv`). See `PACKAGE.md`, which also lists
   the 10 shop and brand accounts whose clips are kept.
 - **Thumbnails:** 3 built, with the final title, waiting for the user (`THUMBNAIL.md`).
-- **One clip looks AI:** onegift36 at 3:15-3:19.6 (24 fps, shots of exactly 10.0 s, a ribbon that changes shape).
-  It is being replaced with a real clip (`THUMBNAIL.md`, last section).

@@ -4,8 +4,8 @@
 
 - **Branch:** `claude/classy-academy-style-analysis-f0y2a2`. The channel is **The Classy Elegance**. Never use the
   "Classy Academy" name or logo; the older notes below still use that name.
-- **Latest video:** `videos/rich-christmas-5/` ("5 Secret Ways Rich People Do Christmas"). v1 is delivered and waiting
-  for the user's review. `00-STATUS.md` has the state; `PACKAGE.md` the titles, description and credits.
+- **Latest video:** `videos/rich-christmas-5/` ("5 Secret Ways Rich People Do Christmas"). v2 (one AI clip replaced) and
+  the 3 thumbnails (`THUMBNAIL.md`) are delivered and waiting for the user's review. `00-STATUS.md` has the state; `PACKAGE.md` the titles, description and credits.
 - **Use it as the template for a new video.** Its `00-STATUS.md`, `01-EDIT-DNA.md`, `02-VISUAL-BRIEF.md`,
   `03-SCRIPT.md`, `ASSET-REGISTER.csv` and `PACKAGE.md` show the current standard. `videos/gta6-men/` is the one before.
 - **The user's standing rules for footage** (all repeated in their own words more than once):

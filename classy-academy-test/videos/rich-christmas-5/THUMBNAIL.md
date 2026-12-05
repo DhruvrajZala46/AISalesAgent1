@@ -96,7 +96,7 @@ shows which works on our own viewers.
 1. **It shows a world she can't normally enter.** A palace, a private club, a grand hotel, a rich family's home. The
    click is a peek behind a closed door. (Grand place: 15.3x against 2.1x.)
 2. **The light is warm.** Gold, candlelight, red and green, glowing windows. It reads as rich and cozy at the same time.
-   Cold, blue, dim or grey thumbnails sit near 1 to 2x.
+   Cold, blue, dim or gray thumbnails sit near 1 to 2x.
 3. **One clear subject.** One room, one house, one face, one tree. Busy collages and crowds lose.
 4. **A few words that add something to the title.** The words name the world ("SUPER RICH CHRISTMAS") or open a
    question ("Santa?!"). Labels ("Episode 1", "Full Episode") and sentences of 4 or more words do worse. So does no
@@ -196,17 +196,26 @@ shows which works on our own viewers.
   - bigtree5: 30 fps, shots of 2.2 and 2.4 s, with the creator's hand in frame.
 - **Faces:** every face in the 493 downloaded clips was found and checked (`thumb/faces.py`).
   - No real, non-brand woman's face with Christmas joy was found that was safe to use.
-  - The best-looking faces came from brand adverts (pajamas, jewellery, a puzzle brand) or looked AI. So the thumbnails
+  - The best-looking faces came from brand adverts (pajamas, jewelry, a puzzle brand) or looked AI. So the thumbnails
     lead with the place, the strongest feature that needs no face.
 
-## Found while doing this: one clip in the video looks AI
+## Found while doing this: one clip in the video looked AI (now replaced)
 - **The clip:** onegift36 (@adalysmsantana), at **3:15-3:19.6** of the video: hands tying a gold satin ribbon.
 - **The signs:**
   - 24 fps;
   - the post is cut into shots of exactly 10.0 s, 10.0 s and about 5 s each, the lengths AI video tools make;
   - flawless golden "AI Christmas" light;
   - the ribbon changes shape between frames.
-- **The other used clips:** all 110 were checked the same way (`thumb/shotlen.py`).
+- **The other used clips:** all 110 were checked the same way (`thumb/shotlen.py`, now `workflow/tools/shotlen.py`).
   - Four were flagged by length: bookwrite249, calmwoman49, kidsgifts5 and tiebow37.
   - All four are real phone or studio footage on a frame-by-frame look.
-- **To do:** replace onegift36 with a real clip and re-render that part.
+- **Done: replaced with ribbontie43**, a real reel by Chantel Mila | Mama Mila (@mama_mila_au),
+  https://www.instagram.com/reel/DDrH6Pmzevw/ (uploaded to Pinterest by the creator herself). The same line ("It feels
+  personal, intentional..."), the same middle panel, source 2.6-7.1 s.
+  - **Checks on the used window:**
+    - 30 fps, cut by hand (first cut at 1.87 s), no fixed-length shots (`shotlen.py`: clean);
+    - real hands with rings, tying a satin ribbon, viewed at full size;
+    - OCR clean in the panel crop; `aiscan.py` 0.00;
+    - not a repeat (`xcheck.py`: ok, best distance 16).
+  - **Rejected on the way:** ribbontie45, which was the same reel as kraftwrap1, already used at 2:43.
+  - **The re-render:** only the middle piece of the video was rendered again; see `00-STATUS.md`.

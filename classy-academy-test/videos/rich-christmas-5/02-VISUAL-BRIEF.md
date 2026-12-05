@@ -53,7 +53,7 @@ Every script line, the time it is spoken, and what is on screen. Clip names matc
 | s40 | 3:02.5 | A loud gift says, "Look what I spent." | look_what_i_spent: giftpile2 (a mountain of presents under a big tree) |
 | s41 | 3:05.6 | A meaningful gift says, "I know you." | i_know_you: gifttag11 (names lettered on brown gift tags) |
 | s42 | 3:08.6 | Instead of five small gifts no one will remember, try one gift with a story. | one_gift_with_a_story: wrapgifts33 (hands tying a red ribbon on a small gift) |
-| s43 | 3:13.9 | It feels personal, intentional, and far more luxurious than anything with a logo. | personal_intentional: gifttag29 (names written in calligraphy on a card), onegift36 (hands tying a gold ribbon on a cream box), heirloom9 (a vintage jewelry box with pearls) |
+| s43 | 3:13.9 | It feels personal, intentional, and far more luxurious than anything with a logo. | personal_intentional: gifttag29 (names written in calligraphy on a card), ribbontie43 (hands with rings tying a satin ribbon on a wrapped gift; replaced onegift36, which looked AI), heirloom9 (a vintage jewelry box with pearls) |
 | s44 | 3:19.7 | A secondhand copy of their favorite book, with a note written on the first page. | secondhand_book_note: oldbook3 (a woman reading among old bookshelves), bookwrite249 (a hand writing on the first blank page of an open book) |
 | s45 | 3:25.2 | Your grandmother's recipe, written out by hand and framed. | grandmothers_recipe: grandma211 (a grandmother's hands holding younger hands), recipecard21 (a handwritten recipe card being framed) |
 | s46 | 3:29.3 | Or simply a letter telling someone what they mean to you. | a_letter: handletter5 (a letter begun with a fountain pen), sealenvelope40 (an old-style letter taken out of its envelope) |

@@ -59,6 +59,7 @@ workflow/
     dlpicks.py, pin_dl.py   download the picked clips (+ creator credits)
     shots.py, grid.py       scene cuts and frame sheets for checking every clip
     aiscan.py         AI-watermark scan (stage 3 gate)
+    shotlen.py        AI-video tell: 24 fps and fixed 5/6/8/10/15 s shots (stage 3 gate, with aiscan.py)
     xcheck.py         footage already used in an earlier video? (`check` before every render, `add` after delivery;
                       fingerprints in `used-footage-hashes.npz`)
     build.py          voice timing + edit + music mix -> index.html (refuses AI-flagged clips)
