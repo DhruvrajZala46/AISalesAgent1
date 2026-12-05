@@ -2,8 +2,8 @@
 
 ## Title
 **Final: 5 Secret Ways Rich People Do Christmas**, with the three thumbnails in YouTube Studio's **Test & compare**
-(T1 MEMBERS ONLY as the main one, then T2 NO MANSION NEEDED and T3 TWO TREES?). The research, the reasons and the feed test
-are in `THUMBNAIL.md`.
+(version 2, matched to the niche: T1 OLD MONEY TRADITIONS as the main one, then T2 QUIET LUXURY and T3 HIGH-CLASS
+HOLIDAYS). The research, the reasons and the feed test are in `THUMBNAIL.md`.
 
 Titles 2 and 3 below stay as spares. Test the thumbnails first, with one title, so the result shows which picture works.
 The title reasoning and the niche numbers are in `03-SCRIPT.md`.
@@ -48,6 +48,7 @@ VISUAL CREDITS (all footage belongs to its creators, used with permission, thank
 Music: "Shades of Spring" and "Bossa Antigua" by Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0 License
 http://creativecommons.org/licenses/by/4.0/
+Thumbnail photos: Robin LaMonte @robinlamonte
 Narration: AI-generated voice.
 ```
 

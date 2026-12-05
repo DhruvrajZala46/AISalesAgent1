@@ -94,4 +94,6 @@ it?"). v2 is v1 with one clip replaced: onegift36 looked AI (see Render QC).
 ## Open
 - **Creator permission:** none granted yet (every row of `ASSET-REGISTER.csv`). See `PACKAGE.md`, which also lists
   the 10 shop and brand accounts whose clips are kept.
-- **Thumbnails:** 3 built, with the final title, waiting for the user (`THUMBNAIL.md`).
+- **Thumbnails:** version 2, matched to the channel's niche (the user said version 1 didn't match the video or the
+  niche): OLD MONEY TRADITIONS, QUIET LUXURY, HIGH-CLASS HOLIDAYS, all real photos of Robin LaMonte (@robinlamonte),
+  waiting for the user (`THUMBNAIL.md`).

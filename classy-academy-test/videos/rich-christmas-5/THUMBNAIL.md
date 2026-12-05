@@ -1,6 +1,111 @@
 # 5 Secret Ways Rich People Do Christmas: thumbnails (5 Dec 2026)
 
-**Stage:** 3 thumbnails and the final title, waiting for the user ("ship it, or change it?").
+**Stage:** version 2 (3 thumbnails matched to the channel's niche), waiting for the user ("ship it, or change it?").
+Version 1 (MEMBERS ONLY / NO MANSION NEEDED / TWO TREES?) is below, kept as a record. Don't use it.
+
+## Version 2: matched to the channel's niche
+**The user's feedback on version 1:** it didn't feel like it matched the video or the channel's niche. They asked for
+3 proven thumbnails, each a different type, that exactly match the video and the niche.
+
+**What changed:** version 1 studied every channel that made a rich-people Christmas video. Version 2 studies only our
+niche: the 60 elegance channels in `.claude/skills/content-idea/channels.json`, the channels our viewers also watch.
+Their winners almost always show one elegant woman with a few bold words. Version 1 showed places and no woman.
+
+### The final package
+**Title (unchanged): 5 Secret Ways Rich People Do Christmas.** `title.py` scores 98 with each thumbnail; the
+thumbnail words never repeat the title.
+
+| | Thumbnail | Words | Copied from (niche winner) |
+|---|---|---|---|
+| **T1 (upload first)** | black panel on the left, a big close portrait on the right (Robin LaMonte smiling, hand at her satin collar, a ring) | **OLD / MONEY / TRADITIONS** (white, last word gold) | Ana Vogue, "6 Secret Style Tips Rich Women Never Share" (320x), and Madre (298x, 75x) |
+| T2 | full-bleed warm Christmas room: Robin smiling as she trims her flocked tree; the tree softly out of focus behind the words | **QUIET LUXURY** (serif: gold over white) | Return to Elegance, Ralph Lauren Christmas (4.52x), and Ana Vogue's Christmas video (2.54x) |
+| T3 | soft taupe card, Robin cut out (red sweater, red and cream shawl), thin tall dark condensed words | **HIGH-CLASS HOLIDAYS** | Lucrative Elegance (347x, 229x, 202x): "This screams low class", "The shoe that matches everything" |
+
+- **Upload with T1, then add T2 and T3 to YouTube Studio's Test & compare.** Don't edit the title or thumbnail while the
+  test runs.
+- **Photos:** one real woman, from her own posts: Robin LaMonte (@robinlamonte on Instagram; her Pinterest is
+  "Hello I'm 50ish"), a designer of almost 70 who posts her own outfits. All three are cover frames of her own reels:
+  - T1: https://www.instagram.com/reel/Dfrn1gjhBLx/
+  - T2: https://www.instagram.com/reel/DfPSE5wRbE0/
+  - T3: https://www.instagram.com/reel/DgFbIdSRRnr/
+  - Credit her in the description (added to `PACKAGE.md`). Permission isn't granted yet: ask her, as for every clip.
+- **Why one woman in all three:** the test then measures the layout and the words, not the face. She is 50+, which
+  fits "women of every age". "Over 50" titles run 1.54x in the niche, and Ana Vogue (the biggest winner here) is an
+  over-50 channel.
+- **She has been on the channel before:** in "8 Dressing Rules Every Woman Should Know" (the user's favourite video),
+  in its clips and its thumbnail, credited as @helloim50ish. These are three different, newer photos (Nov 2026), so
+  nothing repeats. Her Instagram handle is @robinlamonte; the credit here uses that.
+
+### The research (60 niche channels, 15,083 videos)
+Every video is scored against its own channel: views divided by the median of that channel's last 80 long-form
+uploads. 1x is normal for that channel; 100x is a breakout. Videos from 2023 on: 11,162; their median is 1.18x.
+
+**1. Christmas is a weak topic in this niche, so the thumbnails sell the old-money angle and let the picture say
+Christmas.**
+
+| In the title | Videos | Median | 5x or more |
+|---|---|---|---|
+| "christmas" | 100 | 0.46x | 0% |
+| "holiday" | 82 | 0.70x | 0% |
+| "rich people" | 12 | 1.02x | 0% |
+| "old money" | 244 | **2.05x** | **30%** |
+| "high-class" | 61 | **2.11x** | **30%** |
+| "upper class" | 51 | 1.90x | 29% |
+| "classy" | 335 | 1.89x | 22% |
+| "quiet luxury" | 123 | 1.57x | 15% |
+| "secret" | 515 | 1.42x | 21% |
+| "over 50 / 50+ / 60+" | 1,291 | 1.54x | 23% |
+
+- So the thumbnail words are OLD MONEY, QUIET LUXURY and HIGH-CLASS. The title already says Christmas, and the tree,
+  the red shawl and the warm light show it.
+- "Old money traditions" is also one of YouTube's own search suggestions (in `PACKAGE.md`).
+
+**2. What the niche's thumbnails show (1,827 rich or Christmas thumbnails from 2023 on, measured by face detection and
+color, not by eye):**
+
+| Feature | Median |
+|---|---|
+| One big face | **1.55x** (21% at 5x or more) |
+| One medium face | 1.35x |
+| Full body, small | 0.97x |
+| Face on the right, words on the left | **1.44x** |
+| Face in the middle | 1.10x |
+| ✗ / ✓ marks | 1.17x (7% at 5x or more), so not used here; they win on style-mistake topics |
+
+- All three put her face on the right and the words on the left. T1 has the biggest face.
+- A dark background scored 1.95x overall, but within channels it won in only 7 of 16, so it is one type (T1), not a
+  rule.
+
+**3. The three types are the three that win again and again in this niche:**
+- **Dark panel + big portrait + bold white condensed caps:** Ana Vogue's 320x, 366x and 280x; Madre's 298x and 75x.
+- **A warm room photo + elegant words:** Return to Elegance's best Christmas video (4.52x); Ana Vogue's best (2.54x).
+- **A taupe card + cut-out + thin tall words:** Lucrative Elegance's 347x, 230x, 229x and 202x.
+
+**What I didn't copy:** almost every winner in this niche uses an AI-made woman. We never use AI, so every face here is
+Robin's real face from her own posts. No ✗, no logos, no Classy Academy style, and no "shh" gesture: it's proven (Ana
+Vogue 320x, Lucrative 230x), but no real, elegant "shh" photo exists on Pinterest (only AI images and Santa hats), so
+the words carry the secret instead.
+
+### Feed test
+All three were set at feed size (320x180) in a grid with 9 of the niche's winners (`feed-test.jpg` in the chat).
+- They look like they belong to the niche: same layouts, same weight of words, a real woman's face.
+- Every word reads at that size. On the first try the T2 words got lost in the lit tree, so the tree behind them is now
+  softly out of focus and darker. The T1 and T3 words were smaller than the winners', so they are bigger now.
+
+### Checks
+- **AI:** all three are real phone photos of a real woman (wrinkles, skin, hands and hair all natural at full size).
+  The AI-watermark check scored 0.29 to 0.38 (AI is 0.40 or more). Her account is a real person's: her family's
+  Thanksgiving photo, 25 years as a designer, almost 70.
+- **On screen:** no alcohol, no designer logo (her other covers with a GG belt or a monogram bag were left out), no
+  caption, nothing revealing.
+- **Words:** 3 words or fewer; no repeat of the title words; US spelling.
+- **Edits:** crop, resize, a light warm grade, a soft blur and dark fade behind the T2 words, and a background cut-out
+  for T3 (a masking tool, nothing generated). T2 is mirrored so she stands on the right.
+- **Rebuild:** `thumb/make_niche.py` (reads the photos from the scratch folder; the images are not in git).
+
+---
+
+# Version 1 (replaced; kept as a record)
 
 The user's ask:
 - not the Classy Academy style, because on this channel it gets about 3% clicks or less;
