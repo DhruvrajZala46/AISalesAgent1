@@ -1,4 +1,27 @@
-# HANDOFF - read this first in a new chat (written 18 Oct 2026)
+# HANDOFF - read this first in a new chat
+
+## 0. Latest state (5 Dec 2026) - read this before the older history below
+
+- **Branch:** `claude/classy-academy-style-analysis-f0y2a2`. The channel is **The Classy Elegance**. Never use the
+  "Classy Academy" name or logo; the older notes below still use that name.
+- **Latest video:** `videos/rich-christmas-5/` ("5 Secret Ways Rich People Do Christmas"). v1 is delivered and waiting
+  for the user's review. `00-STATUS.md` has the state; `PACKAGE.md` the titles, description and credits.
+- **Use it as the template for a new video.** Its `00-STATUS.md`, `01-EDIT-DNA.md`, `02-VISUAL-BRIEF.md`,
+  `03-SCRIPT.md`, `ASSET-REGISTER.csv` and `PACKAGE.md` show the current standard. `videos/gta6-men/` is the one before.
+- **The user's standing rules for footage** (all repeated in their own words more than once):
+  - real social video only, from Pinterest, Instagram or TikTok;
+  - never free stock sites, never AI, never a reposter or a shop reposting someone else's video;
+  - every clip shows exactly what its script line says;
+  - **no clip used twice: not inside a video, and not across videos.** Run `workflow/tools/xcheck.py check` before
+    every render and `xcheck.py add` after delivery;
+  - no captions, watermarks, brand logos, alcohol bottles or mini skirts on screen.
+- **Sound:** one soft café-jazz bed about 19 dB under the voice and **no sound effects** (`rich-christmas-5/01-EDIT-DNA.md`).
+- **Mistakes and their checks:** `workflow/LEARNINGS.md`, newest rows at the bottom.
+- **The work folder is not in the repo.** Downloaded clips, renders and the edit scripts live in the session
+  scratchpad, so a new chat starts its own. Only text is committed: never media, keys or cookies.
+
+## Older history (Oct 2026)
+
 
 This file carries the full history of the previous chat (Oct 2026) so a new chat can continue without it.
 Branch: `claude/youtube-channel-analysis-lghfsv`. The channel's YouTube name is **Classy Academy** (@ClassyAcademy).
