@@ -136,3 +136,13 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 | 57 | Tue 8, 12:30 pm | 11:00 pm | 17:30 | The Day Diana Surprised Everyone at the Piano 🎹 | Qu74v2I-kO0 |
 | 58 | Tue 8, 4:00 pm | Wed 2:30 am | 21:00 | The Queen Bows to No One. In 1997, She Bowed Her Head 🕊️ | bx2bhGB-dCQ |
 | 59 | Tue 8, 7:30 pm | Wed 6:00 am | 9 Dec 00:30 | Charles's Note to Diana the Night Before the Wedding 🤍 | 6vSuzYlptzA |
+
+## Batch 14 (Wed 9 Dec, owner-requested rush mode, 5 a day; the last day the owner asked for): see BATCH14.md
+
+| # | Slot (ET) | IST | UTC | Short | YouTube id |
+|---|---|---|---|---|---|
+| 60 | Wed 9, 7:00 am | 5:30 pm | 12:00 | The Day Charles and Diana Separated (December 9, 1992) 🤍 | baZ__LfLBdE |
+| 61 | Wed 9, 10:00 am | 8:30 pm | 15:00 | 3 Times Kate Dressed Just Like Diana 👗 | MVnhjrGmh8U |
+| 62 | Wed 9, 12:30 pm | 11:00 pm | 17:30 | Diana's Royal First: William's First Day of School (1985) 🎒 | O8zZ171kxcw |
+| 63 | Wed 9, 4:00 pm | Thu 2:30 am | 21:00 | The Hug Everyone Remembers: Diana and Her Boys, 1991 🤍 | dJCcx3k5kwU |
+| 64 | Wed 9, 7:30 pm | Thu 6:00 am | 10 Dec 00:30 | Diana, William and Harry at VJ Day, 1995 🤍 | 00zZ02_hXug |

@@ -1,0 +1,164 @@
+{
+ "name": "S64_vjday",
+ "shade": true,
+ "music": {
+  "file": "m715",
+  "start": 40,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.6,
+  9.2,
+  12.9,
+  16.6,
+  20.6
+ ],
+ "segs": [
+  {
+   "clip": "x64a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x64b",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x64c",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x64d",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x64e",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x64g",
+   "start": 0,
+   "dur": 4.4,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "August 1995.",
+   "y": 1030,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Britain marked 50 years",
+   "y": 1120,
+   "size": 72,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "since the end of",
+   "y": 1203,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "World War II.",
+   "y": 1295,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Diana came with",
+   "y": 1170,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "William and Harry.",
+   "y": 1262,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "William was 13.",
+   "y": 1170,
+   "size": 80,
+   "a": 7.45,
+   "b": 10.95
+  },
+  {
+   "text": "Harry was 10.",
+   "y": 1262,
+   "size": 80,
+   "a": 7.45,
+   "b": 10.95
+  },
+  {
+   "text": "Through the parade,",
+   "y": 1120,
+   "size": 78,
+   "a": 11.05,
+   "b": 14.75
+  },
+  {
+   "text": "she kept leaning in",
+   "y": 1210,
+   "size": 78,
+   "a": 11.05,
+   "b": 14.75
+  },
+  {
+   "text": "to talk to Harry.",
+   "y": 1300,
+   "size": 80,
+   "a": 11.05,
+   "b": 14.75
+  },
+  {
+   "text": "White, trimmed in navy,",
+   "y": 1170,
+   "size": 72,
+   "a": 14.85,
+   "b": 18.35
+  },
+  {
+   "text": "with pearls.",
+   "y": 1253,
+   "size": 80,
+   "a": 14.85,
+   "b": 18.35
+  },
+  {
+   "text": "Which of her looks",
+   "y": 1170,
+   "size": 78,
+   "a": 18.45,
+   "b": 22.75
+  },
+  {
+   "text": "is your favourite?",
+   "y": 1260,
+   "size": 78,
+   "a": 18.45,
+   "b": 22.75
+  }
+ ]
+}

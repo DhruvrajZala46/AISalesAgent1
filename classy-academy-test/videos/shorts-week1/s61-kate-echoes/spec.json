@@ -1,0 +1,163 @@
+{
+ "name": "S61_echoes",
+ "shade": false,
+ "music": {
+  "file": "m709",
+  "start": 40,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.5,
+  9.0,
+  12.5,
+  16.0,
+  19.5,
+  23.3
+ ],
+ "segs": [
+  {
+   "clip": "x61a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61b",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61c",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61d",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61e",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61f",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "x61g",
+   "start": 0,
+   "dur": 4.2,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Same polka dots.",
+   "y": 893,
+   "size": 58,
+   "a": 0,
+   "b": 3.75
+  },
+  {
+   "text": "36 years apart.",
+   "y": 960,
+   "size": 58,
+   "a": 0,
+   "b": 3.75
+  },
+  {
+   "text": "A high neck,",
+   "y": 893,
+   "size": 58,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "and a wide hat.",
+   "y": 960,
+   "size": 58,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "Engagement day:",
+   "y": 893,
+   "size": 58,
+   "a": 7.25,
+   "b": 10.75
+  },
+  {
+   "text": "both wore blue.",
+   "y": 960,
+   "size": 58,
+   "a": 7.25,
+   "b": 10.75
+  },
+  {
+   "text": "And the same",
+   "y": 893,
+   "size": 58,
+   "a": 10.85,
+   "b": 14.15
+  },
+  {
+   "text": "sapphire ring.",
+   "y": 960,
+   "size": 58,
+   "a": 10.85,
+   "b": 14.15
+  },
+  {
+   "text": "A new baby,",
+   "y": 893,
+   "size": 58,
+   "a": 14.25,
+   "b": 17.75
+  },
+  {
+   "text": "and a red dress.",
+   "y": 960,
+   "size": 58,
+   "a": 14.25,
+   "b": 17.75
+  },
+  {
+   "text": "With a little",
+   "y": 893,
+   "size": 58,
+   "a": 17.85,
+   "b": 21.15
+  },
+  {
+   "text": "white collar.",
+   "y": 960,
+   "size": 58,
+   "a": 17.85,
+   "b": 21.15
+  },
+  {
+   "text": "Which pair",
+   "y": 893,
+   "size": 58,
+   "a": 21.25,
+   "b": 25.35
+  },
+  {
+   "text": "is your favourite?",
+   "y": 960,
+   "size": 58,
+   "a": 21.25,
+   "b": 25.35
+  }
+ ]
+}

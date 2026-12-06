@@ -1,0 +1,157 @@
+{
+ "name": "S63_toronto",
+ "shade": true,
+ "music": {
+  "file": "m708",
+  "start": 40,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.6,
+  9.3,
+  13.1,
+  17.3
+ ],
+ "segs": [
+  {
+   "clip": "x63a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fit"
+  },
+  {
+   "clip": "x63b",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x63c",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fit"
+  },
+  {
+   "clip": "x63d",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x63e",
+   "start": 0,
+   "dur": 4.6,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "October 1991. Toronto.",
+   "y": 1030,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "William and Harry",
+   "y": 1120,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "joined their parents",
+   "y": 1212,
+   "size": 76,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "on the royal yacht.",
+   "y": 1300,
+   "size": 78,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "When they ran",
+   "y": 1120,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "up the gangway,",
+   "y": 1212,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "she was waiting.",
+   "y": 1304,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "She bent down",
+   "y": 1120,
+   "size": 80,
+   "a": 7.45,
+   "b": 11.15
+  },
+  {
+   "text": "and swept them up",
+   "y": 1212,
+   "size": 78,
+   "a": 7.45,
+   "b": 11.15
+  },
+  {
+   "text": "in her arms.",
+   "y": 1302,
+   "size": 80,
+   "a": 7.45,
+   "b": 11.15
+  },
+  {
+   "text": "A Toronto paper",
+   "y": 1120,
+   "size": 80,
+   "a": 11.25,
+   "b": 14.95
+  },
+  {
+   "text": "called the photo:",
+   "y": 1212,
+   "size": 80,
+   "a": 11.25,
+   "b": 14.95
+  },
+  {
+   "text": "“It's Mum!”",
+   "y": 1304,
+   "size": 84,
+   "a": 11.25,
+   "b": 14.95
+  },
+  {
+   "text": "Her boys",
+   "y": 1170,
+   "size": 84,
+   "a": 15.05,
+   "b": 19.55
+  },
+  {
+   "text": "always came first.",
+   "y": 1267,
+   "size": 80,
+   "a": 15.05,
+   "b": 19.55
+  }
+ ]
+}

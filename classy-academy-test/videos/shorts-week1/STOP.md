@@ -1,4 +1,4 @@
-# Posting rule (updated 6 Dec 2026, 18:10 UTC)
+# Posting rule (updated 6 Dec 2026, 18:40 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
 - 6 Dec 2026, later the same day: the owner said to build and schedule two Shorts today: "BUILD BOTH SHORTS ... GO AND
@@ -29,6 +29,16 @@
   all post". Five a day are being built and scheduled for the coming days, Tuesday first (see BATCH13.md):
   - #55 `_-oVM_IVHF8` 8 Dec 12:00 UTC, #56 `fQ4ybkqU6w8` 15:00, #57 `Qu74v2I-kO0` 17:30, #58 `bx2bhGB-dCQ` 21:00,
     #59 `6vSuzYlptzA` 9 Dec 00:30 UTC.
+- 6 Dec 2026, 18:20 UTC: the owner said "NOW STOP AT PERFECT WEDNESDAY ONLY NOT THU NOW, I WILL TELL YOU AFTER TUE".
+  Wednesday's five were uploaded (see BATCH14.md), and nothing after Wednesday is built or planned:
+  - #60 `baZ__LfLBdE` 9 Dec 12:00 UTC, #61 `MVnhjrGmh8U` 15:00, #62 `O8zZ171kxcw` 17:30, #63 `dJCcx3k5kwU` 21:00,
+    #64 `00zZ02_hXug` 10 Dec 00:30 UTC.
+  - The same message said "POST EVERYWHERE". On Pinterest, five image pins (one per Wednesday Short) went live at once,
+    on a new board "Princess Diana Stories", each linking to lnk.bio/TheClassyElegance. Pinterest's API through Zapier
+    cannot schedule or upload video.
+  - Facebook: nothing was posted. The Facebook account connected in Zapier manages no Page, so the owner has to
+    reconnect Facebook Pages in Zapier with the Page admin's account first.
+  - The next Short to build is Thursday 10 Dec, and only when the owner says so.
 - No scheduled tasks or reminders are set.
 - Nothing else is waiting to go public.
 

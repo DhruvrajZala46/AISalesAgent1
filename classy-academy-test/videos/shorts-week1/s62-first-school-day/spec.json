@@ -1,0 +1,185 @@
+{
+ "name": "S62_school",
+ "shade": true,
+ "music": {
+  "file": "m714",
+  "start": 40,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.7,
+  9.4,
+  12.9,
+  16.4,
+  20.1,
+  24.2
+ ],
+ "segs": [
+  {
+   "clip": "x62a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x62b",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fit"
+  },
+  {
+   "clip": "x62c",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x62d",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "x62e",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x62f",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x62g",
+   "start": 0,
+   "dur": 4.4,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "September 24, 1985.",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Prince William, age 3,",
+   "y": 1170,
+   "size": 74,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "started nursery school.",
+   "y": 1255,
+   "size": 72,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "His father had been",
+   "y": 1120,
+   "size": 78,
+   "a": 3.85,
+   "b": 7.55
+  },
+  {
+   "text": "taught by a governess",
+   "y": 1210,
+   "size": 74,
+   "a": 3.85,
+   "b": 7.55
+  },
+  {
+   "text": "at the palace.",
+   "y": 1295,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.55
+  },
+  {
+   "text": "But Diana wanted",
+   "y": 1120,
+   "size": 80,
+   "a": 7.65,
+   "b": 11.15
+  },
+  {
+   "text": "a normal education",
+   "y": 1212,
+   "size": 76,
+   "a": 7.65,
+   "b": 11.15
+  },
+  {
+   "text": "for her son.",
+   "y": 1300,
+   "size": 80,
+   "a": 7.65,
+   "b": 11.15
+  },
+  {
+   "text": "A small nursery school",
+   "y": 1170,
+   "size": 74,
+   "a": 11.25,
+   "b": 14.55
+  },
+  {
+   "text": "in Notting Hill.",
+   "y": 1255,
+   "size": 80,
+   "a": 11.25,
+   "b": 14.55
+  },
+  {
+   "text": "Striped jumper.",
+   "y": 1170,
+   "size": 80,
+   "a": 14.65,
+   "b": 18.15
+  },
+  {
+   "text": "Red shorts.",
+   "y": 1262,
+   "size": 80,
+   "a": 14.65,
+   "b": 18.15
+  },
+  {
+   "text": "His first day lasted",
+   "y": 1170,
+   "size": 78,
+   "a": 18.25,
+   "b": 21.95
+  },
+  {
+   "text": "1 hour and 45 minutes.",
+   "y": 1260,
+   "size": 70,
+   "a": 18.25,
+   "b": 21.95
+  },
+  {
+   "text": "A royal first,",
+   "y": 1170,
+   "size": 80,
+   "a": 22.05,
+   "b": 26.35
+  },
+  {
+   "text": "chosen by his mother.",
+   "y": 1262,
+   "size": 74,
+   "a": 22.05,
+   "b": 26.35
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "name": "S60_separation",
+ "shade": true,
+ "music": {
+  "file": "m713",
+  "start": 0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.6,
+  9.7,
+  13.8,
+  18.0,
+  22.2,
+  25.8,
+  30.4
+ ],
+ "segs": [
+  {
+   "clip": "x60a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x60b",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x60c",
+   "start": 0,
+   "dur": 4.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x60d",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "x60e",
+   "start": 0,
+   "dur": 4.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "x60f",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x60g",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "x60h",
+   "start": 0,
+   "dur": 5.6,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "December 9, 1992.",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "The Prime Minister",
+   "y": 1170,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "stood up in Parliament.",
+   "y": 1262,
+   "size": 72,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Charles and Diana",
+   "y": 1120,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "had decided",
+   "y": 1212,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "to separate.",
+   "y": 1304,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "Weeks earlier, on their",
+   "y": 1120,
+   "size": 72,
+   "a": 7.45,
+   "b": 11.95
+  },
+  {
+   "text": "last tour together,",
+   "y": 1203,
+   "size": 76,
+   "a": 7.45,
+   "b": 11.95
+  },
+  {
+   "text": "the press called them",
+   "y": 1291,
+   "size": 72,
+   "a": 7.45,
+   "b": 11.95
+  },
+  {
+   "text": "“the Glums.”",
+   "y": 1374,
+   "size": 76,
+   "a": 7.45,
+   "b": 11.95
+  },
+  {
+   "text": "The palace statement:",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 12.05,
+   "b": 15.55
+  },
+  {
+   "text": "they had “no plans",
+   "y": 1170,
+   "size": 76,
+   "a": 12.05,
+   "b": 15.55
+  },
+  {
+   "text": "to divorce.”",
+   "y": 1258,
+   "size": 80,
+   "a": 12.05,
+   "b": 15.55
+  },
+  {
+   "text": "And the Prime Minister:",
+   "y": 1030,
+   "size": 54,
+   "small": true,
+   "a": 15.65,
+   "b": 20.35
+  },
+  {
+   "text": "“no reason why the",
+   "y": 1120,
+   "size": 74,
+   "a": 15.65,
+   "b": 20.35
+  },
+  {
+   "text": "Princess of Wales should",
+   "y": 1205,
+   "size": 68,
+   "a": 15.65,
+   "b": 20.35
+  },
+  {
+   "text": "not be crowned Queen.”",
+   "y": 1283,
+   "size": 70,
+   "a": 15.65,
+   "b": 20.35
+  },
+  {
+   "text": "Six months earlier,",
+   "y": 1120,
+   "size": 80,
+   "a": 20.45,
+   "b": 23.95
+  },
+  {
+   "text": "a book had told",
+   "y": 1212,
+   "size": 80,
+   "a": 20.45,
+   "b": 23.95
+  },
+  {
+   "text": "her side of the story.",
+   "y": 1304,
+   "size": 72,
+   "a": 20.45,
+   "b": 23.95
+  },
+  {
+   "text": "It came from tapes",
+   "y": 1120,
+   "size": 80,
+   "a": 24.05,
+   "b": 27.55
+  },
+  {
+   "text": "she had secretly",
+   "y": 1212,
+   "size": 80,
+   "a": 24.05,
+   "b": 27.55
+  },
+  {
+   "text": "recorded.",
+   "y": 1304,
+   "size": 80,
+   "a": 24.05,
+   "b": 27.55
+  }
+ ]
+}
