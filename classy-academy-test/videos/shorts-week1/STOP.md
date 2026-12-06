@@ -14,6 +14,11 @@
     I was not allowed to change sharing myself, and I didn't.
   - Pinterest: the 5 Wednesday image pins were re-checked (live, link and disclosure correct). Video pins can't be made
     through Zapier (the upload signature is hidden), so the owner schedules them on pinterest.com from the same files.
+  - Split agreed with the owner: YouTube (already scheduled) and Pinterest are mine; Facebook and Instagram are the
+    owner's (Meta Business Suite). Pinterest has no scheduling for me and I only run while the owner is chatting, so each
+    time the owner messages, I pin every Short that went public since, with the Short's own cover
+    (i.ytimg.com/vi/<id>/oar2.jpg) and a link to lnk.bio. Death topics (#54, #58) get no pin. Done so far: #46
+    (pin 268175352808901670, 19:28 UTC). Wednesday #60-#64 already have pins. #48 gets a picture pin (no audio issue).
 - 6 Dec 2026, later the same day: the owner said to build and schedule two Shorts today: "BUILD BOTH SHORTS ... GO AND
   SCHEDULE ... THIS TWO TODAY". Only those two were uploaded:
   - #46 `JtnRlrOxIXw`: goes public Sun 6 Dec 17:30 UTC (12:30 pm ET).
