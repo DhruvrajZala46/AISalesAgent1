@@ -1,6 +1,19 @@
-# Posting rule (updated 6 Dec 2026, 18:40 UTC)
+# Posting rule (updated 6 Dec 2026, 19:45 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 6 Dec 2026, 19:45 UTC: Facebook and Pinterest. The owner reconnected Facebook in Zapier; the Page "Theclassyelegance"
+  (1487828514409588) is now visible. Nothing was posted to Facebook:
+  - Zapier's Facebook steps publish at once (no date field). A custom Zapier step to schedule Reels failed: Meta needs
+    a Page token, and Zapier's sandbox adds a proof for the user token ("Invalid appsecret_proof"; with the user token:
+    "(#210) A page access token is required"). The two custom steps were removed again.
+  - So the owner schedules in Meta Business Suite (Facebook + Instagram in one go). All 18 videos (#46-#64 without #48,
+    which has BBC Panorama audio) are in the owner's Google Drive (the account connected in Zapier), folder "The Classy
+    Elegance - Reels for Facebook", with the Google Doc "00 - READ ME FIRST - captions and times" =
+    `SOCIAL-POSTING-SHEET.md` (captions, IST/ET times, first comments, Pinterest titles and descriptions).
+  - The owner shared only the #60 file publicly (anyone with the link); the folder and the other files are private.
+    I was not allowed to change sharing myself, and I didn't.
+  - Pinterest: the 5 Wednesday image pins were re-checked (live, link and disclosure correct). Video pins can't be made
+    through Zapier (the upload signature is hidden), so the owner schedules them on pinterest.com from the same files.
 - 6 Dec 2026, later the same day: the owner said to build and schedule two Shorts today: "BUILD BOTH SHORTS ... GO AND
   SCHEDULE ... THIS TWO TODAY". Only those two were uploaded:
   - #46 `JtnRlrOxIXw`: goes public Sun 6 Dec 17:30 UTC (12:30 pm ET).
