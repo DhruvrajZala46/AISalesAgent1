@@ -1,4 +1,4 @@
-# Posting rule (updated 6 Dec 2026, 14:35 UTC)
+# Posting rule (updated 6 Dec 2026, 15:40 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
 - 6 Dec 2026, later the same day: the owner said to build and schedule two Shorts today: "BUILD BOTH SHORTS ... GO AND
@@ -17,6 +17,14 @@
   - #50 `p857_N_ks3E`: 8 Dec 00:30 UTC (Mon 7:30 pm ET).
   - Four private items have no publishAt and are marked "safe to delete" (one empty twin, three replaced first
     uploads). Deleting them is the owner's call.
+- 6 Dec 2026, 15:00 UTC: the owner asked for "5 SHORTS A DAY ... FULL RUSH MODE ... START POSTING, SCHEDULING".
+  Four more were uploaded (see BATCH12.md):
+  - #51 `kaRNgtUppx0`: 6 Dec 21:00 UTC (4:00 pm ET).
+  - #52 `dBkKWxM1zi0`: 7 Dec 02:30 UTC (Sun 9:30 pm ET).
+  - #53 `iFcT3G6LqmI`: 7 Dec 15:00 UTC (10:00 am ET).
+  - #54 `bB2yUZqPSIY`: 7 Dec 21:00 UTC (4:00 pm ET).
+  - Five-a-day slots: 7:00 am, 10:00 am, 12:30 pm, 4:00 pm and 7:30 pm ET (12:00, 15:00, 17:30, 21:00 and 00:30 UTC).
+    Sunday 6 Dec used 9:30 pm ET instead of 7:00 am. Each day is still built only when the owner asks in chat.
 - No scheduled tasks or reminders are set.
 - Nothing else is waiting to go public.
 

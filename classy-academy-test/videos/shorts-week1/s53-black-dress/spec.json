@@ -1,0 +1,202 @@
+{
+ "name": "S53_black",
+ "shade": true,
+ "music": {
+  "file": "m712",
+  "start": 0.0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.0,
+  2.8,
+  5,
+  8,
+  11,
+  15,
+  18,
+  21,
+  24,
+  27
+ ],
+ "segs": [
+  {
+   "clip": "blk39",
+   "start": 0.0,
+   "dur": 2.24,
+   "mode": "fill",
+   "slow": 1.4
+  },
+  {
+   "clip": "blk39",
+   "start": 2.25,
+   "dur": 1.5,
+   "mode": "fill"
+  },
+  {
+   "clip": "bkA",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "blk39",
+   "start": 6.2,
+   "dur": 2.6,
+   "mode": "fill",
+   "slow": 2.6
+  },
+  {
+   "clip": "bkB",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "bkC",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "bkE",
+   "start": 0,
+   "dur": 3.0,
+   "mode": "fit"
+  },
+  {
+   "clip": "bkD",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "blk39",
+   "start": 4.5,
+   "dur": 1.4,
+   "mode": "fill",
+   "slow": 2.0
+  },
+  {
+   "clip": "blk39",
+   "start": 5.4,
+   "dur": 1.4,
+   "mode": "fill",
+   "slow": 2.0
+  },
+  {
+   "clip": "blk39",
+   "start": 6.2,
+   "dur": 1.4,
+   "mode": "fill",
+   "slow": 1.4
+  }
+ ],
+ "texts": [
+  {
+   "text": "March 1981.",
+   "y": 1080,
+   "size": 56,
+   "a": 0,
+   "b": 3.7
+  },
+  {
+   "text": "Her first public night",
+   "y": 1170,
+   "size": 80,
+   "a": 0,
+   "b": 3.7
+  },
+  {
+   "text": "as Charles's fianc\u00e9e.",
+   "y": 1262,
+   "size": 80,
+   "a": 0,
+   "b": 3.7
+  },
+  {
+   "text": "She was 19.",
+   "y": 1380,
+   "size": 76,
+   "a": 3.75,
+   "b": 7.1
+  },
+  {
+   "text": "She chose a black dress.",
+   "y": 1472,
+   "size": 76,
+   "a": 3.75,
+   "b": 7.1
+  },
+  {
+   "text": "Strapless. Taffeta.",
+   "y": 1200,
+   "size": 84,
+   "a": 7.15,
+   "b": 9.7
+  },
+  {
+   "text": "Charles saw it and said:",
+   "y": 1380,
+   "size": 66,
+   "a": 9.75,
+   "b": 13.3
+  },
+  {
+   "text": "\u201cOnly people in mourning",
+   "y": 1462,
+   "size": 70,
+   "a": 9.75,
+   "b": 13.3
+  },
+  {
+   "text": "wear black.\u201d",
+   "y": 1546,
+   "size": 70,
+   "a": 9.75,
+   "b": 13.3
+  },
+  {
+   "text": "Diana thought black was",
+   "y": 1380,
+   "size": 64,
+   "a": 13.35,
+   "b": 16.7
+  },
+  {
+   "text": "\u201cthe smartest colour you could",
+   "y": 1462,
+   "size": 60,
+   "a": 13.35,
+   "b": 16.7
+  },
+  {
+   "text": "possibly have at 19.\u201d",
+   "y": 1540,
+   "size": 60,
+   "a": 13.35,
+   "b": 16.7
+  },
+  {
+   "text": "She wore it anyway.",
+   "y": 1200,
+   "size": 86,
+   "a": 16.75,
+   "b": 19.7
+  },
+  {
+   "text": "Later, she called that night",
+   "y": 1380,
+   "size": 64,
+   "a": 19.75,
+   "b": 23.1
+  },
+  {
+   "text": "a \u201chorrendous occasion.\u201d",
+   "y": 1462,
+   "size": 70,
+   "a": 19.75,
+   "b": 23.1
+  }
+ ]
+}

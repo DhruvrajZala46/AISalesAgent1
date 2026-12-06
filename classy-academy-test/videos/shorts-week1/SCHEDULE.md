@@ -117,3 +117,12 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 | 48 | Mon 7, 7:00 am | 5:30 pm | 12:00 | Listen to Diana's Answer: “Will You Ever Be Queen?” 🤍 | jzK0-AE7ReU |
 | 49 | Mon 7, 12:30 pm | 11:00 pm | 17:30 | On Her Wedding Day, Diana Looked for One Face 🤍 | Sx6MshgCNvY |
 | 50 | Mon 7, 7:30 pm | Tue 6:00 am | 8 Dec 00:30 | 3 Secrets Diana Told on Her Secret Tapes 🤍 | p857_N_ks3E |
+
+## Batch 12 (6-7 Dec, owner-requested rush mode, 5 a day): see BATCH12.md
+
+| # | Slot (ET) | IST | UTC | Short | YouTube id |
+|---|---|---|---|---|---|
+| 51 | Sun 6, 4:00 pm | Mon 2:30 am | 21:00 | The Night Diana Danced With John Travolta 🤍 | kaRNgtUppx0 |
+| 52 | Sun 6, 9:30 pm | Mon 8:00 am | 7 Dec 02:30 | Diana's Secret Surprise for Charles (December 1985) 🤍 | dBkKWxM1zi0 |
+| 53 | Mon 7, 10:00 am | 8:30 pm | 15:00 | Charles Hated Diana's Black Dress (1981) 🖤 | iFcT3G6LqmI |
+| 54 | Mon 7, 4:00 pm | Tue 2:30 am | 21:00 | Diana's Final Words, From the Firefighter Who Was There 🕊️ | bB2yUZqPSIY |

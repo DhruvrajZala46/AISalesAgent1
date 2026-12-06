@@ -1,0 +1,215 @@
+{
+ "name": "S52_uptown",
+ "shade": true,
+ "music": {
+  "file": "m717",
+  "start": 0.0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  2.0,
+  4.5,
+  7.0,
+  9.5,
+  12.0,
+  15.0,
+  18.5,
+  22.0,
+  25.5,
+  28.0
+ ],
+ "segs": [
+  {
+   "clip": "upA",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "upB",
+   "start": 0,
+   "dur": 3.2,
+   "mode": "fill"
+  },
+  {
+   "clip": "upC",
+   "start": 0,
+   "dur": 4.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "upD",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "upF",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "upH",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "trvArr",
+   "start": 17.0,
+   "dur": 3.2,
+   "mode": "fit",
+   "crop": "crop=720:420:0:50"
+  },
+  {
+   "clip": "upI",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "December 23, 1985.",
+   "y": 300,
+   "size": 56,
+   "a": 0,
+   "b": 3.55
+  },
+  {
+   "text": "Diana planned a secret",
+   "y": 390,
+   "size": 76,
+   "a": 0,
+   "b": 3.55
+  },
+  {
+   "text": "surprise for Charles.",
+   "y": 482,
+   "size": 76,
+   "a": 0,
+   "b": 3.55
+  },
+  {
+   "text": "She rehearsed in secret",
+   "y": 390,
+   "size": 70,
+   "a": 3.6,
+   "b": 6.75
+  },
+  {
+   "text": "with dancer Wayne Sleep.",
+   "y": 482,
+   "size": 70,
+   "a": 3.6,
+   "b": 6.75
+  },
+  {
+   "text": "He told her:",
+   "y": 300,
+   "size": 56,
+   "a": 6.8,
+   "b": 11.35
+  },
+  {
+   "text": "\u201cI don't think this will work,",
+   "y": 390,
+   "size": 66,
+   "a": 6.8,
+   "b": 11.35
+  },
+  {
+   "text": "Ma'am \u2014 you're much",
+   "y": 482,
+   "size": 66,
+   "a": 6.8,
+   "b": 11.35
+  },
+  {
+   "text": "taller than me.\u201d",
+   "y": 574,
+   "size": 66,
+   "a": 6.8,
+   "b": 11.35
+  },
+  {
+   "text": "At the Royal Opera House,",
+   "y": 390,
+   "size": 68,
+   "a": 11.4,
+   "b": 14.75
+  },
+  {
+   "text": "she walked on stage.",
+   "y": 482,
+   "size": 68,
+   "a": 11.4,
+   "b": 14.75
+  },
+  {
+   "text": "The song she chose:",
+   "y": 390,
+   "size": 70,
+   "a": 14.8,
+   "b": 18.35
+  },
+  {
+   "text": "\u201cUptown Girl.\u201d",
+   "y": 490,
+   "size": 100,
+   "a": 14.8,
+   "b": 18.35
+  },
+  {
+   "text": "Wayne Sleep:",
+   "y": 300,
+   "size": 56,
+   "a": 18.4,
+   "b": 21.95
+  },
+  {
+   "text": "\u201cWe brought",
+   "y": 390,
+   "size": 84,
+   "a": 18.4,
+   "b": 21.95
+  },
+  {
+   "text": "the house down.\u201d",
+   "y": 482,
+   "size": 84,
+   "a": 18.4,
+   "b": 21.95
+  },
+  {
+   "text": "But reports say Charles",
+   "y": 1380,
+   "size": 72,
+   "a": 22.0,
+   "b": 25.15
+  },
+  {
+   "text": "was not amused.",
+   "y": 1472,
+   "size": 72,
+   "a": 22.0,
+   "b": 25.15
+  },
+  {
+   "text": "A gift",
+   "y": 390,
+   "size": 92,
+   "a": 25.2,
+   "b": 28.8
+  },
+  {
+   "text": "that backfired.",
+   "y": 490,
+   "size": 92,
+   "a": 25.2,
+   "b": 28.8
+  }
+ ]
+}

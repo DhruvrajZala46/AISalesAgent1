@@ -1,0 +1,218 @@
+{
+ "name": "S54_words",
+ "shade": true,
+ "music": {
+  "file": "m716",
+  "start": 125.0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  2.0,
+  5.0,
+  8.0,
+  11.0,
+  14.5,
+  18.0,
+  21.5,
+  24.5,
+  27.5
+ ],
+ "segs": [
+  {
+   "clip": "yacht7",
+   "start": 0.0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "dclose36",
+   "start": 0.0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "dclose36",
+   "start": 5.5,
+   "dur": 3.2,
+   "mode": "fill"
+  },
+  {
+   "clip": "dclose36",
+   "start": 9.5,
+   "dur": 3.8,
+   "mode": "fill",
+   "slow": 1.15
+  },
+  {
+   "clip": "yacht7",
+   "start": 10.5,
+   "dur": 4.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "yacht7",
+   "start": 4.0,
+   "dur": 3.8,
+   "mode": "fill",
+   "slow": 1.3
+  },
+  {
+   "clip": "flowers34",
+   "start": 4.0,
+   "dur": 3.4,
+   "mode": "fit",
+   "crop": "crop=660:560:60:390"
+  },
+  {
+   "clip": "flowers8",
+   "start": 8.0,
+   "dur": 3.8,
+   "mode": "fit",
+   "crop": "crop=540:300:0:330"
+  }
+ ],
+ "texts": [
+  {
+   "text": "August 31, 1997. Paris.",
+   "y": 1080,
+   "size": 56,
+   "a": 0,
+   "b": 3.75
+  },
+  {
+   "text": "Just after midnight,",
+   "y": 1170,
+   "size": 80,
+   "a": 0,
+   "b": 3.75
+  },
+  {
+   "text": "Diana's car crashed.",
+   "y": 1262,
+   "size": 80,
+   "a": 0,
+   "b": 3.75
+  },
+  {
+   "text": "Firefighter Xavier Gourmelon",
+   "y": 1170,
+   "size": 58,
+   "a": 3.8,
+   "b": 7.15
+  },
+  {
+   "text": "led the first rescue team.",
+   "y": 1262,
+   "size": 62,
+   "a": 3.8,
+   "b": 7.15
+  },
+  {
+   "text": "She was conscious.",
+   "y": 1170,
+   "size": 80,
+   "a": 7.2,
+   "b": 10.35
+  },
+  {
+   "text": "Her eyes were open.",
+   "y": 1262,
+   "size": 80,
+   "a": 7.2,
+   "b": 10.35
+  },
+  {
+   "text": "She asked him:",
+   "y": 1080,
+   "size": 60,
+   "a": 10.4,
+   "b": 14.15
+  },
+  {
+   "text": "\u201cMy God,",
+   "y": 1170,
+   "size": 96,
+   "a": 10.4,
+   "b": 14.15
+  },
+  {
+   "text": "what's happened?\u201d",
+   "y": 1270,
+   "size": 96,
+   "a": 10.4,
+   "b": 14.15
+  },
+  {
+   "text": "Those were",
+   "y": 1170,
+   "size": 88,
+   "a": 14.2,
+   "b": 18.15
+  },
+  {
+   "text": "her last words.",
+   "y": 1262,
+   "size": 88,
+   "a": 14.2,
+   "b": 18.15
+  },
+  {
+   "text": "Xavier Gourmelon, 2017",
+   "y": 1350,
+   "size": 42,
+   "small": true,
+   "a": 14.2,
+   "b": 18.15
+  },
+  {
+   "text": "Then her heart stopped.",
+   "y": 1170,
+   "size": 72,
+   "a": 18.2,
+   "b": 21.95
+  },
+  {
+   "text": "He gave her CPR.",
+   "y": 1262,
+   "size": 72,
+   "a": 18.2,
+   "b": 21.95
+  },
+  {
+   "text": "He believed she would live.",
+   "y": 1354,
+   "size": 66,
+   "a": 18.2,
+   "b": 21.95
+  },
+  {
+   "text": "She died hours later",
+   "y": 1380,
+   "size": 76,
+   "a": 22.0,
+   "b": 25.35
+  },
+  {
+   "text": "in hospital.",
+   "y": 1472,
+   "size": 76,
+   "a": 22.0,
+   "b": 25.35
+  },
+  {
+   "text": "He kept her words",
+   "y": 1380,
+   "size": 80,
+   "a": 25.4,
+   "b": 29.2
+  },
+  {
+   "text": "private for 20 years.",
+   "y": 1472,
+   "size": 80,
+   "a": 25.4,
+   "b": 29.2
+  }
+ ]
+}
