@@ -17,7 +17,9 @@ Full quality, nothing public in between, scheduled by YouTube itself.
 `publishAt` works on this channel (no partner status needed): the video stays private and goes public at the slot.
 
 **If step 1 times out** (Zapier's 60 s limit), YouTube may still have made an empty video record (it did for #13:
-`iGn-2wL_-Wk`, 0 s, now unscheduled and titled "EMPTY DUPLICATE - safe to delete"). Before retrying, list the
+`iGn-2wL_-Wk`, 0 s, now unscheduled and titled "EMPTY DUPLICATE - safe to delete"; again for #48 on 6 Dec:
+`mMpxu62fz8E`, which showed up in the playlist only after the retry had worked, so list the playlist once more after
+the last upload too). Before retrying, list the
 uploads playlist; after, unschedule any empty twin (PUT `videos?part=snippet,status` without publishAt). Deleting
 is the user's call (Studio).
 

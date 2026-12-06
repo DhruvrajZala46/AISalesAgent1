@@ -1,0 +1,161 @@
+{
+ "name": "S49_wedding",
+ "shade": true,
+ "music": {
+  "file": "m716",
+  "start": 84.0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.6,
+  4.5,
+  7.0,
+  9.6,
+  11.5,
+  15.5,
+  19.0,
+  23.0
+ ],
+ "segs": [
+  {
+   "clip": "vcl38",
+   "start": 19.5,
+   "dur": 3.2,
+   "mode": "fit",
+   "crop": "crop=728:640:0:0"
+  },
+  {
+   "clip": "wd1_1",
+   "start": 5.33,
+   "dur": 3.1,
+   "mode": "fill",
+   "slow": 1.12,
+   "crop": "crop=720:1180:0:0"
+  },
+  {
+   "clip": "camw1v",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "camw1v",
+   "start": 3.6,
+   "dur": 4.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "wed814",
+   "start": 22.5,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "dtape46",
+   "start": 21.4,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "wed814",
+   "start": 31.0,
+   "dur": 4.4,
+   "mode": "fit"
+  }
+ ],
+ "texts": [
+  {
+   "text": "July 29, 1981.",
+   "y": 1080,
+   "size": 56,
+   "a": 0,
+   "b": 3.2
+  },
+  {
+   "text": "On her wedding day,",
+   "y": 1170,
+   "size": 71,
+   "a": 0,
+   "b": 3.2
+  },
+  {
+   "text": "Diana looked for one face.",
+   "y": 1262,
+   "size": 71,
+   "a": 0,
+   "b": 3.2
+  },
+  {
+   "text": "Among 3,500 guests,",
+   "y": 1170,
+   "size": 82,
+   "a": 3.25,
+   "b": 6.3
+  },
+  {
+   "text": "she found her.",
+   "y": 1262,
+   "size": 84,
+   "a": 3.25,
+   "b": 6.3
+  },
+  {
+   "text": "Camilla.",
+   "y": 1200,
+   "size": 124,
+   "a": 6.4,
+   "b": 9.9
+  },
+  {
+   "text": "“I spotted Camilla,",
+   "y": 1170,
+   "size": 80,
+   "a": 9.95,
+   "b": 13.9
+  },
+  {
+   "text": "pale grey, veiled pillbox hat.”",
+   "y": 1262,
+   "size": 64,
+   "a": 9.95,
+   "b": 13.9
+  },
+  {
+   "text": "The world saw a fairytale.",
+   "y": 1170,
+   "size": 72,
+   "a": 13.95,
+   "b": 17.5
+  },
+  {
+   "text": "Diana saw Camilla.",
+   "y": 1262,
+   "size": 72,
+   "a": 13.95,
+   "b": 17.5
+  },
+  {
+   "text": "She told this story herself,",
+   "y": 1170,
+   "size": 70,
+   "a": 17.55,
+   "b": 20.9
+  },
+  {
+   "text": "on her secret tapes.",
+   "y": 1262,
+   "size": 70,
+   "a": 17.55,
+   "b": 20.9
+  },
+  {
+   "text": "Diana, on her secret tapes",
+   "y": 1352,
+   "size": 44,
+   "a": 9.95,
+   "b": 13.9,
+   "small": true
+  }
+ ]
+}

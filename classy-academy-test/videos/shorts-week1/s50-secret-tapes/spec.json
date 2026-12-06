@@ -1,0 +1,182 @@
+{
+ "name": "S50_tapes",
+ "segs": [
+  {
+   "clip": "dtape46",
+   "start": 16.9,
+   "mode": "fit",
+   "dur": 4.275
+  },
+  {
+   "clip": "sad18",
+   "start": 0.3,
+   "mode": "fit",
+   "crop": "crop=720:640:0:70",
+   "dur": 1.762
+  },
+  {
+   "clip": "engsuit0",
+   "start": 0.5,
+   "mode": "fit",
+   "dur": 2.115
+  },
+  {
+   "clip": "engsuit4",
+   "start": 0.1,
+   "mode": "fill",
+   "dur": 2.65
+  },
+  {
+   "clip": "camil1",
+   "start": 0.1,
+   "mode": "fill",
+   "dur": 2.208
+  },
+  {
+   "clip": "sad18",
+   "start": 5.5,
+   "mode": "fit",
+   "dur": 1.957
+  },
+  {
+   "clip": "hon10",
+   "start": 0.3,
+   "mode": "fit",
+   "dur": 4.538
+  },
+  {
+   "clip": "engsuit9",
+   "start": 23.08,
+   "mode": "fit",
+   "crop": "crop=720:640:0:0",
+   "slow": 1.3,
+   "dur": 2.661
+  },
+  {
+   "clip": "dtape46",
+   "start": 26.0,
+   "mode": "fit",
+   "dur": 2.81
+  },
+  {
+   "clip": "dtape46",
+   "start": 34.1,
+   "mode": "fit",
+   "dur": 3.3
+  }
+ ],
+ "texts": [
+  {
+   "text": "3 secrets Diana told",
+   "y": 1170,
+   "size": 84,
+   "a": 0,
+   "b": 4.275
+  },
+  {
+   "text": "on her secret tapes",
+   "y": 1262,
+   "size": 82,
+   "a": 0,
+   "b": 4.275
+  },
+  {
+   "text": "1. When Charles proposed,",
+   "y": 1170,
+   "size": 69,
+   "a": 4.275,
+   "b": 8.152
+  },
+  {
+   "text": "she laughed.",
+   "y": 1262,
+   "size": 69,
+   "a": 4.275,
+   "b": 8.152
+  },
+  {
+   "text": "2. Days before the wedding,",
+   "y": 1170,
+   "size": 66,
+   "a": 8.152,
+   "b": 13.01
+  },
+  {
+   "text": "a bracelet for Camilla.",
+   "y": 1262,
+   "size": 66,
+   "a": 8.152,
+   "b": 13.01
+  },
+  {
+   "text": "She wanted to",
+   "y": 1170,
+   "size": 84,
+   "a": 13.01,
+   "b": 14.967
+  },
+  {
+   "text": "cancel the wedding.",
+   "y": 1262,
+   "size": 84,
+   "a": 13.01,
+   "b": 14.967
+  },
+  {
+   "text": "3. On their honeymoon,",
+   "y": 1150,
+   "size": 74,
+   "a": 14.967,
+   "b": 19.505
+  },
+  {
+   "text": "two photos of Camilla",
+   "y": 1232,
+   "size": 74,
+   "a": 14.967,
+   "b": 19.505
+  },
+  {
+   "text": "fell out of his diary.",
+   "y": 1314,
+   "size": 74,
+   "a": 14.967,
+   "b": 19.505
+  },
+  {
+   "text": "His cufflinks:",
+   "y": 1170,
+   "size": 86,
+   "a": 19.505,
+   "b": 22.165
+  },
+  {
+   "text": "two C's, entwined.",
+   "y": 1262,
+   "size": 86,
+   "a": 19.505,
+   "b": 22.165
+  }
+ ],
+ "music": {
+  "file": "m717",
+  "start": 118.0,
+  "gain": -19
+ },
+ "voice": {
+  "file": "tts/S50_tapes/voice.wav",
+  "gain": 2
+ },
+ "check": [
+  0.05,
+  5.0,
+  7.0,
+  9.5,
+  11.5,
+  13.5,
+  16.5,
+  20.0,
+  23.5
+ ],
+ "shade": true
+}

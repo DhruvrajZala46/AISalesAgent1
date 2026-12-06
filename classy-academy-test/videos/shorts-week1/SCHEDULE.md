@@ -109,3 +109,11 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 |---|---|---|---|---|---|
 | 46 | Sun 6, 12:30 pm | 11:00 pm | 17:30 | The Night Diana Confronted Camilla 🤍 | JtnRlrOxIXw |
 | 47 | Sun 6, 7:30 pm | Mon 6:00 am | 7 Dec 00:30 | Diana's Last Phone Call to William and Harry 🤍 | nQPEWoiTDmc |
+
+## Batch 11 (7 Dec, owner-requested, three formats): see BATCH11.md
+
+| # | Slot (ET) | IST | UTC | Short | YouTube id |
+|---|---|---|---|---|---|
+| 48 | Mon 7, 7:00 am | 5:30 pm | 12:00 | Listen to Diana's Answer: “Will You Ever Be Queen?” 🤍 | jzK0-AE7ReU |
+| 49 | Mon 7, 12:30 pm | 11:00 pm | 17:30 | On Her Wedding Day, Diana Looked for One Face 🤍 | Sx6MshgCNvY |
+| 50 | Mon 7, 7:30 pm | Tue 6:00 am | 8 Dec 00:30 | 3 Secrets Diana Told on Her Secret Tapes 🤍 | p857_N_ks3E |

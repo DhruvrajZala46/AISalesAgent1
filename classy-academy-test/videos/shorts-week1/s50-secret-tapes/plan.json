@@ -1,0 +1,188 @@
+{
+ "name": "S50_tapes",
+ "speed": 0.95,
+ "gap": 0.25,
+ "lead": 0.1,
+ "music": {
+  "file": "m717",
+  "start": 118.0,
+  "gain": -19
+ },
+ "lines": [
+  {
+   "say": "Three secrets Diana told, on the tapes she secretly recorded.",
+   "shots": [
+    {
+     "clip": "dtape46",
+     "start": 16.9,
+     "mode": "fit"
+    }
+   ],
+   "screen": [
+    {
+     "text": "3 secrets Diana told",
+     "y": 1170,
+     "size": 84
+    },
+    {
+     "text": "on her secret tapes",
+     "y": 1262,
+     "size": 82
+    }
+   ]
+  },
+  {
+   "say": "One. When Charles proposed, she laughed. She thought it was a joke.",
+   "shots": [
+    {
+     "clip": "sad18",
+     "start": 0.3,
+     "mode": "fit",
+     "crop": "crop=720:640:0:70"
+    },
+    {
+     "clip": "engsuit0",
+     "start": 0.5,
+     "mode": "fit",
+     "w": 1.2
+    }
+   ],
+   "screen": [
+    {
+     "text": "1. When Charles proposed,",
+     "y": 1170,
+     "size": 78
+    },
+    {
+     "text": "she laughed.",
+     "y": 1262,
+     "size": 88
+    }
+   ]
+  },
+  {
+   "say": "Two. Days before the wedding, she found a bracelet Charles had made for Camilla.",
+   "shots": [
+    {
+     "clip": "engsuit4",
+     "start": 0.1,
+     "mode": "fill",
+     "w": 1.2
+    },
+    {
+     "clip": "camil1",
+     "start": 0.1,
+     "mode": "fill"
+    }
+   ],
+   "screen": [
+    {
+     "text": "2. Days before the wedding,",
+     "y": 1170,
+     "size": 74
+    },
+    {
+     "text": "a bracelet for Camilla.",
+     "y": 1262,
+     "size": 76
+    }
+   ]
+  },
+  {
+   "say": "She wanted to cancel the wedding.",
+   "shots": [
+    {
+     "clip": "sad18",
+     "start": 5.5,
+     "mode": "fit"
+    }
+   ],
+   "screen": [
+    {
+     "text": "She wanted to",
+     "y": 1170,
+     "size": 84
+    },
+    {
+     "text": "cancel the wedding.",
+     "y": 1262,
+     "size": 84
+    }
+   ]
+  },
+  {
+   "say": "Three. On their honeymoon, two photos of Camilla fell out of his diary.",
+   "shots": [
+    {
+     "clip": "hon10",
+     "start": 0.3,
+     "mode": "fit"
+    }
+   ],
+   "screen": [
+    {
+     "text": "3. On their honeymoon,",
+     "y": 1150,
+     "size": 74
+    },
+    {
+     "text": "two photos of Camilla",
+     "y": 1232,
+     "size": 74
+    },
+    {
+     "text": "fell out of his diary.",
+     "y": 1314,
+     "size": 74
+    }
+   ]
+  },
+  {
+   "say": "And his cufflinks had two C's, entwined.",
+   "shots": [
+    {
+     "clip": "engsuit9",
+     "start": 23.08,
+     "mode": "fit",
+     "crop": "crop=720:640:0:0",
+     "slow": 1.3
+    }
+   ],
+   "screen": [
+    {
+     "text": "His cufflinks:",
+     "y": 1170,
+     "size": 86
+    },
+    {
+     "text": "two C's, entwined.",
+     "y": 1262,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "say": "And those weren't the only secrets on her tapes.",
+   "shots": [
+    {
+     "clip": "dtape46",
+     "start": 26.0,
+     "mode": "fit"
+    }
+   ],
+   "screen": []
+  },
+  {
+   "say": "Tap our name, then the first link.",
+   "min": 3.3,
+   "shots": [
+    {
+     "clip": "dtape46",
+     "start": 34.1,
+     "mode": "fit"
+    }
+   ],
+   "screen": []
+  }
+ ]
+}

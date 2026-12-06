@@ -1,0 +1,250 @@
+{
+ "name": "S48_queen",
+ "shade": true,
+ "music": {
+  "file": "mq48",
+  "start": 0,
+  "gain": -4
+ },
+ "voice": {
+  "file": "tts/S48/voice.wav",
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  3.0,
+  4.8,
+  6.3,
+  7.6,
+  9.8,
+  12.5,
+  15.0,
+  16.7,
+  19.5,
+  22.2,
+  23.9,
+  26.5,
+  28.0
+ ],
+ "segs": [
+  {
+   "clip": "pano3",
+   "start": 0.3,
+   "dur": 2.8,
+   "mode": "fit",
+   "crop": "crop=590:520:0:40"
+  },
+  {
+   "clip": "qh22",
+   "start": 4.81,
+   "dur": 2.9,
+   "mode": "fit",
+   "crop": "crop=720:590:0:0"
+  },
+  {
+   "clip": "qh22",
+   "start": 8.21,
+   "dur": 1.2,
+   "mode": "fit",
+   "crop": "crop=720:590:0:0"
+  },
+  {
+   "clip": "qh22",
+   "start": 11.61,
+   "dur": 2.0,
+   "mode": "fit",
+   "crop": "crop=720:590:0:0"
+  },
+  {
+   "clip": "qh32",
+   "start": 19.0,
+   "dur": 1.9,
+   "mode": "fit",
+   "crop": "crop=736:680:0:0"
+  },
+  {
+   "clip": "qh22",
+   "start": 15.96,
+   "dur": 3.3,
+   "mode": "fit",
+   "crop": "crop=720:590:0:0"
+  },
+  {
+   "clip": "qh22",
+   "start": 46.2,
+   "dur": 1.7,
+   "mode": "fit",
+   "crop": "crop=720:590:0:0"
+  },
+  {
+   "clip": "kneel28",
+   "start": 15.0,
+   "dur": 1.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "qbow12",
+   "start": 9.0,
+   "dur": 3.5,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.42:0:ih*0.34"
+  },
+  {
+   "clip": "qbow2",
+   "start": 3.85,
+   "dur": 2.0,
+   "mode": "fit",
+   "crop": "crop=720:560:0:0"
+  },
+  {
+   "clip": "qbow2",
+   "start": 9.15,
+   "dur": 1.5,
+   "mode": "fit",
+   "crop": "crop=720:560:0:0",
+   "slow": 1.2
+  },
+  {
+   "clip": "handshake9",
+   "start": 17.0,
+   "dur": 3.6,
+   "mode": "fit"
+  }
+ ],
+ "texts": [
+  {
+   "text": "1995. Diana was asked:",
+   "y": 1080,
+   "size": 56,
+   "a": 0,
+   "b": 2.8
+  },
+  {
+   "text": "“Do you think",
+   "y": 1170,
+   "size": 82,
+   "a": 0,
+   "b": 2.8
+  },
+  {
+   "text": "you'll ever be Queen?”",
+   "y": 1262,
+   "size": 82,
+   "a": 0,
+   "b": 2.8
+  },
+  {
+   "text": "“No, I don't. No.”",
+   "y": 1200,
+   "size": 86,
+   "a": 4.1,
+   "b": 5.7
+  },
+  {
+   "text": "“Why do you think that?”",
+   "y": 1200,
+   "size": 62,
+   "a": 5.75,
+   "b": 6.9
+  },
+  {
+   "text": "“I'd like to be a queen",
+   "y": 1170,
+   "size": 80,
+   "a": 7.1,
+   "b": 10.8
+  },
+  {
+   "text": "of people's hearts…”",
+   "y": 1262,
+   "size": 80,
+   "a": 7.1,
+   "b": 10.8
+  },
+  {
+   "text": "“…but I don't see myself",
+   "y": 1170,
+   "size": 63,
+   "a": 10.85,
+   "b": 14.1
+  },
+  {
+   "text": "being queen of this country.”",
+   "y": 1262,
+   "size": 63,
+   "a": 10.85,
+   "b": 14.1
+  },
+  {
+   "text": "“Someone's got to",
+   "y": 1150,
+   "size": 66,
+   "a": 14.2,
+   "b": 17.6
+  },
+  {
+   "text": "go out there and love people",
+   "y": 1232,
+   "size": 66,
+   "a": 14.2,
+   "b": 17.6
+  },
+  {
+   "text": "and show it.”",
+   "y": 1314,
+   "size": 66,
+   "a": 14.2,
+   "b": 17.6
+  },
+  {
+   "text": "Two years later,",
+   "y": 1170,
+   "size": 84,
+   "a": 17.75,
+   "b": 21.1
+  },
+  {
+   "text": "the people answered.",
+   "y": 1262,
+   "size": 80,
+   "a": 17.75,
+   "b": 21.1
+  },
+  {
+   "text": "About a million bouquets",
+   "y": 1170,
+   "size": 66,
+   "a": 21.15,
+   "b": 24.6
+  },
+  {
+   "text": "were left outside her home.",
+   "y": 1262,
+   "size": 66,
+   "a": 21.15,
+   "b": 24.6
+  },
+  {
+   "text": "The queen",
+   "y": 1170,
+   "size": 96,
+   "a": 24.7,
+   "b": 28.2
+  },
+  {
+   "text": "of people's hearts.",
+   "y": 1262,
+   "size": 86,
+   "a": 24.7,
+   "b": 28.2
+  },
+  {
+   "text": "Her real voice · BBC Panorama, 1995",
+   "y": 238,
+   "size": 42,
+   "a": 0,
+   "b": 17.6,
+   "small": true
+  }
+ ]
+}
