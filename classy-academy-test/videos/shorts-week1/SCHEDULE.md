@@ -126,3 +126,13 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 | 52 | Sun 6, 9:30 pm | Mon 8:00 am | 7 Dec 02:30 | Diana's Secret Surprise for Charles (December 1985) 🤍 | dBkKWxM1zi0 |
 | 53 | Mon 7, 10:00 am | 8:30 pm | 15:00 | Charles Hated Diana's Black Dress (1981) 🖤 | iFcT3G6LqmI |
 | 54 | Mon 7, 4:00 pm | Tue 2:30 am | 21:00 | Diana's Final Words, From the Firefighter Who Was There 🕊️ | bB2yUZqPSIY |
+
+## Batch 13 (Tue 8 Dec, owner-requested rush mode, 5 a day): see BATCH13.md
+
+| # | Slot (ET) | IST | UTC | Short | YouTube id |
+|---|---|---|---|---|---|
+| 55 | Tue 8, 7:00 am | 5:30 pm | 12:00 | Diana's Magic Touch That Calmed Baby William 🤍 | _-oVM_IVHF8 |
+| 56 | Tue 8, 10:00 am | 8:30 pm | 15:00 | 3 of Diana's Jewels Kate Wears Today 💎 | fQ4ybkqU6w8 |
+| 57 | Tue 8, 12:30 pm | 11:00 pm | 17:30 | The Day Diana Surprised Everyone at the Piano 🎹 | Qu74v2I-kO0 |
+| 58 | Tue 8, 4:00 pm | Wed 2:30 am | 21:00 | The Queen Bows to No One. In 1997, She Bowed Her Head 🕊️ | bx2bhGB-dCQ |
+| 59 | Tue 8, 7:30 pm | Wed 6:00 am | 9 Dec 00:30 | Charles's Note to Diana the Night Before the Wedding 🤍 | 6vSuzYlptzA |

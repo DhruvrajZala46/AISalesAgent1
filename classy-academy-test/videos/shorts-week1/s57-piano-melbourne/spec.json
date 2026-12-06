@@ -1,0 +1,165 @@
+{
+ "name": "S57_piano",
+ "shade": true,
+ "music": {
+  "file": "m714",
+  "start": 0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.5,
+  9.0,
+  12.4,
+  15.8,
+  19.5,
+  23.5
+ ],
+ "segs": [
+  {
+   "clip": "p57a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "p57b",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "p57d",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "p57g",
+   "start": 0,
+   "dur": 3.2,
+   "mode": "fill"
+  },
+  {
+   "clip": "p57c",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "p57e",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "p57f",
+   "start": 0,
+   "dur": 4.2,
+   "mode": "fit"
+  }
+ ],
+ "texts": [
+  {
+   "text": "January 1988.",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Melbourne, Australia.",
+   "y": 1170,
+   "size": 76,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Diana visited a camp",
+   "y": 1170,
+   "size": 76,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "for young musicians.",
+   "y": 1258,
+   "size": 76,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "A professor asked her",
+   "y": 1170,
+   "size": 76,
+   "a": 7.25,
+   "b": 10.75
+  },
+  {
+   "text": "to play the piano.",
+   "y": 1258,
+   "size": 80,
+   "a": 7.25,
+   "b": 10.75
+  },
+  {
+   "text": "She was reluctant.",
+   "y": 1170,
+   "size": 80,
+   "a": 10.85,
+   "b": 13.95
+  },
+  {
+   "text": "Then she sat down",
+   "y": 1170,
+   "size": 80,
+   "a": 14.05,
+   "b": 17.55
+  },
+  {
+   "text": "and played Rachmaninoff.",
+   "y": 1262,
+   "size": 68,
+   "a": 14.05,
+   "b": 17.55
+  },
+  {
+   "text": "Piano Concerto No. 2",
+   "y": 1360,
+   "size": 44,
+   "small": true,
+   "a": 14.05,
+   "b": 17.55
+  },
+  {
+   "text": "The professor",
+   "y": 1170,
+   "size": 80,
+   "a": 17.65,
+   "b": 21.35
+  },
+  {
+   "text": "kissed her cheek.",
+   "y": 1262,
+   "size": 80,
+   "a": 17.65,
+   "b": 21.35
+  },
+  {
+   "text": "Elegance",
+   "y": 1170,
+   "size": 84,
+   "a": 21.45,
+   "b": 25.55
+  },
+  {
+   "text": "doesn't need a stage.",
+   "y": 1267,
+   "size": 76,
+   "a": 21.45,
+   "b": 25.55
+  }
+ ]
+}

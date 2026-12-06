@@ -1,0 +1,236 @@
+{
+ "name": "S56_jewels",
+ "shade": true,
+ "music": {
+  "file": "m709",
+  "start": 0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.5,
+  8.9,
+  12.4,
+  15.7,
+  19.0,
+  22.3,
+  25.5,
+  28.9,
+  32.7
+ ],
+ "segs": [
+  {
+   "clip": "j56a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56c",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "j56b",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56d",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56e",
+   "start": 0,
+   "dur": 3.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56f",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56g",
+   "start": 0,
+   "dur": 3.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "diring0",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fit"
+  },
+  {
+   "clip": "j56i",
+   "start": 0,
+   "dur": 3.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "j56k",
+   "start": 0,
+   "dur": 4.2,
+   "mode": "fill"
+  }
+ ],
+ "texts": [
+  {
+   "text": "Diana never met Kate.",
+   "y": 1120,
+   "size": 76,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "But Kate wears",
+   "y": 1208,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "her jewels.",
+   "y": 1300,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "1. Her favourite tiara",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "The Lover's Knot.",
+   "y": 1170,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.15
+  },
+  {
+   "text": "Kate first wore it",
+   "y": 1170,
+   "size": 80,
+   "a": 7.25,
+   "b": 10.55
+  },
+  {
+   "text": "in 2015.",
+   "y": 1262,
+   "size": 80,
+   "a": 7.25,
+   "b": 10.55
+  },
+  {
+   "text": "2. Her emerald choker",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 10.65,
+   "b": 14.15
+  },
+  {
+   "text": "In 1985, Diana wore it",
+   "y": 1170,
+   "size": 72,
+   "a": 10.65,
+   "b": 14.15
+  },
+  {
+   "text": "as a headband.",
+   "y": 1253,
+   "size": 80,
+   "a": 10.65,
+   "b": 14.15
+  },
+  {
+   "text": "Her hairdresser said",
+   "y": 1170,
+   "size": 76,
+   "a": 14.25,
+   "b": 17.15
+  },
+  {
+   "text": "her neck was sunburnt.",
+   "y": 1258,
+   "size": 74,
+   "a": 14.25,
+   "b": 17.15
+  },
+  {
+   "text": "In 2022, Kate wore it",
+   "y": 1170,
+   "size": 76,
+   "a": 17.25,
+   "b": 23.75
+  },
+  {
+   "text": "in Boston.",
+   "y": 1258,
+   "size": 80,
+   "a": 17.25,
+   "b": 23.75
+  },
+  {
+   "text": "3. Her sapphire ring",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 23.85,
+   "b": 27.15
+  },
+  {
+   "text": "Diana chose it",
+   "y": 1170,
+   "size": 80,
+   "a": 23.85,
+   "b": 27.15
+  },
+  {
+   "text": "in 1981.",
+   "y": 1262,
+   "size": 80,
+   "a": 23.85,
+   "b": 27.15
+  },
+  {
+   "text": "In 2010, William",
+   "y": 1170,
+   "size": 80,
+   "a": 27.25,
+   "b": 30.55
+  },
+  {
+   "text": "proposed with it.",
+   "y": 1262,
+   "size": 80,
+   "a": 27.25,
+   "b": 30.55
+  },
+  {
+   "text": "She would have been",
+   "y": 1170,
+   "size": 76,
+   "a": 30.65,
+   "b": 34.75
+  },
+  {
+   "text": "her mother-in-law.",
+   "y": 1258,
+   "size": 76,
+   "a": 30.65,
+   "b": 34.75
+  }
+ ]
+}

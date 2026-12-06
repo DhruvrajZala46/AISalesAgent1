@@ -1,0 +1,88 @@
+{
+ "name": "S58_bow",
+ "shade": true,
+ "music": {
+  "file": "m715",
+  "start": 0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.8,
+  11.3
+ ],
+ "segs": [
+  {
+   "clip": "q58a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "q58b",
+   "start": 0,
+   "dur": 4.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "q58d",
+   "start": 0,
+   "dur": 7.0,
+   "mode": "fill",
+   "slow": 1.05
+  }
+ ],
+ "texts": [
+  {
+   "text": "By protocol,",
+   "y": 1120,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "the Queen",
+   "y": 1212,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "bows to no one.",
+   "y": 1304,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "September 6, 1997.",
+   "y": 1030,
+   "size": 54,
+   "small": true,
+   "a": 3.85,
+   "b": 7.75
+  },
+  {
+   "text": "Diana's coffin",
+   "y": 1120,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.75
+  },
+  {
+   "text": "was carried past",
+   "y": 1212,
+   "size": 80,
+   "a": 3.85,
+   "b": 7.75
+  },
+  {
+   "text": "Buckingham Palace.",
+   "y": 1304,
+   "size": 78,
+   "a": 3.85,
+   "b": 7.75
+  }
+ ]
+}

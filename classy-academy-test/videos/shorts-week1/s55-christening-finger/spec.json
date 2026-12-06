@@ -1,0 +1,207 @@
+{
+ "name": "S55_christening",
+ "shade": true,
+ "music": {
+  "file": "m708",
+  "start": 0,
+  "gain": 0
+ },
+ "check": [
+  0.05,
+  1.9,
+  5.6,
+  9.05,
+  12.5,
+  15.8,
+  19.5,
+  24.0,
+  29.1
+ ],
+ "segs": [
+  {
+   "clip": "c55a",
+   "start": 0,
+   "dur": 3.8,
+   "mode": "fill"
+  },
+  {
+   "clip": "c55b",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fit"
+  },
+  {
+   "clip": "c55c",
+   "start": 0,
+   "dur": 3.3,
+   "mode": "fit"
+  },
+  {
+   "clip": "c55d",
+   "start": 0,
+   "dur": 3.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "c55e",
+   "start": 0,
+   "dur": 3.0,
+   "mode": "fill"
+  },
+  {
+   "clip": "c55f",
+   "start": 0,
+   "dur": 4.4,
+   "mode": "fill"
+  },
+  {
+   "clip": "c55g",
+   "start": 0,
+   "dur": 4.6,
+   "mode": "fill"
+  },
+  {
+   "clip": "c55h",
+   "start": 0,
+   "dur": 5.6,
+   "mode": "fit"
+  }
+ ],
+ "texts": [
+  {
+   "text": "August 4, 1982.",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "Prince William's",
+   "y": 1170,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "christening.",
+   "y": 1262,
+   "size": 80,
+   "a": 0.0,
+   "b": 3.75
+  },
+  {
+   "text": "It was also the",
+   "y": 1120,
+   "size": 74,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "Queen Mother's",
+   "y": 1205,
+   "size": 74,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "82nd birthday.",
+   "y": 1290,
+   "size": 74,
+   "a": 3.85,
+   "b": 7.35
+  },
+  {
+   "text": "Baby William",
+   "y": 1170,
+   "size": 80,
+   "a": 7.45,
+   "b": 10.65
+  },
+  {
+   "text": "would not stop crying.",
+   "y": 1262,
+   "size": 76,
+   "a": 7.45,
+   "b": 10.65
+  },
+  {
+   "text": "So Diana gave him",
+   "y": 1170,
+   "size": 80,
+   "a": 10.75,
+   "b": 14.25
+  },
+  {
+   "text": "her little finger.",
+   "y": 1262,
+   "size": 80,
+   "a": 10.75,
+   "b": 14.25
+  },
+  {
+   "text": "He calmed",
+   "y": 1170,
+   "size": 84,
+   "a": 14.35,
+   "b": 17.25
+  },
+  {
+   "text": "at once.",
+   "y": 1267,
+   "size": 84,
+   "a": 14.35,
+   "b": 17.25
+  },
+  {
+   "text": "But Diana later said:",
+   "y": 1080,
+   "size": 54,
+   "small": true,
+   "a": 17.35,
+   "b": 21.65
+  },
+  {
+   "text": "“I was excluded",
+   "y": 1170,
+   "size": 80,
+   "a": 17.35,
+   "b": 21.65
+  },
+  {
+   "text": "totally that day.”",
+   "y": 1262,
+   "size": 80,
+   "a": 17.35,
+   "b": 21.65
+  },
+  {
+   "text": "“William started",
+   "y": 1120,
+   "size": 74,
+   "a": 21.75,
+   "b": 26.25
+  },
+  {
+   "text": "crying, too. He sensed",
+   "y": 1205,
+   "size": 70,
+   "a": 21.75,
+   "b": 26.25
+  },
+  {
+   "text": "I wasn't exactly",
+   "y": 1286,
+   "size": 74,
+   "a": 21.75,
+   "b": 26.25
+  },
+  {
+   "text": "hunky-dory.”",
+   "y": 1371,
+   "size": 74,
+   "a": 21.75,
+   "b": 26.25
+  }
+ ]
+}

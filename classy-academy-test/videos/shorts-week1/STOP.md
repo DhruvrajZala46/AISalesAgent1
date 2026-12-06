@@ -1,4 +1,4 @@
-# Posting rule (updated 6 Dec 2026, 15:40 UTC)
+# Posting rule (updated 6 Dec 2026, 18:10 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
 - 6 Dec 2026, later the same day: the owner said to build and schedule two Shorts today: "BUILD BOTH SHORTS ... GO AND
@@ -25,6 +25,10 @@
   - #54 `bB2yUZqPSIY`: 7 Dec 21:00 UTC (4:00 pm ET).
   - Five-a-day slots: 7:00 am, 10:00 am, 12:30 pm, 4:00 pm and 7:30 pm ET (12:00, 15:00, 17:30, 21:00 and 00:30 UTC).
     Sunday 6 Dec used 9:30 pm ET instead of 7:00 am. Each day is still built only when the owner asks in chat.
+- 6 Dec 2026, 17:00 UTC: the owner said "schdule properly every fucking videos for next days then i will come after
+  all post". Five a day are being built and scheduled for the coming days, Tuesday first (see BATCH13.md):
+  - #55 `_-oVM_IVHF8` 8 Dec 12:00 UTC, #56 `fQ4ybkqU6w8` 15:00, #57 `Qu74v2I-kO0` 17:30, #58 `bx2bhGB-dCQ` 21:00,
+    #59 `6vSuzYlptzA` 9 Dec 00:30 UTC.
 - No scheduled tasks or reminders are set.
 - Nothing else is waiting to go public.
 
