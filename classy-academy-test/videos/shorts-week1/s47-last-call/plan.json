@@ -1,0 +1,193 @@
+{
+ "name": "S47_last_call",
+ "speed": 0.92,
+ "gap": 0.25,
+ "lead": 0.1,
+ "music": {
+  "file": "m711",
+  "start": 40.0,
+  "gain": -19
+ },
+ "lines": [
+  {
+   "say": "The last time Diana spoke to William and Harry, they were in a hurry to hang up.",
+   "shots": [
+    {
+     "clip": "kneel29",
+     "start": 11.9,
+     "mode": "fit",
+     "crop": "crop=iw:ih*0.9:0:ih*0.08",
+     "w": 1.2
+    },
+    {
+     "clip": "sons45",
+     "start": 0.1,
+     "mode": "fit",
+     "crop": "crop=iw:ih*0.4:0:ih*0.28"
+    }
+   ],
+   "screen": [
+    {
+     "text": "Diana's last phone call",
+     "y": 1170,
+     "size": 80
+    },
+    {
+     "text": "to her boys.",
+     "y": 1262,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "say": "It was August 1997. She called them from Paris.",
+   "shots": [
+    {
+     "clip": "yacht7",
+     "start": 1.0,
+     "mode": "fill"
+    }
+   ],
+   "screen": [
+    {
+     "text": "August 1997.",
+     "y": 1170,
+     "size": 84
+    },
+    {
+     "text": "She called from Paris.",
+     "y": 1262,
+     "size": 80
+    }
+   ]
+  },
+  {
+   "say": "The boys were at Balmoral, playing with their cousins.",
+   "shots": [
+    {
+     "clip": "harry33",
+     "start": 7.4,
+     "mode": "fit",
+     "crop": "crop=iw*0.86:ih*0.82:0:ih*0.04"
+    }
+   ],
+   "screen": [
+    {
+     "text": "They were at Balmoral,",
+     "y": 1170,
+     "size": 80
+    },
+    {
+     "text": "playing with their cousins.",
+     "y": 1262,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "say": "William remembered they were in a desperate rush to say goodbye.",
+   "shots": [
+    {
+     "clip": "sons45",
+     "start": 4.0,
+     "mode": "fit",
+     "crop": "crop=iw:ih*0.4:0:ih*0.28"
+    }
+   ],
+   "screen": [
+    {
+     "text": "William: \u201ca desperate rush",
+     "y": 1170,
+     "size": 74
+    },
+    {
+     "text": "to say goodbye.\u201d",
+     "y": 1262,
+     "size": 78
+    }
+   ]
+  },
+  {
+   "say": "Harry said he would regret, for the rest of his life, how short that call was.",
+   "shots": [
+    {
+     "clip": "hug1_2",
+     "start": 6.8,
+     "mode": "fit",
+     "slow": 1.2
+    },
+    {
+     "clip": "kneel29",
+     "start": 10.3,
+     "mode": "fit",
+     "crop": "crop=iw:ih*0.9:0:ih*0.08",
+     "slow": 1.6
+    }
+   ],
+   "screen": [
+    {
+     "text": "Harry: \u201cregretting the rest of my life",
+     "y": 1150,
+     "size": 56
+    },
+    {
+     "text": "how short",
+     "y": 1228,
+     "size": 70
+    },
+    {
+     "text": "the phone call was.\u201d",
+     "y": 1310,
+     "size": 70
+    }
+   ]
+  },
+  {
+   "say": "Hours later, she was gone.",
+   "min": 2.8,
+   "shots": [
+    {
+     "clip": "qbow12",
+     "start": 4.1,
+     "mode": "fit",
+     "crop": "crop=iw:ih*0.42:0:ih*0.34"
+    }
+   ],
+   "screen": [
+    {
+     "text": "Hours later,",
+     "y": 1170,
+     "size": 86
+    },
+    {
+     "text": "she was gone.",
+     "y": 1262,
+     "size": 86
+    }
+   ]
+  },
+  {
+   "say": "That was the last time they spoke. But she left her whole story behind, in her own words.",
+   "shots": [
+    {
+     "clip": "dtape46",
+     "start": 26.3,
+     "mode": "fit"
+    }
+   ],
+   "screen": []
+  },
+  {
+   "say": "Tap our name, then the first link.",
+   "min": 3.3,
+   "shots": [
+    {
+     "clip": "dtape46",
+     "start": 32.5,
+     "mode": "fit"
+    }
+   ],
+   "screen": []
+  }
+ ]
+}

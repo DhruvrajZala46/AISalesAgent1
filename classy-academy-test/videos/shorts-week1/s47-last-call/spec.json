@@ -1,0 +1,186 @@
+{
+ "name": "S47_last_call",
+ "segs": [
+  {
+   "clip": "kneel29",
+   "start": 11.9,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.9:0:ih*0.08",
+   "dur": 2.692
+  },
+  {
+   "clip": "sons45",
+   "start": 0.1,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.4:0:ih*0.28",
+   "dur": 2.16
+  },
+  {
+   "clip": "yacht7",
+   "start": 1.0,
+   "mode": "fill",
+   "dur": 4.154
+  },
+  {
+   "clip": "harry33",
+   "start": 7.4,
+   "mode": "fit",
+   "crop": "crop=iw*0.86:ih*0.82:0:ih*0.04",
+   "dur": 3.173
+  },
+  {
+   "clip": "sons45",
+   "start": 4.0,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.4:0:ih*0.28",
+   "dur": 3.685
+  },
+  {
+   "clip": "hug1_2",
+   "start": 6.8,
+   "mode": "fit",
+   "slow": 1.2,
+   "dur": 2.269
+  },
+  {
+   "clip": "kneel29",
+   "start": 10.3,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.9:0:ih*0.08",
+   "slow": 1.6,
+   "dur": 2.269
+  },
+  {
+   "clip": "qbow12",
+   "start": 4.1,
+   "mode": "fit",
+   "crop": "crop=iw:ih*0.42:0:ih*0.34",
+   "dur": 2.8
+  },
+  {
+   "clip": "dtape46",
+   "start": 26.3,
+   "mode": "fit",
+   "dur": 5.605
+  },
+  {
+   "clip": "dtape46",
+   "start": 32.5,
+   "mode": "fit",
+   "dur": 3.3
+  }
+ ],
+ "texts": [
+  {
+   "text": "Diana's last phone call",
+   "y": 1170,
+   "size": 80,
+   "a": 0,
+   "b": 4.851
+  },
+  {
+   "text": "to her boys.",
+   "y": 1262,
+   "size": 86,
+   "a": 0,
+   "b": 4.851
+  },
+  {
+   "text": "August 1997.",
+   "y": 1170,
+   "size": 84,
+   "a": 4.851,
+   "b": 9.005
+  },
+  {
+   "text": "She called from Paris.",
+   "y": 1262,
+   "size": 80,
+   "a": 4.851,
+   "b": 9.005
+  },
+  {
+   "text": "They were at Balmoral,",
+   "y": 1170,
+   "size": 80,
+   "a": 9.005,
+   "b": 12.178
+  },
+  {
+   "text": "playing with their cousins.",
+   "y": 1262,
+   "size": 70,
+   "a": 9.005,
+   "b": 12.178
+  },
+  {
+   "text": "William: \u201ca desperate rush",
+   "y": 1170,
+   "size": 74,
+   "a": 12.178,
+   "b": 15.863
+  },
+  {
+   "text": "to say goodbye.\u201d",
+   "y": 1262,
+   "size": 78,
+   "a": 12.178,
+   "b": 15.863
+  },
+  {
+   "text": "Hours later,",
+   "y": 1170,
+   "size": 86,
+   "a": 20.401,
+   "b": 23.201
+  },
+  {
+   "text": "she was gone.",
+   "y": 1262,
+   "size": 86,
+   "a": 20.401,
+   "b": 23.201
+  },
+  {
+   "text": "Harry: \u201cregretting the rest",
+   "a": 15.863,
+   "b": 20.401,
+   "y": 1130,
+   "size": 72
+  },
+  {
+   "text": "of my life how short",
+   "a": 15.863,
+   "b": 20.401,
+   "y": 1218,
+   "size": 72
+  },
+  {
+   "text": "the phone call was.\u201d",
+   "a": 15.863,
+   "b": 20.401,
+   "y": 1306,
+   "size": 72
+  }
+ ],
+ "music": {
+  "file": "m711",
+  "start": 40.0,
+  "gain": -19
+ },
+ "voice": {
+  "file": "tts/S47_last_call/voice.wav",
+  "gain": 2
+ },
+ "check": [
+  0.2,
+  4.7,
+  9.2,
+  13.7,
+  18.3,
+  22.8,
+  27.3,
+  31.8
+ ],
+ "shade": true
+}

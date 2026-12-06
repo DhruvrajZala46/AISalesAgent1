@@ -226,4 +226,44 @@ On Facebook, a "Comment DIANA and I'll message you the link" Reel, run through M
 - ManyChat's own figures are 12-20% conversion from messages, against about 10% for a landing page. These are vendor figures.
 - YouTube has no messages, so this works only on Facebook and Instagram.
 
+## 9. Scheduled 6 Dec, and the 3-a-day plan (the owner's plan from 7 Dec)
+
+The first two Shorts are scheduled. The package, the pinned comments and the facts are in `videos/shorts-week1/BATCH10.md`.
+
+| Short | Goes public | Id |
+|---|---|---|
+| #46 The Night Diana Confronted Camilla | Sun 6 Dec, 12:30 pm ET (11:00 pm IST) | JtnRlrOxIXw |
+| #47 Diana's Last Phone Call to William and Harry | Sun 6 Dec, 7:30 pm ET (Mon 6:00 am IST) | nQPEWoiTDmc |
+
+**Three slots a day.** These are the times this channel has used since November. After a week, compare the slots on
+our own numbers and move one if it is weak.
+
+| Slot | ET | UTC | IST | Who is online |
+|---|---|---|---|---|
+| Morning | 7:00 am | 12:00 | 5:30 pm | coffee before the day starts |
+| Lunch | 12:30 pm | 17:30 | 11:00 pm | the lunch break |
+| Evening | 7:30 pm | 00:30 (next day) | 6:00 am (next day) | after dinner, the longest scroll |
+
+**The mix that protects the views:**
+- Two of the three carry the two-step end card, and only on stories from her tapes, so the end card fits the story.
+- The third is a pure Diana Short with no ask, in our own winning formats (one dated moment, a wedding secret).
+- After 48 hours, compare how many viewers stayed to the end with the end card and without it. If the end card costs
+  views, move it to one Short a day.
+
+**Dates to hang Shorts on.** Check each fact again on the day before using it.
+
+| Day | Date hook |
+|---|---|
+| Wed 9 Dec | 9 Dec 1992: the separation of Charles and Diana was announced in Parliament |
+| About 20 Dec | December 1995: the Queen wrote to Charles and Diana urging a divorce |
+| Christmas week | Diana's Christmases with her boys; a gift idea for women who loved her (the book and the audiobook, with the disclosure) |
+
+**Topics, ranked by how many views they got elsewhere** (the table in section 8):
+1. Her own words about the wedding day, from the tapes (wedding 11M).
+2. Her sons on her (ITV Harry 12.3M; "Diana, Our Mother").
+3. The Settelen and Morton tapes themselves (Real Royalty, "The Tapes", 7.5M).
+4. Firefighter's account of her final words (17.1M). This is the owner's call: it needs a calm telling with no crash film.
+
+Every day's three Shorts are built and scheduled when the owner asks in the chat, as STOP.md says.
+
 Ship it, or change it?

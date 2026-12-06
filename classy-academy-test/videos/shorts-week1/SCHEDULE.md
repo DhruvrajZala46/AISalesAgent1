@@ -102,3 +102,10 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 | 22 | Tue 17, 7:00 am | 5:30 pm | 12:00 | The First Royal Balcony Kiss: Charles and Diana, 1981 | veJU_EbGbpo |
 | 23 | Tue 17, 12:30 pm | 11:00 pm | 17:30 | 4 Royal Rules Diana Broke Before She Was 21 (voice) | T15CqfLAlTI |
 | 24 | Tue 17, 7:00 pm | 5:30 am | 00:00 | Diana's Revenge Dress Almost Never Happened | 1w6Y8SZIKYs |
+
+## Batch 10 (6 Dec, owner-requested, voiced, two-step end card): see BATCH10.md
+
+| # | Slot (ET) | IST | UTC | Short | YouTube id |
+|---|---|---|---|---|---|
+| 46 | Sun 6, 12:30 pm | 11:00 pm | 17:30 | The Night Diana Confronted Camilla 🤍 | JtnRlrOxIXw |
+| 47 | Sun 6, 7:30 pm | Mon 6:00 am | 7 Dec 00:30 | Diana's Last Phone Call to William and Harry 🤍 | nQPEWoiTDmc |
