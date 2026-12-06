@@ -120,10 +120,7 @@ Wedding and engagement moments are our own top performers, so items 4-8 cross ou
 - Any claim that she speaks on the audiobook.
 
 **The ask, without sounding like a sale:**
-- **End card, last 2 s only,** after the payoff, in the same serif:
-  > Her whole story, from the tapes → tap our name, then the first link
-  - Add a small arrow pointing down-left at the channel name.
-  - Keep the text above the bottom 25% of the frame, which the YouTube buttons cover.
+- **End card:** replaced by the two-step end card in section 8.
 - **Pinned comment on every Short** (plain text, no URL):
   > Everything here comes from the tapes Diana secretly recorded in 1991 for Andrew Morton's book *Diana: Her True Story*. If you'd like to hear the whole story, tap our name, @TheClassyElegance — it's the first link 🤍 (If you get it through our link, the channel earns a small commission at no extra cost to you. Thank you for supporting us.)
   - "Supporting the channel" is what a loyal 50+ viewer acts on. It also covers the FTC disclosure.
@@ -160,5 +157,73 @@ Facebook is where Western women over 50 spend the most time.
 | 8-9 Dec | 2 a day (items 3-6). Read lnk.bio and Associates numbers on day 9. |
 | 10 Dec | Keep the CTA version that won. |
 | 10-15 Dec | 2 a day. Double down on the topic with the most clicks. The $20 rate ends 15 Dec. |
+
+## 8. Update, 6 Dec (after the owner's feedback): the two strongest topics and a two-step end card
+
+**The most-viewed Diana videos on YouTube** (searches sorted by views, Shorts and clips up to 3 min, 6 Dec):
+
+| Video | Channel | Views |
+|---|---|---|
+| Firefighter who tried to save Diana reveals her final words | The Royal Family Channel | 17.1M |
+| The death of Princess Diana in 1997 | PennLive | 13.9M |
+| Prince Harry: Charles "was there for us" when Diana died | ITV News | 12.3M |
+| The Beautiful Wedding Of Princess Diana In 1981 | (hashtag listing) | 11M |
+| Hear How Diana Confronted Camilla | National Geographic | 10.5M |
+| William and Harry "Haunted" by Final Phone Call With Princess Diana | Inside Edition | 8.6M |
+| Princess Diana amazing words about Camilla (27 s) | 119alias | 8.5M |
+| The Tapes: The Moment The Public Found Out About Charles' Affair | Real Royalty | 7.5M |
+
+Two groups win: her own words about Camilla, and her last day with her boys. Our own channel agrees:
+"Mum First" got 59K and "Three of Us" got 30K.
+
+### Today's two Shorts (every quote is checked against the book or a named report before building)
+
+**A. "Diana Confronted Camilla in 1989 🤍"** (about 24 s)
+
+This is the most direct link to the product: Diana tells this story on the tapes, and it is in the book.
+
+| Time | Beat |
+|---|---|
+| 0-3 s | "1989. A birthday party. Diana walked straight up to Camilla." |
+| 3-8 s | Her words: "I know exactly what's going on between you and Charles." (reported, IBTimes) |
+| 8-13 s | Camilla's reply: "You've got everything you ever wanted... what more do you want?" (verify the wording) |
+| 13-17 s | Diana: "I want my husband." (verify the wording; hold 2 s) |
+| 17-20 s | "She told this story herself, on tapes she secretly recorded in 1991." |
+| 20-24 s | End card: "That wasn't the only secret she told on her tapes." Then the two steps. |
+
+**B. "Diana's Last Phone Call to William and Harry 🤍"** (about 24 s)
+
+| Time | Beat |
+|---|---|
+| 0-3 s | "30 August 1997. Diana called her boys from Paris." |
+| 3-8 s | "They were playing with their cousins at Balmoral. The call was rushed." |
+| 8-14 s | Harry, 20 years later, in *Diana, Our Mother* (2017): his words about not knowing it was the last time (quote checked before building) |
+| 14-18 s | "Hours later, she was gone." No crash images. |
+| 18-24 s | End card: "She never finished that call. But she left her whole story behind, in her own words." Then the two steps. |
+
+### The end card (the last 3.5 s), two steps for a 50+ viewer
+
+The mockup is in the scratchpad (`mon/mock/endcard_*_phone.jpg`); it is not committed because it is media.
+
+1. **0-1.5 s:** the loop line plus "① Tap our name", with a gold arrow pulsing at the exact spot where YouTube shows @TheClassyElegance (bottom-left, about 85% down the frame).
+2. **1.5-3.5 s:** "② Then tap the link". A cream card copies our real channel header, the link circled in red with a hand on it, so she sees in advance what the next screen looks like. Under it: "Every secret she told, from her own tapes".
+3. **Voice:** the channel voice reads the loop line and "Tap our name, then the first link". That makes three signals at once (words, voice and arrow), and the voice also counts as original commentary for the Partner Program.
+
+**Message match:** the same words go on bio-page button 1, "🎧 Every secret Diana told on her tapes — listen here", so she knows she is in the right place.
+
+### Phase 2: a button on every Short (no Partner Program needed)
+
+The "Related video" link is a real clickable button on the Short itself, and its text is the linked video's title.
+- Build one hub video: "Diana's Secret Tapes: The Full Story". It is long-form, voiced, with the lnk.bio link on line 1 of the description and a spoken ask.
+- Then set it as the related video on all our Diana Shorts. The library has 869K views and keeps getting traffic.
+- The earlier try failed because the button led to a shopping list ("7 Things Princess Diana Loved That You Can Still Buy"), with no arrow and no link to the story.
+- One creator's test saw about 10% of Short viewers tap a matched related video. That is an anecdote, not official data.
+- The hub also adds watch hours toward the Partner Program's 3,000-hour route.
+
+### Facebook: the strongest proven click machine (the owner's call)
+
+On Facebook, a "Comment DIANA and I'll message you the link" Reel, run through ManyChat on Messenger, puts the link straight into her messages.
+- ManyChat's own figures are 12-20% conversion from messages, against about 10% for a landing page. These are vendor figures.
+- YouTube has no messages, so this works only on Facebook and Instagram.
 
 Ship it, or change it?
