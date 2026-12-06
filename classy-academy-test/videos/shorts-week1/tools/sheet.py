@@ -20,7 +20,7 @@ def pin_desc(r,n):
     return f"{story} {c}: tap the link on this pin. (Our link page includes Amazon affiliate links.) {tags}"
 L=[]
 L.append('# Facebook, Instagram and Pinterest posting sheet: Shorts #46-#64 (6-10 Dec 2026)\n')
-L.append('The videos are in Google Drive (fashionone227@gmail.com), folder "The Classy Elegance - Reels for Facebook". One caption works for Facebook and Instagram. #48 is left out on purpose: it uses BBC Panorama audio, and a copyright match on a new Page is not worth the risk.\n')
+L.append('The videos are in Google Drive (the account connected in Zapier), folder "The Classy Elegance - Reels for Facebook". One caption works for Facebook and Instagram. #48 is left out on purpose: it uses BBC Panorama audio, and a copyright match on a new Page is not worth the risk.\n')
 L.append('## Do once, before the first post\n')
 L.append('1. **Facebook Page:** Edit Page info. Website: `'+LINK+'`. Bio/intro: `Diana\'s story, in her own words 🤍 Every story → lnk.bio/TheClassyElegance`.')
 L.append('2. **Instagram:** connect it to the Page in Meta Business Suite (Settings, Accounts) and put the same link in the Instagram bio.')
