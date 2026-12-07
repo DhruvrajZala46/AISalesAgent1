@@ -93,3 +93,9 @@ channel page visits per 1,000 views, design by design, and keep the winner for T
 
 The same curiosity line plus the steps, for example for #49:
 `🤫 What she said about Camilla is on her secret tapes… 👉 Tap our name, then the first link 🤍`
+
+## Pinterest (one pin per Short once it is public; no pin for #54 or #58)
+
+| # | Pin id | Pinned (UTC) |
+|---|---|---|
+| #48 | 268175352808941507 | 7 Dec 14:18 |
