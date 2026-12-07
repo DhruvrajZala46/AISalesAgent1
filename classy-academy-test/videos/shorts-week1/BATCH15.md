@@ -1,5 +1,7 @@
 # Batch 15 - 7 Dec 2026: fixes to the scheduled Shorts, 4 new-format Shorts, Pinterest
 
+> **Superseded 7 Dec 2026, 11:40 UTC:** the ids below were replaced by the CTA versions in BATCH16.md.
+
 The owner's message (7 Dec): post on Pinterest "ALL YOU CAN"; find out why YouTube views dropped; study the most-viewed
 Diana videos on TikTok, Instagram, Facebook and YouTube second by second; copy what is proven; add CTAs that make
 women 50+ act; change any scheduled Short that needs it; post 5-6 a day. The research and the plan are in

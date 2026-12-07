@@ -146,3 +146,27 @@ Facts (checked 12 Nov): Givenchy black satin dress; sold at Christie's, London, 
 | 62 | Wed 9, 12:30 pm | 11:00 pm | 17:30 | Diana's Royal First: William's First Day of School (1985) 🎒 | O8zZ171kxcw |
 | 63 | Wed 9, 4:00 pm | Thu 2:30 am | 21:00 | The Hug Everyone Remembers: Diana and Her Boys, 1991 🤍 | dJCcx3k5kwU |
 | 64 | Wed 9, 7:30 pm | Thu 6:00 am | 10 Dec 00:30 | Diana, William and Harry at VJ Day, 1995 🤍 | 00zZ02_hXug |
+
+## Current ids, 7-10 Dec (from 7 Dec 11:40 UTC, every Short with a link CTA): see BATCH16.md
+The ids in the batch tables above for #48-#64 are retired ("SAFE TO DELETE"). These are the live, scheduled ones.
+
+| # | Goes public (ET) | UTC | Id | CTA design |
+|---|---|---|---|---|
+| 48 | Mon 7, 7:00 am | 7 Dec 12:00 | uSrUdA1TW3w | A |
+| 53 | Mon 7, 10:00 am | 7 Dec 15:00 | KhGjtVp_0cU | B |
+| 49 | Mon 7, 12:30 pm | 7 Dec 17:30 | Qckw7RdEFY8 | C |
+| 54 | Mon 7, 4:00 pm | 7 Dec 21:00 | bB2yUZqPSIY | none (death topic) |
+| 65 | Mon 7, 7:30 pm | 8 Dec 00:30 | 1bDF4WAls9w | D |
+| 66 | Mon 7, 9:30 pm | 8 Dec 02:30 | JZKI8hhA3Q8 | E |
+| 55 | Tue 8, 7:00 am | 8 Dec 12:00 | UlCZQLEcvJU | B |
+| 56 | Tue 8, 10:00 am | 8 Dec 15:00 | SvCjIdecsT0 | C |
+| 57 | Tue 8, 12:30 pm | 8 Dec 17:30 | qGBUCLJHfIQ | E |
+| 58 | Tue 8, 4:00 pm | 8 Dec 21:00 | bx2bhGB-dCQ | none (death topic) |
+| 59 | Tue 8, 7:30 pm | 9 Dec 00:30 | LBWIB1DvMs4 | D |
+| 67 | Tue 8, 9:30 pm | 9 Dec 02:30 | 1RKnhf-KVV4 | A |
+| 60 | Wed 9, 7:00 am | 9 Dec 12:00 | XgAkicNcJTM | C |
+| 61 | Wed 9, 10:00 am | 9 Dec 15:00 | ZdnTme9RHHk | E |
+| 62 | Wed 9, 12:30 pm | 9 Dec 17:30 | N0lc66Rbwgg | B |
+| 63 | Wed 9, 4:00 pm | 9 Dec 21:00 | mB8TAuHZ-K0 | B |
+| 64 | Wed 9, 7:30 pm | 10 Dec 00:30 | pwkW3Sgmz_Y | D |
+| 68 | Wed 9, 9:30 pm | 10 Dec 02:30 | Sk7f-S2bA3M | A |

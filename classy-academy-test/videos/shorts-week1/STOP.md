@@ -1,6 +1,25 @@
-# Posting rule (updated 7 Dec 2026, 10:50 UTC)
+# Posting rule (updated 7 Dec 2026, 14:20 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 7 Dec 2026, 11:40 UTC: the owner asked for a link CTA in every Short that 50-60-year-old eyes can read, with
+  "secret tapes" curiosity from the Short's own topic, no "audiobook" or "Amazon" in the CTA, and different designs to
+  test. Done (see BATCH16.md, which supersedes the BATCH15 ids):
+  - All 16 link-eligible scheduled Shorts were rebuilt with an in-video CTA (designs A-E, each on 3-4 Shorts) and
+    uploaded again with the same title, tags and publish time. Description line 1 is the same curiosity line plus
+    "tap our name, then tap the first link". New ids: #48 `uSrUdA1TW3w`, #53 `KhGjtVp_0cU`, #49 `Qckw7RdEFY8`,
+    #65 `1bDF4WAls9w`, #66 `JZKI8hhA3Q8`, #55 `UlCZQLEcvJU`, #56 `SvCjIdecsT0`, #57 `qGBUCLJHfIQ`, #59 `LBWIB1DvMs4`,
+    #67 `1RKnhf-KVV4`, #60 `XgAkicNcJTM`, #61 `ZdnTme9RHHk`, #62 `N0lc66Rbwgg`, #63 `mB8TAuHZ-K0`,
+    #64 `pwkW3Sgmz_Y`, #68 `Sk7f-S2bA3M`.
+  - #54 `bB2yUZqPSIY` and #58 `bx2bhGB-dCQ` (death topics) are unchanged: no link, no CTA, no pin.
+  - New "SAFE TO DELETE" copies (private, no publish time): `jzK0-AE7ReU`, `7GpR21oAzD0`, `p8GN_B8bDus`, `RO0yM6AgVXo`,
+    `gYYaz6Fw9aw`, `6rbJ9MmZUmE`, `z6dygIZc2ls`, `Hh9YrQgTmvU`, `IexbwBHfS6U`, `ZihqU71ZfFk`, `MwOIx1Xc26U`,
+    `hRIOkJDapm8`, `aoL_mHODaxc`, `Ghf6GC3CdmY`, `bZljB2sn6UI`, `wPSQQ-hfFhk`, `dJCcx3k5kwU`, `00zZ02_hXug`,
+    `ET6yotCNMSQ`; also the 7 Dec morning re-uploads `ZjAs6F-UIYI`, `0bhCT-WJd6M`, `JW2yTVId8PA`, `ZrmHN60medE`,
+    `5yvMqpSK66Q`.
+  - The bridge long video `1MCQMA14c5E` is still private: I was not allowed to make it public, so the owner does it in
+    Studio and sets it as each Short's "Related video".
+  - The Facebook/Instagram files in Drive are the older versions without the CTA.
+  - Pinterest: one pin per Short as it goes public, linking to lnk.bio, with the secret-tapes curiosity line.
 - 7 Dec 2026, morning: the owner said "IF ANY VIDEO YOU SCHDULED NEEDS CHANGES DO IT OR MAKE NEW ONCE ... STARTING
   ... POSTING 5 6 IN 24 HOURS ... SO WE GET 50 60 VIDEOS" and "GO POST ON PINTERST NOW ALL YOU CAN". Done (see
   BATCH15.md; the plan is `../../monetize/PROVEN-PLAN-2026-12-07.md`):
