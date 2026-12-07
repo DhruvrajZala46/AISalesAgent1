@@ -111,3 +111,48 @@ public on YouTube first.
 | #57 | 268175352808943436 | 7 Dec 15:08 | video |
 | #59 | 268175352808943815 | 7 Dec 15:16 | video |
 | #67 | 268175352808944191 | 7 Dec 15:24 | video |
+| #60 | 268175352808944471 | 7 Dec 15:32 | video |
+| #56 | 268175352808944768 | 7 Dec 15:40 | video (the cropped build, without the photo credit) |
+| #61 | 268175352808945375 | 7 Dec 15:48 | video |
+| #62 | 268175352808945812 | 7 Dec 15:56 | video |
+| #63 | 268175352808946151 | 7 Dec 16:04 | video |
+| #64 | 268175352808946504 | 7 Dec 16:12 | video |
+| #68 | 268175352808946854 | 7 Dec 16:20 | video |
+
+Every link-eligible Short this week (#48-#68 except #54 and #58) is now on Pinterest: 15 as video pins, #48 as a picture.
+
+### Older Shorts as video pins (best performers first, 8 minutes apart)
+
+Same recipe, with the "🤫 … secret tapes… Tap to find out" line first and the Amazon disclosure last. The morning picture
+pins of #25, #45, #20, #22, #21 and #44 (BATCH15) are still up; the owner decides whether to delete them.
+
+| # | Pin id | Pinned (UTC) |
+|---|---|---|
+| #25 Tiara | 268175352808947190 | 7 Dec 16:28 |
+| #20 Wrong name | 268175352808947527 | 7 Dec 16:36 |
+| #45 Mum first | 268175352808947917 | 7 Dec 16:44 |
+
+**Stopped at 16:52 UTC:** the owner's Zapier account reached its daily limit of 250 MCP calls (Pro trial). It resets at
+00:00 UTC, and paid plans have no daily limit. Pinterest itself refused nothing today after 14:48.
+
+Ready for the next session, in this order (Pinterest media ids, each already uploaded; if one has expired, register the
+Drive file again):
+
+| # | Pinterest media id | Cover (s) |
+|---|---|---|
+| #22 Balcony kiss | 4101273451410728896 | 6 |
+| #21 Whatever in love means | 4101321690703874816 | 0 |
+| #39 Englishwoman | 4101321848612020032 | 9 |
+| #44 Shy Di | 4101321966321302784 | 0 |
+| #30 Diana did it first | 4101353866619634368 | 10 |
+| #23 Before 21 | 4101354011340266368 | 1 |
+| #3 Obey | 4101354148510685056 | 8 |
+
+In Drive, not yet registered: #31 (`1StgQkANGek7gGxzoAj9DY7WWhsm_B1Me`, cover 14) and #37 (`1usNy0DStnddCPdcf2YA6M22YmWhaYddc`, cover 13).
+Then: #16, #17, #40, #29, #26, #42, #41, #28, #33, #34, #32, #36, #18, #51, #52, then #15, #24, #2, #35, #27, #13, #14, #5, #12, #4.
+
+No video pin, ever:
+- #38 (Diana's own voice from BBC Panorama, like #48);
+- #50 (retired);
+- #6 and #19 (third-party burned-in text);
+- death topics #43, #47, #54 and #58.

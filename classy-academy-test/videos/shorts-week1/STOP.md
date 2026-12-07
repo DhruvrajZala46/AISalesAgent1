@@ -1,6 +1,12 @@
 # Posting rule (updated 7 Dec 2026, 14:50 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 7 Dec 2026, 16:52 UTC: video pins stopped for today. The owner's Zapier account hit its daily limit of 250 MCP calls
+  (Pro trial; it resets at 00:00 UTC, and paid plans have no daily limit). Done since 15:25:
+  - this week's #60, #56 (the cropped build), #61, #62, #63, #64 and #68;
+  - older #25, #20 and #45.
+  Uploaded and ready, in order: #22, #21, #39, #44, #30, #23, #3 (media ids in BATCH16.md), then #31 and #37 (in Drive).
+  #38 gets no video pin: it plays Diana's own voice from BBC Panorama (the same rule as #48).
 - 7 Dec 2026, 15:25 UTC: the owner said "SHIP IT, POST ALL AS VIDEO PINS". This week's Shorts go up as video pins
   about 8 minutes apart, then the older Shorts, best performers first (ids in BATCH16.md). Before pinning, every
   build was OCR-scanned for burned-in text that isn't ours:
