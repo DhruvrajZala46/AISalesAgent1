@@ -156,7 +156,7 @@ The ids in the batch tables above for #48-#64 are retired ("SAFE TO DELETE"). Th
 | 53 | Mon 7, 10:00 am | 7 Dec 15:00 | KhGjtVp_0cU | B |
 | 49 | Mon 7, 12:30 pm | 7 Dec 17:30 | Qckw7RdEFY8 | C |
 | 54 | Mon 7, 4:00 pm | 7 Dec 21:00 | bB2yUZqPSIY | none (death topic) |
-| 65 | Mon 7, 7:30 pm | 8 Dec 00:30 | 1bDF4WAls9w | D |
+| 65 | Mon 7, 7:30 pm | 8 Dec 00:30 | 7G3ST7ssmRo | D |
 | 66 | Mon 7, 9:30 pm | 8 Dec 02:30 | JZKI8hhA3Q8 | E |
 | 55 | Tue 8, 7:00 am | 8 Dec 12:00 | UlCZQLEcvJU | B |
 | 56 | Tue 8, 10:00 am | 8 Dec 15:00 | SvCjIdecsT0 | C |

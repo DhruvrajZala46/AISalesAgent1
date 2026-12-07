@@ -1,13 +1,19 @@
-# Posting rule (updated 7 Dec 2026, 14:20 UTC)
+# Posting rule (updated 7 Dec 2026, 14:50 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 7 Dec 2026, 14:50 UTC: the owner asked why the Pinterest pins look like photos, not videos. They were still
+  pictures (the Short's cover), because Zapier hid Pinterest's video-upload form. Now they are real video pins, made
+  with a custom Zapier step and a private Drive folder; nothing is made public (`tools/pins/README.md`). Video pins:
+  #53, #49, #66 (#48 stays a picture pin: BBC audio). While picking covers I found a re-poster's "LIKE & FOLLOW FOR
+  MORE" in #65 for 0.45 s. I rebuilt it with the clip starting earlier, then re-uploaded it as `7G3ST7ssmRo` (same
+  title, description and time, 8 Dec 00:30 UTC). `1bDF4WAls9w` is SAFE TO DELETE.
 - 7 Dec 2026, 11:40 UTC: the owner asked for a link CTA in every Short that 50-60-year-old eyes can read, with
   "secret tapes" curiosity from the Short's own topic, no "audiobook" or "Amazon" in the CTA, and different designs to
   test. Done (see BATCH16.md, which supersedes the BATCH15 ids):
   - All 16 link-eligible scheduled Shorts were rebuilt with an in-video CTA (designs A-E, each on 3-4 Shorts) and
     uploaded again with the same title, tags and publish time. Description line 1 is the same curiosity line plus
     "tap our name, then tap the first link". New ids: #48 `uSrUdA1TW3w`, #53 `KhGjtVp_0cU`, #49 `Qckw7RdEFY8`,
-    #65 `1bDF4WAls9w`, #66 `JZKI8hhA3Q8`, #55 `UlCZQLEcvJU`, #56 `SvCjIdecsT0`, #57 `qGBUCLJHfIQ`, #59 `LBWIB1DvMs4`,
+    #65 `7G3ST7ssmRo` (see above), #66 `JZKI8hhA3Q8`, #55 `UlCZQLEcvJU`, #56 `SvCjIdecsT0`, #57 `qGBUCLJHfIQ`, #59 `LBWIB1DvMs4`,
     #67 `1RKnhf-KVV4`, #60 `XgAkicNcJTM`, #61 `ZdnTme9RHHk`, #62 `N0lc66Rbwgg`, #63 `mB8TAuHZ-K0`,
     #64 `pwkW3Sgmz_Y`, #68 `Sk7f-S2bA3M`.
   - #54 `bB2yUZqPSIY` and #58 `bx2bhGB-dCQ` (death topics) are unchanged: no link, no CTA, no pin.

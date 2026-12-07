@@ -64,7 +64,7 @@ The tools are in `tools/cta/`:
 | #53 | `KhGjtVp_0cU` | Mon 7 Dec 15:00 | 18 s | B | `p8GN_B8bDus`, `RO0yM6AgVXo` |
 | #49 | `Qckw7RdEFY8` | Mon 7 Dec 17:30 | 19 s | C | `gYYaz6Fw9aw`, `6rbJ9MmZUmE` |
 | #54 | `bB2yUZqPSIY` | Mon 7 Dec 21:00 | 30 s | none (death topic) | - |
-| #65 | `1bDF4WAls9w` | Tue 8 Dec 00:30 | 16 s | D | `z6dygIZc2ls` |
+| #65 | `7G3ST7ssmRo` | Tue 8 Dec 00:30 | 15 s | D | `z6dygIZc2ls`, `1bDF4WAls9w` (had a source watermark at 2.7-3.2 s) |
 | #66 | `JZKI8hhA3Q8` | Tue 8 Dec 02:30 | 14 s | E | `Hh9YrQgTmvU` |
 | #55 | `UlCZQLEcvJU` | Tue 8 Dec 12:00 | 19 s | B | `IexbwBHfS6U` |
 | #56 | `SvCjIdecsT0` | Tue 8 Dec 15:00 | 17 s | C | `ZihqU71ZfFk` |
@@ -94,8 +94,15 @@ channel page visits per 1,000 views, design by design, and keep the winner for T
 The same curiosity line plus the steps, for example for #49:
 `🤫 What she said about Camilla is on her secret tapes… 👉 Tap our name, then the first link 🤍`
 
-## Pinterest (one pin per Short once it is public; no pin for #54 or #58)
+## Pinterest (no pin for #54 or #58)
 
-| # | Pin id | Pinned (UTC) |
-|---|---|---|
-| #48 | 268175352808941507 | 7 Dec 14:18 |
+From 7 Dec 14:30 UTC the pins are real **video** pins, made through `tools/pins/` (see its README), with the
+clean build (no "tap our name" CTA, which means nothing on Pinterest). A video pin doesn't need the Short to be
+public on YouTube first.
+
+| # | Pin id | Pinned (UTC) | Kind |
+|---|---|---|---|
+| #48 | 268175352808941507 | 7 Dec 14:18 | picture (BBC audio, so no video) |
+| #53 | 268175352808942129 | 7 Dec 14:31 | video |
+| #49 | 268175352808942373 | 7 Dec 14:40 | video |
+| #66 | 268175352808942376 | 7 Dec 14:40 | video |
