@@ -1,6 +1,15 @@
 # Posting rule (updated 7 Dec 2026, 14:50 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 7 Dec 2026, 15:25 UTC: the owner said "SHIP IT, POST ALL AS VIDEO PINS". This week's Shorts go up as video pins
+  about 8 minutes apart, then the older Shorts, best performers first (ids in BATCH16.md). Before pinning, every
+  build was OCR-scanned for burned-in text that isn't ours:
+  - #56 had a photo credit along the bottom edge of the Kate tiara photo. Cropped out and re-uploaded as
+    `ww57q7_k36Y` (same title, description and time, 8 Dec 15:00 UTC). `SvCjIdecsT0` is SAFE TO DELETE.
+  - Older public Shorts #6 (a "Piedra zafiro 14 x 10 mm" product caption under the ring clip, 8-10 s) and #19
+    (a re-poster's "THINK I JUST MEANT MY MOM… 1985" caption, 3 s) are left as they are on YouTube (public, with
+    views) and get no video pin. The owner decides whether to replace them.
+  - No pins for death topics (#43, #47, #54, #58).
 - 7 Dec 2026, 14:50 UTC: the owner asked why the Pinterest pins look like photos, not videos. They were still
   pictures (the Short's cover), because Zapier hid Pinterest's video-upload form. Now they are real video pins, made
   with a custom Zapier step and a private Drive folder; nothing is made public (`tools/pins/README.md`). Video pins:

@@ -67,7 +67,7 @@ The tools are in `tools/cta/`:
 | #65 | `7G3ST7ssmRo` | Tue 8 Dec 00:30 | 15 s | D | `z6dygIZc2ls`, `1bDF4WAls9w` (had a source watermark at 2.7-3.2 s) |
 | #66 | `JZKI8hhA3Q8` | Tue 8 Dec 02:30 | 14 s | E | `Hh9YrQgTmvU` |
 | #55 | `UlCZQLEcvJU` | Tue 8 Dec 12:00 | 19 s | B | `IexbwBHfS6U` |
-| #56 | `SvCjIdecsT0` | Tue 8 Dec 15:00 | 17 s | C | `ZihqU71ZfFk` |
+| #56 | `ww57q7_k36Y` | Tue 8 Dec 15:00 | 17 s | C | `ZihqU71ZfFk`, `SvCjIdecsT0` (had a photo credit along the bottom edge of the Kate tiara photo at 4.8-6.4 s) |
 | #57 | `qGBUCLJHfIQ` | Tue 8 Dec 17:30 | 15 s | E | `MwOIx1Xc26U` |
 | #58 | `bx2bhGB-dCQ` | Tue 8 Dec 21:00 | 15 s | none (death topic) | - |
 | #59 | `LBWIB1DvMs4` | Wed 9 Dec 00:30 | 18 s | D | `hRIOkJDapm8` |
@@ -106,4 +106,8 @@ public on YouTube first.
 | #53 | 268175352808942129 | 7 Dec 14:31 | video |
 | #49 | 268175352808942373 | 7 Dec 14:40 | video |
 | #66 | 268175352808942376 | 7 Dec 14:40 | video |
-| #65 | not yet: Pinterest refused it twice at 14:46-14:48 ("This site doesn't allow you to save Pins", the link check on lnk.bio), after 5 pins with the same link in 30 min. Its video is uploaded (media `4101106549350410112`); retry later, spaced out. | | |
+| #65 | 268175352808942711 | 7 Dec 14:51 | video (fixed build; Pinterest refused it twice at 14:46-14:48 after 5 pins in 30 min, then accepted it) |
+| #55 | 268175352808943137 | 7 Dec 15:01 | video |
+| #57 | 268175352808943436 | 7 Dec 15:08 | video |
+| #59 | 268175352808943815 | 7 Dec 15:16 | video |
+| #67 | 268175352808944191 | 7 Dec 15:24 | video |
