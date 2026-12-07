@@ -106,3 +106,4 @@ public on YouTube first.
 | #53 | 268175352808942129 | 7 Dec 14:31 | video |
 | #49 | 268175352808942373 | 7 Dec 14:40 | video |
 | #66 | 268175352808942376 | 7 Dec 14:40 | video |
+| #65 | not yet: Pinterest refused it twice at 14:46-14:48 ("This site doesn't allow you to save Pins", the link check on lnk.bio), after 5 pins with the same link in 30 min. Its video is uploaded (media `4101106549350410112`); retry later, spaced out. | | |
