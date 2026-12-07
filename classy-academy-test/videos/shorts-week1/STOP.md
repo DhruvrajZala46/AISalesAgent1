@@ -1,6 +1,20 @@
-# Posting rule (updated 6 Dec 2026, 19:45 UTC)
+# Posting rule (updated 7 Dec 2026, 10:50 UTC)
 
 ## CURRENT RULE: post only what the owner asks for, message by message
+- 7 Dec 2026, morning: the owner said "IF ANY VIDEO YOU SCHDULED NEEDS CHANGES DO IT OR MAKE NEW ONCE ... STARTING
+  ... POSTING 5 6 IN 24 HOURS ... SO WE GET 50 60 VIDEOS" and "GO POST ON PINTERST NOW ALL YOU CAN". Done (see
+  BATCH15.md; the plan is `../../monetize/PROVEN-PLAN-2026-12-07.md`):
+  - Re-uploaded without the end card, same metadata and time: #53 `ZjAs6F-UIYI` (7 Dec 15:00 UTC), #49 `0bhCT-WJd6M`
+    (7 Dec 17:30), #55 `JW2yTVId8PA` (8 Dec 12:00), #59 `ZrmHN60medE` (9 Dec 00:30), #60 `5yvMqpSK66Q` (9 Dec 12:00).
+  - #50 `p857_N_ks3E` (AI voice) retired. Its slot went to #65 `z6dygIZc2ls` (8 Dec 00:30 UTC).
+  - A sixth daily slot, 9:30 pm ET (02:30 UTC): #66 `Hh9YrQgTmvU` (8 Dec), #67 `aoL_mHODaxc` (9 Dec), #68 `ET6yotCNMSQ` (10 Dec).
+  - Private, no publish time, titled "SAFE TO DELETE" (the owner deletes them in Studio): `mMpxu62fz8E`, `b4X1RtwkzuE`,
+    `ws0OFQDo9bc`, `hOh_pUCNJQ8` (6 Dec), and `iFcT3G6LqmI`, `Sx6MshgCNvY`, `_-oVM_IVHF8`, `6vSuzYlptzA`, `baZ__LfLBdE`,
+    `p857_N_ks3E` (7 Dec).
+  - Pinterest: six older top Shorts pinned at 09:36 UTC. From now on, one pin per Short as it goes public (no pin on
+    death topics #54 and #58).
+  - Thursday 10 to Tuesday 15 Dec (36 Shorts, 6 a day) are planned in PROVEN-PLAN section 6, and each day is built
+    after the owner's "ship it".
 - 6 Dec 2026, 19:45 UTC: Facebook and Pinterest. The owner reconnected Facebook in Zapier; the Page "Theclassyelegance"
   (1487828514409588) is now visible. Nothing was posted to Facebook:
   - Zapier's Facebook steps publish at once (no date field). A custom Zapier step to schedule Reels failed: Meta needs
