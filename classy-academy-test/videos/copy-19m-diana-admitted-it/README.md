@@ -71,6 +71,52 @@ vertical. It has no music, no voice-over of its own and no CTA in the video.
 - A whisper transcript of our final sound gives exactly the five lines above.
 - Loudness: -14.2 LUFS; peak: -1.0 dBTP.
 
+### The version with a CTA ending (owner's request, 10 Dec evening)
+
+The owner asked for the CTA to be spoken in the same voice as the opening and to feel like part of the video, not an
+ad. It also had to keep watch time and the loop, and give women 50+ who love this story the strongest reason to tap the
+link. Every voice in the ending is real; nothing is generated. Built by `build_cta.py`; the files are
+`Diana-admitted-it-CTA-facebook.mp4` and `Diana-admitted-it-CTA-youtube.mp4` (25.4 s each, not in the repo).
+
+| Time | Picture | Sound | On screen |
+|---|---|---|---|
+| 0.00-14.68 | The 19M reel, unchanged | | |
+| 14.68-21.00 | Diana, the same Panorama interview, about 15 minutes earlier | Bashir: "Did you ever meet Andrew Morton or personally help him with the book?" Diana: "I never… I never met him, no." | Subtitles in the same style |
+| 21.00-23.44 | The documentary's own shot of "Diana: Her True Story" piled in a shop; a hand picks one up | **The opening's narrator:** "She had her secret weapon already primed." | Subtitle, plus the red label "The book was built / on her secret tapes" |
+| 23.44-25.36 | The documentary's close-up of the book cover: Diana smiling | Quiet, then it loops | Red label "Read her own words / link in comments ↓" (Facebook) or "… / tap our name ↓" (YouTube) |
+
+**Why this trigger:**
+- **It is a twist right after a confession.** She has just admitted the affair. Then she says she never met the author,
+  and the book on screen was built on her own secret tapes. That opens one question only the book answers: what did she
+  say on those tapes?
+- **For women who lived through it, "her own words" means her side, not the palace's.** "In her own words" is the
+  most-watched Diana angle we measured: National Geographic's "Diana: In Her Own Words" has 10.5M on YouTube
+  (`../../monetize/PROVEN-PLAN-2026-12-07.md`, section 2).
+- **It never stops being the video.** It uses the same interview, the same narrator, the documentary's own shot of the
+  book, and the same subtitles and red label. There is no new voice, no end card and no music.
+
+**Truth check:**
+- She did not meet Morton while the book was made. In 1991 Dr James Colthurst carried her taped answers to him.
+- The 1992 book was written from those tapes and from her friends. After her death, Morton printed her words ("In Her
+  Own Words", 1997).
+- The label says the book was "built on her secret tapes". It does not say she lied.
+- In the documentary, the narrator's line is about Morton's book too, and the shot of the book follows it there.
+
+**Not done, and why:**
+- An AI copy of the narrator saying "link in the comments" would break the channel's no-AI rule and fake a real man's
+  voice. Our two AI-voice Shorts also got 254 and 10 views.
+- So every spoken word is real, and the instruction itself is in the red label.
+
+**Checks passed:**
+- The first 14.68 s match the approved copy (mean pixel difference 0.5-2.1 of 255; text within 1.5 px).
+- Every cut was checked frame by frame, with no stray dissolve frames.
+- A whisper transcript of the final sound gives exactly the eight real lines.
+- There are no clicks at the joins.
+- Loudness is -14.2 LUFS, peaking at -0.9 dBTP.
+- Every subtitle line is at most 840 px wide, the 19M reel's own widest.
+
+**Length:** 25.4 s; the proven reels run 14.7-21.2 s. If Facebook shows people leaving at 14.7 s, post the plain version.
+
 ## 5. Posting package
 
 The product is Andrew Morton's "Diana: Her True Story – In Her Own Words" (button 1 on lnk.bio).
@@ -81,12 +127,13 @@ The product is Andrew Morton's "Diana: Her True Story – In Her Own Words" (but
 
 ### Facebook (Reel on the Page)
 
-**Caption.** Line 1 is the 19M reel's own line; line 2 is the same shape as their CTA line.
+**Caption.** Line 1 is the 19M reel's own line; line 2 is the same shape as their CTA line and says what the ending
+shows. It fits the plain version too.
 
 ```
 The moment of truth. When Princess Diana admitted her affair with James Hewitt.
 
-📖 Years before this interview, she had secretly recorded her whole story on tapes. Read it in her own words in "Diana: Her True Story" - link in the first comment 👇
+📖 She told Bashir she never met Andrew Morton. But his book was built on her own secret tapes. Read her own words - link in the comments 👇
 
 As an Amazon Associate I earn from qualifying purchases.
 ```
@@ -116,7 +163,7 @@ The moment of truth: when Princess Diana admitted her affair with James Hewitt
 ```
 The moment of truth. When Princess Diana admitted her affair with James Hewitt (BBC Panorama, 1995).
 
-📖 Years before this interview, she had secretly recorded her whole story on tapes. Her words are in "Diana: Her True Story - In Her Own Words": https://lnk.bio/TheClassyElegance
+📖 She told Bashir she never met Andrew Morton. But his book was built on her own secret tapes. Read her own words in "Diana: Her True Story - In Her Own Words": https://lnk.bio/TheClassyElegance
 
 As an Amazon Associate I earn from qualifying purchases.
 ```
@@ -124,7 +171,7 @@ As an Amazon Associate I earn from qualifying purchases.
 **Pinned comment** (links in Shorts comments and descriptions cannot be tapped, so the comment gives the path):
 
 ```
-Years before this interview, she secretly recorded her whole story on tapes 📼 Her words from those tapes are in a book: tap our name, then the first link 📖
+She said she never met him… but the book was built on her secret tapes 📼 Read her own words: tap our name, then the first link 📖
 ```
 
 - If the long video `1MCQMA14c5E` is public, set it as this Short's **Related video** in Studio.
@@ -200,3 +247,12 @@ How the source was found:
 - Dailymotion's search found it.
 - Cross-correlating the reel's sound against the documentary put the reel at 1292.103 s (score 0.981).
 - A word-level transcript gave every subtitle time.
+
+The CTA ending (`build_cta.py`) needs two more cuts:
+- the interview copy: `ffmpeg -ss 1455 -t 45 -i <yt-dlp -g url of x9mukpk> -c:v libx264 -crf 10 -c:a pcm_s16le x9mor.mkv`;
+- the documentary again: `ffmpeg -ss 1440 -t 35 -i <url of x7okk8a> ... docnar.mkv`.
+
+Then run `python3 build_cta.py docseg.mkv x9mor.mkv docnar.mkv <fonts dir> <out dir>`. It writes `final_fb.mp4` and
+`final_yt.mp4`. `x9-grade.json` holds the measured move, scale and colour that make the interview copy look like the
+documentary's Panorama shots. They were fitted on the Hewitt answers, which both sources show: x9mukpk time = documentary
+time + 1081.483 s.
