@@ -71,51 +71,71 @@ vertical. It has no music, no voice-over of its own and no CTA in the video.
 - A whisper transcript of our final sound gives exactly the five lines above.
 - Loudness: -14.2 LUFS; peak: -1.0 dBTP.
 
-### The version with a CTA ending (owner's request, 10 Dec evening)
+### The ending that sells (version 2, 10 Dec night)
 
-The owner asked for the CTA to be spoken in the same voice as the opening and to feel like part of the video, not an
-ad. It also had to keep watch time and the loop, and give women 50+ who love this story the strongest reason to tap the
-link. Every voice in the ending is real; nothing is generated. Built by `build_cta.py`; the files are
-`Diana-admitted-it-CTA-facebook.mp4` and `Diana-admitted-it-CTA-youtube.mp4` (25.4 s each, not in the repo).
+The owner rejected version 1 (25.4 s, commit f5059c0):
+- A 60-year-old could not follow the jump from Hewitt to Morton.
+- The ask was on screen for 1.9 s, with silence under it.
+- It looked like an ad tacked on, and used only 4.4 s of the book footage.
+
+Version 2 tells one story in the opening's own shape: narrator, then Bashir asks, then Diana answers. It closes on the
+opening's narrator saying "in her own words" over the book.
+- Built by `build_cta.py`.
+- Files: `Diana-admitted-it-ENDING-v2-facebook.mp4` and `Diana-admitted-it-ENDING-v2-youtube.mp4` (36.6 s each, not
+  in the repo).
 
 | Time | Picture | Sound | On screen |
 |---|---|---|---|
 | 0.00-14.68 | The 19M reel, unchanged | | |
-| 14.68-21.00 | Diana, the same Panorama interview, about 15 minutes earlier | Bashir: "Did you ever meet Andrew Morton or personally help him with the book?" Diana: "I never… I never met him, no." | Subtitles in the same style |
-| 21.00-23.44 | The documentary's own shot of "Diana: Her True Story" piled in a shop; a hand picks one up | **The opening's narrator:** "She had her secret weapon already primed." | Subtitle, plus the red label "The book was built / on her secret tapes" |
-| 23.44-25.36 | The documentary's close-up of the book cover: Diana smiling | Quiet, then it loops | Red label "Read her own words / link in comments ↓" (Facebook) or "… / tap our name ↓" (YouTube) |
+| 14.68-20.08 | The documentary's own book shots: stacks of "Diana: Her True Story" in a shop, a hand picking one up, the cover close-up | **The opening's narrator:** "A group of friends had told the hidden side of her marriage to the author Andrew Morton, whose book would be published that summer." The last words run on over Diana's face. | Subtitles |
+| 20.08-30.76 | Diana, BBC Panorama 1995 | Bashir: "What effect do you think the book had on your husband and the royal family?" Diana: "I think they were shocked and horrified and very disappointed." | Subtitles |
+| 30.76-36.56 | Back to the book: the zoom-out to the whole cover, then a bookshop display | **The opening's narrator:** "Diana has said in her own words that in her marriage, three was a crowd." | Red label for 5.8 s: "Read her own words / link in comments ↓" (Facebook) or "… / tap our name ↓" (YouTube) |
 
-**Why this trigger:**
-- **It is a twist right after a confession.** She has just admitted the affair. Then she says she never met the author,
-  and the book on screen was built on her own secret tapes. That opens one question only the book answers: what did she
-  say on those tapes?
-- **For women who lived through it, "her own words" means her side, not the palace's.** "In her own words" is the
-  most-watched Diana angle we measured: National Geographic's "Diana: In Her Own Words" has 10.5M on YouTube
-  (`../../monetize/PROVEN-PLAN-2026-12-07.md`, section 2).
-- **It never stops being the video.** It uses the same interview, the same narrator, the documentary's own shot of the
-  book, and the same subtitles and red label. There is no new voice, no end card and no music.
+**Why it should make her click:**
+- **One story she can follow.** Every new piece has the shape she has just watched: the same narrator, then Bashir
+  asks, then Diana answers. The narrator names the book before anyone says "the book".
+- **Three pulls in a row, all from the story itself:**
+  - curiosity: "the hidden side of her marriage";
+  - the forbidden: the royal family were "shocked and horrified";
+  - her side: "in her own words… three was a crowd".
+- **The ask comes right after the peak.** It goes up the moment Diana says "very disappointed".
+- **"Her own words" is what this book's readers value.**
+  - On Goodreads, readers say she "lived such a sad life", and one valued that the audio was entirely her own words.
+  - The publisher calls it the closest we will come to her autobiography.
+  - National Geographic's "Hear How Diana Confronted Camilla | Diana: In Her Own Words" is built from the same tapes
+    and has 10.5M YouTube views. "The Tapes" (Real Royalty) has 7.5M.
+- **Time to read.** Nielsen Norman Group measured users aged 65 and over as 43% slower on websites than users aged
+  21-55.
+  - The ask stays up for 5.8 s (version 1: 1.9 s).
+  - The narrator says "in her own words" while the label says "Read her own words".
+- **No new voice.** A different voice at the end is what makes it sound like an ad, and our two AI-voice Shorts got
+  254 and 10 views. Every voice is real; nothing is generated.
+
+**Not possible this time:** reading fresh comments under the 19M reel and the YouTube clips. Apify's monthly limit and
+vidIQ's credits were used up, and YouTube blocks comment reading from this server.
 
 **Truth check:**
-- She did not meet Morton while the book was made. In 1991 Dr James Colthurst carried her taped answers to him.
-- The 1992 book was written from those tapes and from her friends. After her death, Morton printed her words ("In Her
-  Own Words", 1997).
-- The label says the book was "built on her secret tapes". It does not say she lied.
-- In the documentary, the narrator's line is about Morton's book too, and the shot of the book follows it there.
-
-**Not done, and why:**
-- An AI copy of the narrator saying "link in the comments" would break the channel's no-AI rule and fake a real man's
-  voice. Our two AI-voice Shorts also got 254 and 10 views.
-- So every spoken word is real, and the instruction itself is in the red label.
+- Narrator line 1 sits exactly where the documentary puts it, over the same book shots (doc 24:16.76-24:23.18).
+- The Panorama question and answer are uncut (x9mukpk 25:42.28-25:50.72).
+- Narrator line 2 comes from a later part of the documentary (doc 29:36.24-29:40.54), about her marriage and Camilla.
+  It is laid over the book and cut after "crowd."; the documentary goes on "And the dominance of Camilla Parker
+  Bowles…".
+- Her own Panorama phrase was "There were three of us in this marriage". "Three was a crowd" is the documentary's
+  wording, and the subtitles show the narrator's words exactly.
+- The book covers her marriage and Camilla. We do not claim it covers Hewitt.
 
 **Checks passed:**
-- The first 14.68 s match the approved copy (mean pixel difference 0.5-2.1 of 255; text within 1.5 px).
-- Every cut was checked frame by frame, with no stray dissolve frames.
-- A whisper transcript of the final sound gives exactly the eight real lines.
-- There are no clicks at the joins.
-- Loudness is -14.2 LUFS, peaking at -0.9 dBTP.
-- Every subtitle line is at most 840 px wide, the 19M reel's own widest.
+- Format: 914 frames = 36.56 s, 1080x1920, 25 fps; audio 36.60 s.
+- The first 14.68 s match the approved copy: mean pixel difference 0.5-2.1 of 255. One subtitle ends one frame
+  (40 ms) apart at 6.00 s.
+- A whisper transcript of the final gives exactly the nine real lines, in order.
+- Sound: no clicks at the joins; both narrator lines sit within 0.22 dB of the opening line.
+- Loudness is -14.3 LUFS; the peak is -1.3 dBFS.
+- Every cut was checked frame by frame.
+- One subtitle is 843 px wide, against the 19M reel's widest of 840.
 
-**Length:** 25.4 s; the proven reels run 14.7-21.2 s. If Facebook shows people leaving at 14.7 s, post the plain version.
+**Length:** 36.6 s, against 14.7-21.2 s for the proven reels. If Facebook shows most people leaving at 14.7 s, post
+the plain copy with the same caption.
 
 ## 5. Posting package
 
@@ -133,7 +153,7 @@ shows. It fits the plain version too.
 ```
 The moment of truth. When Princess Diana admitted her affair with James Hewitt.
 
-📖 She told Bashir she never met Andrew Morton. But his book was built on her own secret tapes. Read her own words - link in the comments 👇
+📖 Her friends told the hidden side of her marriage to Andrew Morton. She said the royal family were "shocked and horrified". Read her own words - link in the comments 👇
 
 As an Amazon Associate I earn from qualifying purchases.
 ```
@@ -163,7 +183,7 @@ The moment of truth: when Princess Diana admitted her affair with James Hewitt
 ```
 The moment of truth. When Princess Diana admitted her affair with James Hewitt (BBC Panorama, 1995).
 
-📖 She told Bashir she never met Andrew Morton. But his book was built on her own secret tapes. Read her own words in "Diana: Her True Story - In Her Own Words": https://lnk.bio/TheClassyElegance
+📖 Her friends told the hidden side of her marriage to Andrew Morton. She said the royal family were "shocked and horrified". Read her own words in "Diana: Her True Story - In Her Own Words": https://lnk.bio/TheClassyElegance
 
 As an Amazon Associate I earn from qualifying purchases.
 ```
@@ -171,7 +191,7 @@ As an Amazon Associate I earn from qualifying purchases.
 **Pinned comment** (links in Shorts comments and descriptions cannot be tapped, so the comment gives the path):
 
 ```
-She said she never met him… but the book was built on her secret tapes 📼 Read her own words: tap our name, then the first link 📖
+The hidden side of her marriage, in her own words 📖 Tap our name, then the first link.
 ```
 
 - If the long video `1MCQMA14c5E` is public, set it as this Short's **Related video** in Studio.
@@ -248,11 +268,14 @@ How the source was found:
 - Cross-correlating the reel's sound against the documentary put the reel at 1292.103 s (score 0.981).
 - A word-level transcript gave every subtitle time.
 
-The CTA ending (`build_cta.py`) needs two more cuts:
-- the interview copy: `ffmpeg -ss 1455 -t 45 -i <yt-dlp -g url of x9mukpk> -c:v libx264 -crf 10 -c:a pcm_s16le x9mor.mkv`;
-- the documentary again: `ffmpeg -ss 1440 -t 35 -i <url of x7okk8a> ... docnar.mkv`.
+The ending (`build_cta.py`, version 2) needs three more cuts:
+- the interview copy: `ffmpeg -ss 1495 -t 75 -i <yt-dlp -g url of x9mukpk> -c:v libx264 -crf 10 -c:a pcm_s16le x9b.mkv`;
+- the documentary's book shots and first narrator line: `ffmpeg -ss 1440 -t 35 -i <url of x7okk8a> ... docnar.mkv`;
+- the documentary's second narrator line: `ffmpeg -ss 1770 -t 15 -i <yt-dlp -g -f hls-720 url of x7okk8a> -vn -c:a pcm_s16le docown.wav`.
 
-Then run `python3 build_cta.py docseg.mkv x9mor.mkv docnar.mkv <fonts dir> <out dir>`. It writes `final_fb.mp4` and
-`final_yt.mp4`. `x9-grade.json` holds the measured move, scale and colour that make the interview copy look like the
-documentary's Panorama shots. They were fitted on the Hewitt answers, which both sources show: x9mukpk time = documentary
-time + 1081.483 s.
+Then run `python3 build_cta.py docseg.mkv x9b.mkv docnar.mkv docown.wav <fonts dir> <out dir>`. It writes `final_fb.mp4`
+and `final_yt.mp4`.
+- It measures both narrator lines against the opening line and sets their level to match. Both came within 0.22 dB.
+- `x9-grade.json` holds the measured move, scale and colour that make the interview copy look like the documentary's
+  Panorama shots.
+- They were fitted on the Hewitt answers, which both sources show: x9mukpk time = documentary time + 1081.483 s.
