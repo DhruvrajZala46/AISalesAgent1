@@ -2,3 +2,6 @@
 classy-academy-test/*.mp4
 classy-academy-test/*.jpg
 __pycache__/
+
+# Product reel renders (third-party footage, product photos) - media stays out of the repo
+christmas-tree-reel/
