@@ -1,0 +1,26 @@
+{
+  "name": "avanti_my_daughter",
+  "music": {"file": "m713", "start": 42.0, "fadein": 0.25, "fadeout": 1.4},
+  "label_in": 20.8,
+  "segs": [
+    {"clip": "lap.jpg",   "start": 0, "dur": 3.0, "photo": true, "kb": [55, 0, 900, 150, 0, 780]},
+    {"clip": "lap.jpg",   "start": 0, "dur": 2.8, "photo": true, "kb": [195, 250, 520, 215, 330, 500]},
+    {"clip": "lap.jpg",   "start": 0, "dur": 3.0, "photo": true, "kb": [240, 40, 620, 275, 60, 570]},
+    {"clip": "lap.jpg",   "start": 0, "dur": 3.6, "photo": true, "kb": [300, 70, 540, 360, 90, 470]},
+    {"clip": "bindi.jpg", "start": 0, "dur": 2.6, "photo": true, "kb": [250, 533, 600, 280, 600, 540]},
+    {"clip": "lap.jpg",   "start": 0, "dur": 3.0, "photo": true, "kb": [240, 380, 620, 275, 420, 560]},
+    {"clip": "taj.jpg",   "start": 0, "dur": 2.2, "photo": true, "kb": [480, 241, 560, 412, 0, 696]},
+    {"clip": "lap.jpg",   "start": 0, "dur": 3.8, "photo": true, "kb": [130, 0, 800, 55, 0, 900]}
+  ],
+  "beats": [
+    {"a": 0.0, "b": 3.0, "y": 1230, "lines": [["Princess Diana called", 70, "white"], ["this little girl", 70, "white"], ["her daughter.", 108, "gold", 900]]},
+    {"a": 3.0, "b": 5.8, "y": 1230, "lines": [["India, 1992.", 86, "gold", 900], ["She was 4, and had just", 68, "white"], ["danced for her.", 68, "white"]]},
+    {"a": 5.8, "b": 8.8, "y": 1230, "lines": [["She had a cold.", 66, "white"], ["Diana wiped her nose", 66, "white"], ["with her own", 84, "gold", 900], ["handkerchief.", 84, "gold", 900]]},
+    {"a": 8.8, "b": 12.4, "y": 1250, "lines": [["“I don't have a daughter,", 60, "gold"], ["so today you are", 60, "gold"], ["my daughter.”", 104, "gold", 900]]},
+    {"a": 12.4, "b": 15.0, "y": 1250, "lines": [["As she left:", 66, "white"], ["“I don't want", 92, "gold", 900], ["to leave you.”", 92, "gold", 900]]},
+    {"a": 15.0, "b": 18.0, "y": 1230, "lines": [["They wrote for years,", 72, "white"], ["and planned to meet", 72, "white"], ["in 1997.", 92, "gold", 900]]},
+    {"a": 18.0, "b": 20.2, "y": 1180, "lines": [["It never happened.", 88, "white", 900]]},
+    {"a": 20.2, "b": 24.0, "y": 1080, "lines": [["She told her own story", 68, "white"], ["on secret tapes.", 86, "gold", 900]]}
+  ],
+  "check": [0.2, 1.5, 2.9, 3.4, 5.5, 6.3, 8.5, 9.3, 12.0, 12.8, 14.8, 15.5, 17.8, 18.4, 20.0, 20.6, 22.0, 23.8]
+}

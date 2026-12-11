@@ -7,9 +7,16 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
 - **Channel and branch:** The Classy Elegance (@TheClassyElegance); branch `claude/tender-wozniak-9b5a10`.
 - **The owner's goal:** 10M views and 100,000 clicks to Andrew Morton's "Diana: Her True Story - In Her Own Words"
   (lnk.bio/TheClassyElegance, button 1).
-- **Last delivered:** `videos/diana-three-of-us/`, "Diana on Camilla". It is a 21 s reel in Facebook and YouTube versions,
-  waiting for "ship it, or change it?". Its README holds the posting package and the 30-day plan (2 new reels a day,
-  measured at 24 h and 72 h).
+- **Last delivered (11 Dec):** four Shorts scheduled on YouTube for 11 Dec, with the plan, the reasons and the
+  Pinterest diagnosis in `videos/day-2026-12-11/README.md` (section 4 is the log of ids and pins):
+  - 12:00 UTC: A, the revenge dress sold for $7.2 million (`videos/revenge-dress-record-sale/`).
+  - 15:00 UTC: B, the little girl Diana called her daughter, India 1992 (`videos/diana-avanti-my-daughter/`).
+  - 17:30 UTC: C, "Diana on Camilla" (`videos/diana-three-of-us/`; the owner approved it: "great").
+  - 21:00 UTC: D, her wedding, "a lamb to the slaughter" (`videos/wedding-lamb-to-the-slaughter/`).
+  - The Facebook captions for the owner are in `videos/day-2026-12-11/facebook.md`.
+  - Pinterest: the new board "Princess Diana Rare Photos"; 1-3 pins a day, hours apart, with search-word titles.
+- **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000
+  views). The 30-day plan (2 new reels a day) is in `videos/diana-three-of-us/README.md`, section 9.
 - **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.
   - The YouTube copy had 10,654 views in 11 h.
   - Facebook was weak: it was a duplicate of a viral reel. The lesson is in that README's section 9 and in

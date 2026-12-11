@@ -1,0 +1,241 @@
+{
+ "name": "revenge_dress_sale",
+ "music": {
+  "file": "m712",
+  "start": 146.0,
+  "fadein": 0.2,
+  "fadeout": 1.2
+ },
+ "label_in": 19.6,
+ "segs": [
+  {
+   "clip": "dress2.mp4",
+   "start": 10.0,
+   "dur": 3.0
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 0.0,
+   "dur": 2.0
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 2.0,
+   "dur": 2.4
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 4.4,
+   "dur": 2.0
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 13.0,
+   "dur": 3.2
+  },
+  {
+   "clip": "dress6.mp4",
+   "start": 2.6,
+   "dur": 2.2,
+   "zoom": 1.0,
+   "cx": 0.55
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 16.2,
+   "dur": 3.0
+  },
+  {
+   "clip": "dress2.mp4",
+   "start": 19.2,
+   "dur": 5.2,
+   "slow": 1.49
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.0,
+   "y": 1230,
+   "lines": [
+    [
+     "Princess Diana's",
+     66,
+     "white"
+    ],
+    [
+     "revenge dress",
+     66,
+     "white"
+    ],
+    [
+     "just sold for",
+     66,
+     "white"
+    ],
+    [
+     "$7.2 MILLION",
+     120,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 3.0,
+   "b": 5.0,
+   "y": 1270,
+   "lines": [
+    [
+     "Experts expected",
+     66,
+     "white"
+    ],
+    [
+     "up to $300,000.",
+     96,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 5.0,
+   "b": 7.4,
+   "y": 1270,
+   "lines": [
+    [
+     "No dress has ever sold",
+     66,
+     "white"
+    ],
+    [
+     "for more at auction.",
+     66,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 7.4,
+   "b": 9.4,
+   "y": 1270,
+   "lines": [
+    [
+     "She wore it on",
+     66,
+     "white"
+    ],
+    [
+     "June 29, 1994,",
+     84,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 9.4,
+   "b": 12.6,
+   "y": 1270,
+   "lines": [
+    [
+     "the night Charles admitted",
+     62,
+     "white"
+    ],
+    [
+     "on TV that he had",
+     62,
+     "white"
+    ],
+    [
+     "been unfaithful.",
+     62,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 12.6,
+   "b": 14.8,
+   "y": 1270,
+   "lines": [
+    [
+     "She just smiled,",
+     70,
+     "white"
+    ],
+    [
+     "and walked in.",
+     70,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 14.8,
+   "b": 17.8,
+   "y": 1250,
+   "lines": [
+    [
+     "In 1997, she sold it",
+     64,
+     "white"
+    ],
+    [
+     "for charity:",
+     64,
+     "white"
+    ],
+    [
+     "$64,000.",
+     104,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 17.8,
+   "b": 23.0,
+   "y": 1080,
+   "lines": [
+    [
+     "Charles told his side on TV.",
+     60,
+     "white"
+    ],
+    [
+     "Diana told hers",
+     72,
+     "gold",
+     900
+    ],
+    [
+     "on secret tapes.",
+     72,
+     "gold",
+     900
+    ]
+   ]
+  }
+ ],
+ "check": [
+  0.2,
+  1.5,
+  2.9,
+  3.5,
+  5.5,
+  7.8,
+  10.0,
+  12.0,
+  13.5,
+  15.5,
+  17.0,
+  18.5,
+  19.8,
+  21.0,
+  22.9
+ ]
+}

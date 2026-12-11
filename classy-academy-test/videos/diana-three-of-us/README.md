@@ -146,6 +146,11 @@ As an Amazon Associate I earn from qualifying purchases.
 4. If there is no claim, or a claim that only takes the ad money: make it Public and pin the comment. If it is blocked
    worldwide: leave it Private and tell me.
 
+**Scheduled (11 Dec 2026):** YouTube `a5bQF1a7SW8`, Private with publish time 11 Dec 17:30 UTC (12:30 pm ET),
+processed and checked. Facebook: the owner posts at the same time. Pinterest: a picture pin (her smile after "a bit
+crowded", with the quote), not a video pin, because the sound is BBC Panorama audio. Pin id in
+`../day-2026-12-11/README.md`, section 4.
+
 ## 9. The next 30 days
 
 **The goal and the honest math**

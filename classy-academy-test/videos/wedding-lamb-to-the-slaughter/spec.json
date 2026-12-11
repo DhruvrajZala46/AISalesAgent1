@@ -1,0 +1,253 @@
+{
+ "name": "wedding_lamb",
+ "music": {
+  "file": "m716",
+  "start": 50.0,
+  "fadein": 0.3,
+  "fadeout": 1.4
+ },
+ "label_in": 20.0,
+ "segs": [
+  {
+   "clip": "wd27.mp4",
+   "start": 18.97,
+   "dur": 3.4
+  },
+  {
+   "clip": "wd17.mp4",
+   "start": 8.55,
+   "dur": 1.45
+  },
+  {
+   "clip": "wd27.mp4",
+   "start": 0.3,
+   "dur": 1.55
+  },
+  {
+   "clip": "wd17.mp4",
+   "start": 7.15,
+   "dur": 1.95,
+   "slow": 1.5
+  },
+  {
+   "clip": "wd27.mp4",
+   "start": 9.0,
+   "dur": 1.65
+  },
+  {
+   "clip": "wd27.mp4",
+   "start": 2.0,
+   "dur": 3.4
+  },
+  {
+   "clip": "wd17.mp4",
+   "start": 12.36,
+   "dur": 1.98,
+   "slow": 1.5
+  },
+  {
+   "clip": "wd17.mp4",
+   "start": 13.74,
+   "dur": 1.02
+  },
+  {
+   "clip": "wd27.mp4",
+   "start": 23.45,
+   "dur": 2.6
+  },
+  {
+   "clip": "wd17.mp4",
+   "start": 10.05,
+   "dur": 1.85,
+   "slow": 1.5
+  },
+  {
+   "clip": "wd27.mp4",
+   "start": 18.97,
+   "dur": 1.75
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.4,
+   "y": 1290,
+   "lines": [
+    [
+     "Princess Diana, about her wedding:",
+     50,
+     "white"
+    ],
+    [
+     "“I felt I was a lamb",
+     82,
+     "gold",
+     900
+    ],
+    [
+     "to the slaughter.”",
+     82,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 3.4,
+   "b": 6.4,
+   "y": 1290,
+   "lines": [
+    [
+     "July 29, 1981.",
+     80,
+     "gold",
+     900
+    ],
+    [
+     "750 million people",
+     66,
+     "white"
+    ],
+    [
+     "watched a fairytale.",
+     66,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 6.4,
+   "b": 10.0,
+   "y": 1290,
+   "lines": [
+    [
+     "Of that morning, she said:",
+     56,
+     "white"
+    ],
+    [
+     "“I was very, very calm,",
+     74,
+     "gold",
+     900
+    ],
+    [
+     "deathly calm.”",
+     74,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 10.0,
+   "b": 13.4,
+   "y": 1290,
+   "lines": [
+    [
+     "“I knew it",
+     80,
+     "gold",
+     900
+    ],
+    [
+     "and couldn't do",
+     80,
+     "gold",
+     900
+    ],
+    [
+     "anything about it.”",
+     80,
+     "gold",
+     900
+    ]
+   ]
+  },
+  {
+   "a": 13.4,
+   "b": 16.4,
+   "y": 1290,
+   "lines": [
+    [
+     "And still,",
+     70,
+     "white"
+    ],
+    [
+     "she walked",
+     70,
+     "white"
+    ],
+    [
+     "down the aisle.",
+     70,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 16.4,
+   "b": 19.0,
+   "y": 1290,
+   "lines": [
+    [
+     "And smiled,",
+     72,
+     "white"
+    ],
+    [
+     "for the whole world.",
+     72,
+     "white"
+    ]
+   ]
+  },
+  {
+   "a": 19.0,
+   "b": 22.6,
+   "y": 1100,
+   "lines": [
+    [
+     "She told the real story",
+     64,
+     "white"
+    ],
+    [
+     "herself,",
+     64,
+     "white"
+    ],
+    [
+     "on secret tapes.",
+     80,
+     "gold",
+     900
+    ]
+   ]
+  }
+ ],
+ "check": [
+  0.2,
+  1.7,
+  3.3,
+  3.6,
+  4.6,
+  5.4,
+  6.6,
+  8.0,
+  8.7,
+  9.9,
+  10.5,
+  12.5,
+  13.6,
+  15.0,
+  15.8,
+  16.6,
+  18.2,
+  19.2,
+  20.4,
+  21.2,
+  22.5
+ ]
+}
