@@ -1,0 +1,21 @@
+{
+  "source": "Dailymotion x9mukpk (BBC Panorama, 20 Nov 1995), cut from 2960 s for 205 s: qk.mkv",
+  "cuts": [
+    {"a": 128.40, "b": 134.92, "kf": [[128.40, 412], [131.76, 412], [131.80, 550], [133.55, 538], [134.92, 555]]},
+    {"a": 150.24, "b": 152.52, "kf": [[150.24, 608], [152.52, 593]]},
+    {"a": 173.70, "b": 185.14, "kf": [[173.70, 655], [175.95, 656], [178.20, 633], [185.14, 650]]}
+  ],
+  "subs": [
+    [0.20, 2.22, ["do you think", "the Prince of Wales"]],
+    [2.22, 3.20, ["will ever be King?"]],
+    [3.98, 6.20, ["I don't think any of us", "know the answer to that"]],
+    [6.72, 8.48, ["do you think he would", "wish to be King?"]],
+    [9.08, 10.36, ["and because I know", "the character"]],
+    [10.36, 13.94, ["I would think that", "the top job as I call it"]],
+    [13.94, 16.72, ["would bring enormous", "limitations to him"]],
+    [16.72, 19.90, ["and I don't know whether", "he could adapt to that"]]
+  ],
+  "hook": ["When Diana was asked", "about Charles as King"],
+  "cta_in": 13.94,
+  "fade_out": 0.5
+}

@@ -15,6 +15,12 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   - 21:00 UTC: D, her wedding, "a lamb to the slaughter" (`videos/wedding-lamb-to-the-slaughter/`).
   - The Facebook captions for the owner are in `videos/day-2026-12-11/facebook.md`.
   - Pinterest: the new board "Princess Diana Rare Photos"; 1-3 pins a day, hours apart, with search-word titles.
+- **Scheduled for Sat 12 Dec:** three more reels in the 19M format, each our own cut from the full Panorama interview,
+  chosen by proof and never a moment already viral on Facebook (`videos/panorama-reels/README.md`):
+  - 12:00 UTC: "a queen of people's hearts" (`videos/diana-queen-of-hearts/`), YouTube `WK1reNYwupQ`.
+  - 17:30 UTC: "the enemy was my husband's department" (`videos/diana-the-enemy/`), YouTube `89oLKO-c1cw`.
+  - 21:00 UTC: Charles as King (`videos/diana-charles-king/`), YouTube `wYrLfrTzV0M`.
+  - The owner posts them on Facebook with the captions in that README.
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000
   views). The 30-day plan (2 new reels a day) is in `videos/diana-three-of-us/README.md`, section 9.
 - **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.

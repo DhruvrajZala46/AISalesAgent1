@@ -1,0 +1,20 @@
+{
+  "source": "Dailymotion x9mukpk (BBC Panorama, 20 Nov 1995), cut from 2085 s for 95 s: enemy.mkv",
+  "cuts": [
+    {"a": 31.72, "b": 54.32, "kf": [[31.72, 513], [32.72, 513], [33.97, 571], [37.97, 531], [40.97, 564], [44.47, 564], [47.97, 526], [52.72, 582], [54.32, 513]]}
+  ],
+  "subs": [
+    [0.28, 1.92, ["and I'm a great believer", "that you should always"]],
+    [1.92, 2.98, ["confuse the enemy"]],
+    [4.60, 5.72, ["who was the enemy?"]],
+    [6.40, 8.74, ["well"]],
+    [8.76, 10.58, ["the enemy was"]],
+    [10.60, 13.12, ["my husband's department"]],
+    [13.16, 15.64, ["because I always", "got more publicity"]],
+    [16.64, 20.14, ["my work was discussed", "much more than him"]],
+    [20.16, 22.30, ["from that point of view", "I understand it"]]
+  ],
+  "hook": ["When Princess Diana", "named her enemy"],
+  "cta_in": 16.64,
+  "fade_out": 0.35
+}

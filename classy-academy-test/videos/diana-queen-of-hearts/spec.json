@@ -1,0 +1,19 @@
+{
+  "source": "Dailymotion x9mukpk (BBC Panorama, 20 Nov 1995), cut from 2960 s for 205 s: qk.mkv",
+  "cuts": [
+    {"a": 21.72, "b": 24.40, "kf": [[21.72, 412], [24.40, 412]]},
+    {"a": 25.40, "b": 41.08, "kf": [[25.40, 538], [27.0, 539], [28.5, 559], [32.75, 563], [37.25, 596], [38.75, 576], [41.08, 573]]}
+  ],
+  "subs": [
+    [0.20, 2.48, ["do you think you will", "ever be Queen?"]],
+    [4.86, 6.56, ["no I don't no"]],
+    [6.96, 8.12, ["why do you think that?"]],
+    [10.54, 13.08, ["I'd like to be a queen", "of people's hearts"]],
+    [13.08, 14.38, ["in people's hearts"]],
+    [14.38, 16.02, ["but I don't see myself"]],
+    [16.02, 17.80, ["being Queen", "of this country"]]
+  ],
+  "hook": ["When Diana was asked", "if she'd ever be Queen"],
+  "cta_in": 10.54,
+  "fade_out": 0.5
+}
