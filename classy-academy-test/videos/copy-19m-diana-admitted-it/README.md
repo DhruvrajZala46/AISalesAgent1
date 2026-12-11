@@ -279,3 +279,22 @@ and `final_yt.mp4`.
 - `x9-grade.json` holds the measured move, scale and colour that make the interview copy look like the documentary's
   Panorama shots.
 - They were fitted on the Hewitt answers, which both sources show: x9mukpk time = documentary time + 1081.483 s.
+
+## 9. Results
+
+**YouTube:** `eKxVjbS6raY`, the plain 14.7 s copy, posted 10 Dec 19:40 UTC. Read from the channel's public feed.
+- On 11 Dec at 06:51 UTC (11 h after posting) it had 10,654 views and 223 likes.
+- That is the fastest start of our recent Shorts. The next best that week had 13,932 views at 28 h.
+- For scale: our median Short gets about 22,000 views and our best got 97,644.
+
+**Facebook:** posted by the owner, who reports "not enough response". The numbers are not seen yet, and we still need
+to confirm which version went up. I asked for the reel's Insights.
+
+**Likely reasons on Facebook:**
+- Meta cuts the reach of duplicate videos so the original keeps the views (July 2025:
+  https://creators.facebook.com/blog/combating-unoriginal-content).
+- Ours used the same frames as a reel that had 19M views on Facebook less than 3 months earlier.
+- Many of the women who watch these clips had already seen it.
+- If the version with the ending went up, it ran 36.6 s, 2.5 times the original's length.
+
+**Lesson:** copy the format and the kind of moment, never the file of someone's viral reel.
