@@ -1,0 +1,630 @@
+{
+ "fonts": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/viral/fonts",
+ "fonts2": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/fonts",
+ "cap_size": 84,
+ "name": "C",
+ "out": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/out/C",
+ "total": 45.8,
+ "cta_in": 35.6,
+ "voice": {
+  "file": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/C.mp3"
+ },
+ "music": {
+  "file": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/mus/cand/mx168.mp3",
+  "start": 0,
+  "under": 16
+ },
+ "hook": {
+  "a": 0,
+  "b": 3.22,
+  "lines": [
+   "Princess Diana's",
+   "*most rebellious acts*"
+  ],
+  "size": 104,
+  "y": 1300
+ },
+ "segs": [
+  {
+   "t": [
+    0.0,
+    3.22
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/blk39.mp4",
+   "ss": 0.4,
+   "f": [
+    0.45,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": [
+    3.22,
+    4.38
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/e59a.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    4.38,
+    7.02
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/veil.mkv",
+   "ss": 37.5,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    7.02,
+    9.54
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/veil.mkv",
+   "ss": 62.0,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    9.54,
+    10.88
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/c55c.mp4",
+   "ss": 0,
+   "f": [
+    0.35,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    10.88,
+    14.62
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/c55a.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": [
+    14.62,
+    18.28
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/c55b.mp4",
+   "ss": 0,
+   "mode": "fit",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "dy": -150
+  },
+  {
+   "t": [
+    18.28,
+    21.0
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/nz83.mkv",
+   "ss": 5.5,
+   "crop": [
+    100,
+    2,
+    650,
+    476
+   ],
+   "z": [
+    1.0,
+    1.05
+   ],
+   "mode": "fit",
+   "dy": -150
+  },
+  {
+   "t": [
+    21.0,
+    24.8
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/nz83.mkv",
+   "ss": 16.6,
+   "crop": [
+    100,
+    2,
+    650,
+    476
+   ],
+   "f": [
+    0.42,
+    0.6
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/diaids11.mp4",
+   "still": 1.0,
+   "crop": [
+    0,
+    292,
+    720,
+    696
+   ],
+   "t": [
+    24.8,
+    27.62
+   ],
+   "mode": "fit",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "dy": -150
+  },
+  {
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/diaids11.mp4",
+   "still": 1.0,
+   "crop": [
+    0,
+    292,
+    720,
+    696
+   ],
+   "t": [
+    27.62,
+    30.12
+   ],
+   "f": [
+    0.35,
+    0.55
+   ],
+   "z": [
+    1.1,
+    1.2
+   ]
+  },
+  {
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/diaids11.mp4",
+   "still": 1.0,
+   "crop": [
+    0,
+    292,
+    720,
+    696
+   ],
+   "t": [
+    30.12,
+    32.8
+   ],
+   "f": [
+    0.52,
+    0.7
+   ],
+   "z": [
+    1.35,
+    1.5
+   ]
+  },
+  {
+   "t": [
+    32.8,
+    35.6
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60h.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": [
+    35.6,
+    37.0
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x63b.mp4",
+   "ss": 0,
+   "f": [
+    0.45,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    37.0,
+    38.68
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w4.jpg",
+   "f": [
+    0.52,
+    0.5
+   ],
+   "z": [
+    1.05,
+    1.18
+   ]
+  },
+  {
+   "t": [
+    38.68,
+    40.88
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+   "ss": 17.0,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.55,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    40.88,
+    42.92
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w1.jpg",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    42.92,
+    45.8
+   ],
+   "src": "card",
+   "lines": [
+    [
+     "DIANA",
+     830,
+     176,
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Her True Story",
+     948,
+     86,
+     [
+      214,
+      178,
+      84,
+      255
+     ]
+    ],
+    [
+     "In Her Own Words",
+     1046,
+     64,
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg": {
+    "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+    "ss": 22.6,
+    "crop": [
+     148,
+     4,
+     984,
+     712
+    ],
+    "f": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.0,
+     1.06
+    ]
+   },
+   "blur": 10,
+   "dim": 0.38
+  }
+ ],
+ "caps": [
+  [
+   3.22,
+   4.38,
+   "In 1981,"
+  ],
+  [
+   4.38,
+   5.16,
+   "she left one word"
+  ],
+  [
+   5.16,
+   5.9,
+   "out of her"
+  ],
+  [
+   5.9,
+   7.02,
+   "wedding vows."
+  ],
+  [
+   7.02,
+   7.82,
+   "She would not"
+  ],
+  [
+   7.82,
+   9.54,
+   "promise to obey."
+  ],
+  [
+   9.54,
+   10.88,
+   "In 1982,"
+  ],
+  [
+   10.88,
+   11.74,
+   "she gave birth to"
+  ],
+  [
+   11.74,
+   12.28,
+   "Prince William"
+  ],
+  [
+   12.28,
+   13.44,
+   "in a hospital,"
+  ],
+  [
+   13.44,
+   14.62,
+   "not a palace."
+  ],
+  [
+   14.62,
+   15.58,
+   "No future king"
+  ],
+  [
+   15.58,
+   16.36,
+   "had ever been"
+  ],
+  [
+   16.36,
+   16.86,
+   "born in a"
+  ],
+  [
+   16.86,
+   18.28,
+   "hospital before."
+  ],
+  [
+   18.28,
+   19.62,
+   "In 1983,"
+  ],
+  [
+   19.62,
+   20.28,
+   "she broke with"
+  ],
+  [
+   20.28,
+   21.0,
+   "tradition"
+  ],
+  [
+   21.0,
+   21.5,
+   "and took baby"
+  ],
+  [
+   21.5,
+   22.26,
+   "William with her"
+  ],
+  [
+   22.26,
+   23.28,
+   "on a six-week tour"
+  ],
+  [
+   23.28,
+   24.0,
+   "of Australia"
+  ],
+  [
+   24.0,
+   24.8,
+   "and New Zealand."
+  ],
+  [
+   24.8,
+   26.8,
+   "In 1987,"
+  ],
+  [
+   26.8,
+   27.62,
+   "she shook the hand"
+  ],
+  [
+   27.62,
+   28.44,
+   "of a patient"
+  ],
+  [
+   28.44,
+   29.08,
+   "with AIDS,"
+  ],
+  [
+   29.08,
+   30.12,
+   "without gloves,"
+  ],
+  [
+   30.12,
+   30.88,
+   "when many people"
+  ],
+  [
+   30.88,
+   31.7,
+   "were still afraid"
+  ],
+  [
+   31.7,
+   32.8,
+   "to touch them."
+  ],
+  [
+   32.8,
+   33.26,
+   "But her most"
+  ],
+  [
+   33.26,
+   34.22,
+   "rebellious act"
+  ],
+  [
+   34.22,
+   35.6,
+   "was a secret."
+  ],
+  [
+   35.6,
+   37.0,
+   "In 1991,"
+  ],
+  [
+   37.0,
+   37.72,
+   "she recorded"
+  ],
+  [
+   37.72,
+   38.38,
+   "the true story"
+  ],
+  [
+   38.38,
+   39.0,
+   "of her marriage"
+  ],
+  [
+   39.0,
+   39.64,
+   "on tapes,"
+  ],
+  [
+   39.64,
+   40.88,
+   "for a book."
+  ],
+  [
+   40.88,
+   41.36,
+   "The palace"
+  ],
+  [
+   41.36,
+   42.92,
+   "had no idea."
+  ],
+  [
+   42.92,
+   43.64,
+   "Her own words"
+  ],
+  [
+   43.64,
+   44.12,
+   "are in the"
+  ],
+  [
+   44.12,
+   45.8,
+   "link below."
+  ]
+ ]
+}

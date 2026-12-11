@@ -1,0 +1,706 @@
+{
+ "fonts": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/viral/fonts",
+ "fonts2": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/fonts",
+ "cap_size": 84,
+ "name": "B",
+ "out": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/out/B",
+ "total": 53.0,
+ "cta_in": 43.3,
+ "voice": {
+  "file": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/B.mp3"
+ },
+ "music": {
+  "file": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/mus/cand/mx688.mp3",
+  "start": 0,
+  "under": 15
+ },
+ "hook": {
+  "a": 0,
+  "b": 4.76,
+  "lines": [
+   "Princess Diana made",
+   "*top secret tapes*",
+   "nobody was supposed",
+   "to know about"
+  ],
+  "size": 104,
+  "y": 1300
+ },
+ "segs": [
+  {
+   "t": [
+    0.0,
+    2.3
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60h.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": [
+    2.3,
+    4.76
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w4.jpg",
+   "f": [
+    0.52,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.12
+   ]
+  },
+  {
+   "t": [
+    4.76,
+    6.08
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x63a.mp4",
+   "ss": 0,
+   "f": [
+    0.3,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    6.08,
+    8.48
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w1.jpg",
+   "f": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": [
+    8.48,
+    10.68
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w4.jpg",
+   "f": [
+    0.6,
+    0.46
+   ],
+   "z": [
+    1.3,
+    1.45
+   ]
+  },
+  {
+   "t": [
+    10.68,
+    12.68
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w2.jpg",
+   "f": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": [
+    12.68,
+    14.88
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60c.mp4",
+   "ss": 0,
+   "f": [
+    0.62,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    14.88,
+    15.96
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+   "ss": 23.6,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "mode": "fit",
+   "z": [
+    1.0,
+    1.03
+   ],
+   "dy": -150
+  },
+  {
+   "t": [
+    15.96,
+    18.02
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/eng28.mp4",
+   "ss": 3.0,
+   "f": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    18.02,
+    19.06
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/sep.mkv",
+   "ss": 10.4,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.45,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t": [
+    19.06,
+    19.76
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/camil1.mp4",
+   "ss": 2.6,
+   "f": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "t": [
+    19.76,
+    22.2
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/sep.mkv",
+   "ss": 12.4,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.42,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    22.2,
+    24.64
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/img/w1.jpg",
+   "f": [
+    0.32,
+    0.55
+   ],
+   "z": [
+    1.15,
+    1.26
+   ]
+  },
+  {
+   "t": [
+    24.64,
+    27.5
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+   "ss": 16.9,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.55,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    27.5,
+    29.02
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/sep.mkv",
+   "ss": 15.4,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.42,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    29.02,
+    31.34
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/sep.mkv",
+   "ss": 5.6,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.4,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    31.34,
+    33.76
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60g.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    33.76,
+    34.96
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60a.mp4",
+   "ss": 1.0,
+   "f": [
+    0.5,
+    0.35
+   ],
+   "z": [
+    1.1,
+    1.18
+   ]
+  },
+  {
+   "t": [
+    34.96,
+    37.98
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/sep.mkv",
+   "ss": 19.0,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "f": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "t": [
+    37.98,
+    40.42
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/sad18.mp4",
+   "ss": 7.0,
+   "f": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "t": [
+    40.42,
+    43.3
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/short-b1/raw/x60e.mp4",
+   "ss": 0,
+   "f": [
+    0.5,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.1
+   ]
+  },
+  {
+   "t": [
+    43.3,
+    47.26
+   ],
+   "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+   "ss": 20.5,
+   "crop": [
+    148,
+    4,
+    984,
+    712
+   ],
+   "mode": "fit",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "dy": -150
+  },
+  {
+   "t": [
+    47.26,
+    53.0
+   ],
+   "src": "card",
+   "lines": [
+    [
+     "DIANA",
+     830,
+     176,
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ],
+    [
+     "Her True Story",
+     948,
+     86,
+     [
+      214,
+      178,
+      84,
+      255
+     ]
+    ],
+    [
+     "In Her Own Words",
+     1046,
+     64,
+     [
+      255,
+      255,
+      255,
+      255
+     ]
+    ]
+   ],
+   "bg": {
+    "src": "/tmp/claude-0/-home-user-AISalesAgent1/60bc6851-c16b-5b2f-beaa-9c7ccd24f818/scratchpad/nar/doc/book.mkv",
+    "ss": 22.6,
+    "crop": [
+     148,
+     4,
+     984,
+     712
+    ],
+    "f": [
+     0.5,
+     0.42
+    ],
+    "z": [
+     1.0,
+     1.06
+    ]
+   },
+   "blur": 10,
+   "dim": 0.38
+  }
+ ],
+ "caps": [
+  [
+   4.76,
+   6.08,
+   "In 1991,"
+  ],
+  [
+   6.08,
+   7.0,
+   "a friend cycled"
+  ],
+  [
+   7.0,
+   8.02,
+   "into Kensington Palace"
+  ],
+  [
+   8.02,
+   9.06,
+   "with a tape recorder"
+  ],
+  [
+   9.06,
+   9.52,
+   "hidden in"
+  ],
+  [
+   9.52,
+   10.68,
+   "his briefcase."
+  ],
+  [
+   10.68,
+   11.46,
+   "His name was"
+  ],
+  [
+   11.46,
+   12.68,
+   "James Colthurst,"
+  ],
+  [
+   12.68,
+   13.26,
+   "and he brought her"
+  ],
+  [
+   13.26,
+   14.1,
+   "questions from"
+  ],
+  [
+   14.1,
+   14.88,
+   "a royal writer,"
+  ],
+  [
+   14.88,
+   15.96,
+   "Andrew Morton."
+  ],
+  [
+   15.96,
+   16.82,
+   "Diana answered"
+  ],
+  [
+   16.82,
+   18.02,
+   "every one."
+  ],
+  [
+   18.02,
+   19.06,
+   "Her marriage."
+  ],
+  [
+   19.06,
+   19.76,
+   "Camilla."
+  ],
+  [
+   19.76,
+   20.34,
+   "The loneliness"
+  ],
+  [
+   20.34,
+   21.08,
+   "behind the"
+  ],
+  [
+   21.08,
+   22.2,
+   "palace walls."
+  ],
+  [
+   22.2,
+   23.26,
+   "Then he cycled out"
+  ],
+  [
+   23.26,
+   24.64,
+   "with the tapes."
+  ],
+  [
+   24.64,
+   26.34,
+   "In June 1992,"
+  ],
+  [
+   26.34,
+   26.86,
+   "Morton's book"
+  ],
+  [
+   26.86,
+   27.5,
+   "came out,"
+  ],
+  [
+   27.5,
+   28.14,
+   "and the palace"
+  ],
+  [
+   28.14,
+   29.02,
+   "was stunned."
+  ],
+  [
+   29.02,
+   29.94,
+   "Where did the"
+  ],
+  [
+   29.94,
+   31.34,
+   "secrets come from?"
+  ],
+  [
+   31.34,
+   32.22,
+   "The palace denied"
+  ],
+  [
+   32.22,
+   32.72,
+   "that Diana"
+  ],
+  [
+   32.72,
+   33.76,
+   "had helped."
+  ],
+  [
+   33.76,
+   34.96,
+   "So did Diana."
+  ],
+  [
+   34.96,
+   36.08,
+   "Six months later,"
+  ],
+  [
+   36.08,
+   36.86,
+   "Charles and Diana"
+  ],
+  [
+   36.86,
+   37.98,
+   "separated."
+  ],
+  [
+   37.98,
+   39.1,
+   "Five years later,"
+  ],
+  [
+   39.1,
+   40.42,
+   "the truth came out."
+  ],
+  [
+   40.42,
+   41.46,
+   "The secrets had come"
+  ],
+  [
+   41.46,
+   43.3,
+   "from Diana herself."
+  ],
+  [
+   43.3,
+   44.08,
+   "Morton published"
+  ],
+  [
+   44.08,
+   44.88,
+   "the book again,"
+  ],
+  [
+   44.88,
+   45.58,
+   "this time with"
+  ],
+  [
+   45.58,
+   47.26,
+   "Diana's own words."
+  ],
+  [
+   51.06,
+   53.0,
+   "The link is below."
+  ]
+ ]
+}
