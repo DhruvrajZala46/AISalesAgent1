@@ -238,7 +238,7 @@ rights: each video's `SOURCES-LOG.md`.
 | 08:38 | New board "Princess Diana Rare Photos" | - | board `268175421500643869` |
 | 08:39 | B. "Rare Photo of Princess Diana With the Little Girl She Called Her Daughter (India, 1992)", 2:3 picture pin, link lnk.bio | Princess Diana Rare Photos | `268175352809101897` |
 | 11:53 | A. "Princess Diana's Revenge Dress Sold for $7.2 Million at Sotheby's", video pin (720p copy, 0.98 MB, cover at 2 s), link lnk.bio | Princess Diana Stories | `268175352809105642` |
-| later today | C. Camilla quote, 2:3 picture pin | Diana quotes | pending |
+| 16:46 | C. "Princess Diana Quote: “There Were Three of Us in This Marriage” (1995)", 2:3 picture pin (Panorama still with the quote), link lnk.bio | Diana quotes | `268175352809113787` |
 
 **Facebook:** the owner posts A, B and D with the captions in `facebook.md`, at the YouTube times.
 
