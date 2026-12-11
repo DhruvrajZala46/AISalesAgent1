@@ -1,4 +1,27 @@
-# HANDOFF - read this first in a new chat (written 18 Oct 2026)
+# HANDOFF - read this first in a new chat (written 18 Oct 2026; section 0 updated 11 Dec 2026)
+
+## 0. Latest state (11 Dec 2026): read this first
+
+Sections 1-5 below are history from Oct 2026, from another branch and an older channel name. Today:
+
+- **Channel and branch:** The Classy Elegance (@TheClassyElegance); branch `claude/tender-wozniak-9b5a10`.
+- **The owner's goal:** 10M views and 100,000 clicks to Andrew Morton's "Diana: Her True Story - In Her Own Words"
+  (lnk.bio/TheClassyElegance, button 1).
+- **Last delivered:** `videos/diana-three-of-us/`, "Diana on Camilla". It is a 21 s reel in Facebook and YouTube versions,
+  waiting for "ship it, or change it?". Its README holds the posting package and the 30-day plan (2 new reels a day,
+  measured at 24 h and 72 h).
+- **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.
+  - The YouTube copy had 10,654 views in 11 h.
+  - Facebook was weak: it was a duplicate of a viral reel. The lesson is in that README's section 9 and in
+    `workflow/LEARNINGS.md`.
+- **Still asked of the owner:**
+  - Facebook Insights for that reel: views, 3-second views, average watch time and link clicks.
+  - The Page's follower count.
+- **Rules in force:**
+  - Real footage only: no AI voice or picture.
+  - The CTA wording rules and the Amazon disclosure, as in the posting package.
+  - YouTube uploads go up Private first, for the copyright check.
+  - Never commit media, keys or cookies.
 
 This file carries the full history of the previous chat (Oct 2026) so a new chat can continue without it.
 Branch: `claude/youtube-channel-analysis-lghfsv`. The channel's YouTube name is **Classy Academy** (@ClassyAcademy).
