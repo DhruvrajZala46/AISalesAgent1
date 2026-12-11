@@ -1,19 +1,37 @@
-# Three narrated Diana story reels in the 10M+ AI-voice format (built 11 Dec 2026, for Sun 13 Dec)
+# Three narrated Diana story reels in the 10M+ AI-voice format (built 11 Dec 2026, posted Fri 11 - Sat 12 Dec)
 
 **The owner's ask:** three more reels that copy a format already proven to reach millions: the same hook, the same
 kind of pictures, a voice, music, the right text and length. Each must end by selling our link. The owner said:
 "I AM NOT AGAINST AI VOICE... I JUST CARE ABOUT HOW WE CAN COPY... FORMAT WHICH REALLY BRINGS MILLIONS FOR OTHERS".
 
-**Status:** built and checked. Waiting for "ship it, or change it?". Nothing is uploaded yet.
+**Status:** scheduled on YouTube on 11 Dec at 17:45 UTC (Private, each with a publish time). The owner posts them on
+Facebook at the same times.
 
-| Sun 13 Dec (proposed) | Reel | Copies the format of | YouTube | Facebook (the owner posts) |
+| Goes public | Reel | Copies the format of | YouTube (Private until then) | Facebook (the owner posts) |
 |---|---|---|---|---|
-| 12:00 UTC = 7:00 am ET | **A.** "Diana nearly called off her wedding because of a single bracelet" (58.6 s) | Royal News, 10.65M | not yet | `final_fb.mp4` of A |
-| 17:30 UTC = 12:30 pm ET | **B.** "Princess Diana made top secret tapes nobody was supposed to know about" (53.0 s) | The Private Circle, 21.2M | not yet | `final_fb.mp4` of B |
-| 21:00 UTC = 4:00 pm ET | **C.** "Princess Diana's most rebellious acts" (45.8 s) | The British Royal Family, 23.4M | not yet | `final_fb.mp4` of C |
+| Fri 11 Dec 7:30 pm ET = 00:30 UTC Sat = 6:00 am India Sat | **C.** "Princess Diana's most rebellious acts" (45.8 s) | The British Royal Family, 23.4M | `1piaOVw3Sxs` | `final_fb.mp4` of C |
+| Fri 11 Dec 9:30 pm ET = 02:30 UTC Sat = 8:00 am India Sat | **B.** "Princess Diana made top secret tapes nobody was supposed to know about" (53.0 s) | The Private Circle, 21.2M | `41EIlOWHGo0` | `final_fb.mp4` of B |
+| Sat 12 Dec 10:00 am ET = 15:00 UTC = 8:30 pm India | **A.** "Diana nearly called off her wedding because of a single bracelet" (58.6 s) | Royal News, 10.65M | `JghdH8A-5eQ` | `final_fb.mp4` of A |
 
-The slots are the ones we use every day (coffee, lunch and the afternoon break for American women, our main viewers).
-Sunday 13 Dec is empty. Saturday 12 Dec has the three Panorama reels (`../panorama-reels/`).
+**Why these times.** The owner, 11 Dec: "don't wait for 13 Dec... schedule from now to tomorrow... volume negates
+luck". These are the three slots we use every day (US Eastern evenings and mid-morning) that were still free between now
+and the end of Saturday.
+- **C goes first** because it copies the biggest winner (23.4M).
+- **A waits for Saturday morning**, so it doesn't follow today's wedding Short ("a lamb to the slaughter", 4:00 pm ET)
+  with a second wedding story.
+- **Each reel still gets at least 2 hours alone.**
+
+**Everything that goes public from now to the end of Saturday:**
+
+| UTC | US Eastern | India | Short | YouTube |
+|---|---|---|---|---|
+| Fri 21:00 | Fri 4:00 pm | Sat 2:30 am | Her wedding: "a lamb to the slaughter" (`../wedding-lamb-to-the-slaughter/`) | `BhFwrEjMNiU` |
+| Sat 00:30 | Fri 7:30 pm | Sat 6:00 am | **C.** Her most rebellious acts | `1piaOVw3Sxs` |
+| Sat 02:30 | Fri 9:30 pm | Sat 8:00 am | **B.** The secret tapes | `41EIlOWHGo0` |
+| Sat 12:00 | Sat 7:00 am | Sat 5:30 pm | "A queen of people's hearts" (`../panorama-reels/`) | `WK1reNYwupQ` |
+| Sat 15:00 | Sat 10:00 am | Sat 8:30 pm | **A.** The bracelet | `JghdH8A-5eQ` |
+| Sat 17:30 | Sat 12:30 pm | Sat 11:00 pm | "The enemy was my husband's department" (`../panorama-reels/`) | `89oLKO-c1cw` |
+| Sat 21:00 | Sat 4:00 pm | Sun 2:30 am | Charles as King (`../panorama-reels/`) | `wYrLfrTzV0M` |
 
 Each reel's folder has `youtube.json` (title, description, tags, publish time), `spec.json` (every shot and caption)
 and `SOURCES-LOG.md` (every picture, sound and its rights):
@@ -166,8 +184,8 @@ Times are from the finished reels. Every word was checked by speech recognition 
 
 ## 6. Posting package
 
-**Facebook.** Post each reel at the time it goes public on YouTube, with its `final_fb.mp4`. Post the first comment
-straight away and pin it.
+**Facebook.** Post each reel at the time it goes public on YouTube, with its `final_fb.mp4`. C and B go out early
+morning in India, so schedule them in Meta Business Suite. Post the first comment straight away and pin it.
 
 The first comment (the same under all three; pin it):
 ```
@@ -176,7 +194,7 @@ The first comment (the same under all three; pin it):
 As an Amazon Associate I earn from qualifying purchases.
 ```
 
-A (7:00 am ET):
+A (Sat 10:00 am ET = 8:30 pm India):
 ```
 Diana nearly called off her wedding because of a single bracelet 🤍
 
@@ -187,7 +205,7 @@ Two weeks before the wedding, she opened a parcel at Buckingham Palace. Inside w
 As an Amazon Associate I earn from qualifying purchases.
 ```
 
-B (12:30 pm ET):
+B (Fri 9:30 pm ET = Sat 8:00 am India):
 ```
 Princess Diana made top secret tapes nobody was supposed to know about.
 
@@ -198,7 +216,7 @@ In 1991 a friend cycled into Kensington Palace with a tape recorder hidden in hi
 As an Amazon Associate I earn from qualifying purchases.
 ```
 
-C (4:00 pm ET):
+C (Fri 7:30 pm ET = Sat 6:00 am India):
 ```
 Princess Diana's most rebellious acts 👑
 

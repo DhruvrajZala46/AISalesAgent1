@@ -21,6 +21,13 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   - 17:30 UTC: "the enemy was my husband's department" (`videos/diana-the-enemy/`), YouTube `89oLKO-c1cw`.
   - 21:00 UTC: Charles as King (`videos/diana-charles-king/`), YouTube `wYrLfrTzV0M`.
   - The owner posts them on Facebook with the captions in that README.
+- **Also scheduled, Fri night - Sat 12 Dec:** three AI-narrated story reels that copy the format of three royal
+  Shorts with 10M+ views (`videos/story-reels/README.md`, which also has the full two-day timeline):
+  - 00:30 UTC Sat (Fri 7:30 pm ET): C, "Princess Diana's most rebellious acts" (`videos/diana-rebellious-acts/`),
+    YouTube `1piaOVw3Sxs`.
+  - 02:30 UTC Sat (Fri 9:30 pm ET): B, the secret tapes (`videos/diana-secret-tapes-story/`), YouTube `41EIlOWHGo0`.
+  - 15:00 UTC Sat (10:00 am ET): A, the "G and F" bracelet (`videos/diana-bracelet-g-and-f/`), YouTube `JghdH8A-5eQ`.
+  - The owner moved them up from Sun 13 Dec ("volume negates luck"). Sunday 13 Dec is empty.
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000
   views). The 30-day plan (2 new reels a day) is in `videos/diana-three-of-us/README.md`, section 9.
 - **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.
@@ -31,7 +38,9 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   - Facebook Insights for that reel: views, 3-second views, average watch time and link clicks.
   - The Page's follower count.
 - **Rules in force:**
-  - Real footage only: no AI voice or picture.
+  - Real footage only: no AI pictures. An AI voice is allowed: the owner, 11 Dec, "I AM NOT AGAINST AI VOICE... I JUST
+    CARE ABOUT HOW WE CAN COPY... FORMAT WHICH REALLY BRINGS MILLIONS FOR OTHERS". The 10M+ royal story Shorts all
+    use one.
   - The CTA wording rules and the Amazon disclosure, as in the posting package.
   - YouTube uploads go up Private first, for the copyright check.
   - Never commit media, keys or cookies.
