@@ -47,6 +47,11 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   Princess Diana"). The Camilla half is left out (a clip called misleading and deleted; no mockery is a channel rule).
   The contrast is hats and gloves: she took off her gloves to hold people's hands. Payoff: her secret tapes and the
   CTA. Proposed slot: Tue 15 Dec, 12:00 UTC.
+- **Built 12 Dec, not uploaded:** "Princess Diana's wedding dress, years after she was gone"
+  (`videos/diana-wedding-dress-after/`), our version of a 34.6M-play Instagram reel (the dress "after", then the same
+  dress on 29 July 1981). "After" film: the Diana exhibition in the Althorp documentary; 1981: the BBC wedding film
+  and PBS. Payoff: her secret tapes and the CTA. Proposed slot: Wed 16 Dec, 12:00 UTC. The owner asked for this one
+  reel only: no new topics without being asked.
 - **New owner rules (12 Dec):** no "The Classy Elegance" logo on reels (`"watermark": false` in each spec), and every
   caption opens with a hook line that makes people tap "…more".
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000

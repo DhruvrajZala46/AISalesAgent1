@@ -1,0 +1,31 @@
+{
+  "copies": "Instagram reel 'Princess Diana wedding dress after she passed away' (@historyoverdosed; owner's screenshot: 34,610,864 plays, 1,359,327 likes), itself a copy of the 6.9M YouTube Short g9RsoBXtu_8 (Royal Princess, Apr 2023). Same hook and body: the dress after she was gone, then the same dress on 29 July 1981. Other takes, our words, layout, music and payoff.",
+  "source": "alt_: 'Secrets of Althorp: The Spencers' (archive.org item secrets-of-althorp-the-spencers-full-documentary_202507, 640x360, scaled to 1920x1080 when cut), its exhibition sequence. rw_: 'Princess Diana: The Royal Wedding, 1981' (archive.org item princess-diana-the-royal-wedding-full-video, 1920x1080), the BBC film of the day. pbs_: PBS 'In Their Own Words: Princess Diana' (2017, archive.org item in-their-own-words-princess-diana). Times are seconds in those files; every shot is one take, checked for cuts and burned-in text.",
+  "music": "Mixkit track 594, 'River Flow' by Eugenio Mininni, from 5.5 s (it fades in from silence); https://assets.mixkit.co/music/594/594.mp3; Mixkit Stock Music Free License.",
+  "watermark": false,
+  "shots": [
+    {"seg": "alt_3751.00.mp4", "seg_start": 3751.00, "a": 3751.85, "b": 3754.15, "x": 240, "what": "after: the wedding dress alone on its stand, veil and train, in a dark exhibition room"},
+    {"seg": "alt_3745.80.mp4", "seg_start": 3745.80, "a": 3749.40, "b": 3751.60, "x": 240, "what": "after: close on the lace and sequins of the bodice"},
+    {"seg": "alt_3758.10.mp4", "seg_start": 3758.10, "a": 3759.10, "b": 3760.50, "x": 240, "what": "after: visitors stand in front of the dress"},
+    {"seg": "rw_430.00.mp4", "seg_start": 430.00, "a": 431.00, "b": 434.00, "x": 240, "what": "29 Jul 1981: Diana steps out of the Glass Coach at St Paul's, her bridesmaid holding the train"},
+    {"seg": "rw_450.44.mp4", "seg_start": 450.44, "a": 451.44, "b": 454.64, "x": 0, "what": "29 Jul 1981: the 25-foot train across the cathedral steps"},
+    {"seg": "rw_485.00.mp4", "seg_start": 485.00, "a": 486.00, "b": 489.20, "x": 240, "what": "29 Jul 1981: up the aisle on her father's arm, seen from above"},
+    {"seg": "pbs_877.30.mp4", "seg_start": 877.30, "a": 878.30, "b": 881.10, "x": 240, "what": "29 Jul 1981: at the altar, the train down the steps"},
+    {"seg": "pbs_866.30.mp4", "seg_start": 866.30, "a": 867.30, "b": 870.30, "x": 240, "what": "29 Jul 1981: Diana smiling beside Charles"},
+    {"seg": "pbs_908.40.mp4", "seg_start": 908.40, "a": 909.40, "b": 914.60, "x": 240, "what": "29 Jul 1981: Diana's face under the veil, smiling (payoff)"}
+  ],
+  "texts": [
+    {"in": 0.0, "out": 26.32, "above": true, "size": 48, "cy": 330, "wght": 700,
+     "lines": ["Princess Diana's wedding dress,", "years after she was gone 🤍"]},
+    {"in": 0.0, "out": 5.92, "size": 46, "cy": 1185, "wght": 700, "stroke": 2,
+     "lines": ["(years later)"]},
+    {"in": 5.92, "out": 21.12, "size": 46, "cy": 1185, "wght": 700, "stroke": 2,
+     "lines": ["(29 July 1981)"]},
+    {"in": 21.12, "out": 26.32, "size": 48, "dim": 0.5, "fade": 0.3, "cy": 1075,
+     "lines": ["She wore it at 20.", "Years later, she told her", "whole story on secret tapes."],
+     "credit": "for Andrew Morton's book (1991)"}
+  ],
+  "cta_in": 21.92,
+  "music_start": 5.5,
+  "fade_out": 1.2
+}
