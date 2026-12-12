@@ -1,0 +1,123 @@
+{
+  "copies": "itsroyalty26 on Instagram, '750 Million people watched the wedding of Princess Diana (1981) / 2.5 Billion people watched the funeral of Princess Diana (1997)' (owner: 21M views; 2.1M likes, 2,725 comments, 2,696 shares on the owner's screenshot). Same hook and body; other takes of the same moments, our words, layout, music and payoff.",
+  "source": "PBS, 'In Their Own Words: Princess Diana' (2017): archive.org item in-their-own-words-princess-diana, 1920x1080, 23.976 fps. Times are seconds in that file; every shot is one take, checked for cuts and burned-in text.",
+  "music": "Mixkit track 520, 'Ode to Loneliness' by Diego Nava, from 0.56 s; https://assets.mixkit.co/music/520/520.mp3; Mixkit Stock Music Free License. Its phrases start at 8.0 and 16.0 s, which is 7.44 and 15.44 s in the reel: the two cuts.",
+  "shots": [
+    {
+      "seg": "seg_919.25.mp4",
+      "seg_start": 919.25,
+      "a": 920.25,
+      "b": 922.69,
+      "x": 120,
+      "what": "hook: Diana and Charles on the Buckingham Palace balcony, wedding day, 29 Jul 1981 (ends before the doc's text fades in at 922.8)"
+    },
+    {
+      "seg": "seg_793.10.mp4",
+      "seg_start": 793.1,
+      "a": 794.1,
+      "b": 796.7,
+      "x": 240,
+      "what": "wedding: the crowd around the Victoria Memorial and down The Mall, from the palace roof (ends before the doc's label at ~798)"
+    },
+    {
+      "seg": "seg_845.30.mp4",
+      "seg_start": 845.3,
+      "a": 846.3,
+      "b": 848.7,
+      "x": 240,
+      "what": "wedding: the crowd waving Union flags"
+    },
+    {
+      "seg": "seg_2941.25.mp4",
+      "seg_start": 2941.25,
+      "a": 2942.25,
+      "b": 2944.05,
+      "x": 240,
+      "what": "funeral: The Mall from above, lined with people as the hearse passes, 6 Sep 1997"
+    },
+    {
+      "seg": "seg_2954.05.mp4",
+      "seg_start": 2954.05,
+      "a": 2955.05,
+      "b": 2956.65,
+      "x": 240,
+      "what": "funeral: a policewoman in tears"
+    },
+    {
+      "seg": "seg_2957.20.mp4",
+      "seg_start": 2957.2,
+      "a": 2958.2,
+      "b": 2959.68,
+      "x": 120,
+      "what": "funeral: two women crying at the railings"
+    },
+    {
+      "seg": "seg_2864.50.mp4",
+      "seg_start": 2864.5,
+      "a": 2865.5,
+      "b": 2867.1,
+      "x": 240,
+      "what": "funeral week: the sea of flowers at the palace gates, from above"
+    },
+    {
+      "seg": "seg_2904.75.mp4",
+      "seg_start": 2904.75,
+      "a": 2905.75,
+      "b": 2907.27,
+      "x": 240,
+      "what": "funeral: the coffin carried by Welsh Guards inside Westminster Abbey, from above"
+    },
+    {
+      "seg": "seg_3105.50.mp4",
+      "seg_start": 3105.5,
+      "a": 3106.5,
+      "b": 3110.9,
+      "x": 400,
+      "what": "payoff: Diana laughing, 1990s"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 7.44,
+      "size": 56,
+      "cy": 1000,
+      "lines": [
+        "750 million people",
+        "watched her wedding 🤍"
+      ],
+      "credit": "Princess Diana, 29 July 1981",
+      "wght": 700,
+      "stroke": 2
+    },
+    {
+      "in": 7.44,
+      "out": 15.44,
+      "size": 56,
+      "cy": 1000,
+      "lines": [
+        "2.5 billion people",
+        "watched her funeral 🕊"
+      ],
+      "credit": "6 September 1997",
+      "wght": 700,
+      "stroke": 2
+    },
+    {
+      "in": 15.44,
+      "out": 19.84,
+      "size": 50,
+      "dim": 0.5,
+      "fade": 0.35,
+      "lines": [
+        "Six years before,",
+        "she had secretly recorded",
+        "her own story."
+      ],
+      "credit": "on tape, for Andrew Morton's book (1991)"
+    }
+  ],
+  "cta_in": 16.44,
+  "music_start": 0.56,
+  "fade_out": 1.2
+}

@@ -37,6 +37,10 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   - 21:00 UTC: 3, "Diana on the difference between her two boys", the 7.6M moment, from the same film
     (`videos/diana-will-of-his-own/`), YouTube `5O8friBQGVU`.
   - Reserve: "Like all men" (`videos/diana-like-all-men/`), built, waiting for the owner's ear check of the words.
+- **Built 12 Dec, not uploaded:** "750 million watched her wedding, 2.5 billion watched her funeral", our version of
+  a 21M Instagram reel the owner found (`videos/diana-750-million/`). It is a new cut from the PBS film: no shot,
+  words or sound in common with the original. It ends on her secret tapes and the CTA. It waits for the owner's
+  "ship it" and the decision on a CTA for a funeral reel (README section 7). Proposed slot: Mon 14 Dec, 12:00 UTC.
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000
   views). The 30-day plan (2 new reels a day) is in `videos/diana-three-of-us/README.md`, section 9.
 - **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.
