@@ -1,0 +1,14 @@
+{
+  "source": "British Movietone (AP Archive), 'Prince William at six months - 1982', YouTube g38V3mIITTI: the owner's 720p video file joined with the sound of the 360p file (same upload, same length 359.52 s). One take, 143.80-160.70 s.",
+  "crop": [170, 18, 936, 702],
+  "pic_y": 440,
+  "cuts": [{"a": 143.80, "b": 160.70}],
+  "subs": [
+    [10.62, 12.20, "Press: he’s a bit dumb"],
+    [12.36, 13.62, "Diana: like all men"],
+    [13.62, 15.00, "(everyone laughs)"]
+  ],
+  "hook": ["The press called baby", "William ‘a bit dumb’"],
+  "cta_in": 12.36,
+  "fade_out": 0.5
+}

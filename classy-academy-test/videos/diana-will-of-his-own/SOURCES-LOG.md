@@ -1,0 +1,24 @@
+# SOURCES-LOG - "Diana on the difference between her two boys" (ITN, 1985)
+
+Read 11-12 Dec 2026. One row per asset seen or heard. Media files stay outside the repo.
+
+| # | In our video | Line it sits under | What it shows | Where we got it (exact URL) | Original creator / rights holder | How the original was found | Licence or permission basis | Commercial use on monetised YouTube / Facebook? | Edit / crop allowed? | Attribution required? | Evidence | Decision | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 0:00.00-0:31.20 | all | Diana answering Sir Alastair Burnet; ITN's own edit cuts to Burnet at 0:00.78 and back to Diana at 0:04.06 | ITN, "Charles and Diana's Intimate Interview (1985) \| Marriage, Family and Royal Life", Frontline by ITN on YouTube, `Xfwx72705G0`, at 3:30.30-4:01.50 (the owner's 720p file of it) | ITN (Independent Television News) | The 7.6M Short `bhFmBHSaGqs` (Frontline by ITN's own) found in the owner's file by sound: the same offset (210.65 s) in all 19 windows | None | unknown | unknown | unknown | - | **unresolved** - owner decides | One piece, in ITN's order; we add no cut. It ends before Burnet's next question (4:01.84). ITN's logo is kept. |
+| 2 | 0:00.10-0:31.20 | Q: "And do you find already that Prince William has a will of his own?" Diana: "Well, he certainly does. I mean, he's a typical three-year-old, ... and very enthusiastic about things, pushes himself right into it. He's not at all shy, and very polite, ... Whereas perhaps Harry is more quiet and just watches. Whether he copies William, we wait and see, but he's certainly a different character altogether." | White subtitles, our own render (Montserrat ExtraBold Italic, black outline) | Montserrat (SIL OFL 1.1), https://github.com/google/fonts | Julieta Ulanovsky et al. | - | OFL | yes | yes | no | Whisper and two neutral Gemini runs agree on every subtitled word; Whisper hears them again on the finished reel. The words match HELLO!'s report of the answer (row 6). | **cleared** | Two phrases where the hearings disagree are not subtitled: after "three-year-old" ("'cause I work / I've worked with three-year-olds") and after "very polite" ("extraordinary / extraordinarily enough"). The filler "um" after "Whereas" is dropped. Nothing is added. |
+| 3 | 0:00.57-0:04.23 | label "Diana on the difference / between her two boys" | Red label, our own words and render | Montserrat as row 2 | The Classy Elegance; the idea is the 7.6M Short's title, "Princess Diana Reveals the Difference Between William and Harry (1985)" | The proof for this reel | ours + OFL | yes | yes | no | - | **cleared** | |
+| 4 | 0:20.35-0:31.20 | label "Read her own words / link in comments ↓" (Facebook) or "Read her own words / tap our name ↓" (YouTube) | Red label, our own words and render; the arrow is drawn | Montserrat as row 2 | The Classy Elegance | - | ours + OFL | yes | yes | no | - | **cleared** | Comes in as she turns to Harry, "Whereas perhaps Harry...". |
+| 5 | 0:00.00-0:31.20 | - | "The Classy Elegance" watermark, above the picture | Our own text | The Classy Elegance | - | ours | yes | yes | no | - | **cleared** | |
+| 6 | - | - | The interview's date and Diana's answer | The Spectator, 26 Oct 1985, p.37: https://archive.spectator.co.uk/article/26th-october-1985/37/television ; HELLO!, Dec 2022: https://www.hellomagazine.com/healthandbeauty/mother-and-baby/20221214159603/princess-diana-compares-prince-harry-to-prince-william/ ; The News (Pakistan): https://www.thenews.com.pk/latest/1025319-when-princess-diana-called-prince-william-not-at-all-shy and https://www.thenews.com.pk/latest/1225750-princess-dianas-words-about-prince-harry-a-different-character-altogether | - | - | - | - | - | - | The Spectator dates the broadcast to Sunday 20 Oct 1985 ("last Sunday"). HELLO! and The News report the question and her answer. | **facts checked** | We do not name the room or the palace: no source found. |
+| 7 | 0:00.00-0:31.20 | - | The clip's own sound; no music, no voice-over | as row 1 | as row 1 | - | - | - | - | - | - | - | Set to -14 LUFS (measured -14.1, peak -1.4 dBFS), fading out over the last 0.5 s. No AI anywhere. |
+
+## What the owner decides before posting
+
+1. **The footage is ITN's** and we hold no licence. The 7.6M Short is **ITN's own**, of this exact answer, so a Content
+   ID claim is very likely. YouTube goes up **Private with a publish time**, so Studio shows any claim first. If it is
+   blocked worldwide, don't publish it.
+2. **This moment already went viral on YouTube** (7.6M, ITN's own Short). Our rule in `workflow/LEARNINGS.md` says never
+   to repost a viral clip on the platform where it went viral. The approved plan chose YouTube-proven moments; ours is
+   our own cut from ITN's full film. It is the owner's call.
+3. **Facebook:** not checked (no tool to search Facebook reels this week). If the owner has seen it there, skip the
+   Facebook post.

@@ -1,0 +1,31 @@
+{
+  "source": "ITN, 'Charles and Diana's Intimate Interview (1985) | Marriage, Family and Royal Life', Frontline by ITN on YouTube (Xfwx72705G0): the owner's 720p file, 2704.7 s. One piece, 210.30-241.50 s (Diana, cut to Sir Alastair Burnet at 211.08, back to Diana at 214.36; his next question starts at 241.84).",
+  "crop": [164, 2, 944, 708],
+  "pic_y": 440,
+  "cuts": [{"a": 210.30, "b": 241.50}],
+  "subs": [
+    [0.10, 1.75, "Q: And do you find already"],
+    [1.75, 3.90, "that Prince William"],
+    [3.90, 5.70, "has a will of his own?"],
+    [6.15, 7.65, "Well, he certainly does."],
+    [7.75, 8.80, "I mean, he’s a typical"],
+    [8.80, 9.58, "three-year-old,"],
+    [12.05, 13.20, "and very enthusiastic"],
+    [13.20, 14.15, "about things,"],
+    [14.20, 14.90, "pushes himself"],
+    [14.90, 16.00, "right into it."],
+    [16.15, 17.65, "He’s not at all shy,"],
+    [17.70, 19.00, "and very polite,"],
+    [20.35, 22.50, "Whereas perhaps Harry"],
+    [22.50, 24.35, "is more quiet"],
+    [24.35, 25.50, "and just watches."],
+    [25.50, 26.45, "Whether he copies"],
+    [26.45, 28.40, "William, we wait and see,"],
+    [28.45, 29.30, "but he’s certainly"],
+    [29.30, 29.92, "a different character"],
+    [29.92, 31.20, "altogether."]
+  ],
+  "hook": ["Diana on the difference", "between her two boys"],
+  "cta_in": 20.35,
+  "fade_out": 0.5
+}

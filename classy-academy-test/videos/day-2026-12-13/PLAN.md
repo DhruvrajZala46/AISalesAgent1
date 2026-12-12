@@ -1,4 +1,7 @@
-# Sunday 13 December 2026: the plan for three reels (proposed 11 Dec, waiting for "ship it, or change it?")
+# Sunday 13 December 2026: the plan for three reels (proposed 11 Dec, approved: "yes yes...")
+
+**Built and scheduled on 12 Dec: see `README.md` in this folder** (the lineup after the checks of section 4, the ids and
+the posting package). Reel 2 is the 18.0M moment and Reel 3 the 7.6M one; the 11.1M one waits for the owner's ear check.
 
 The owner's ask: "for day after tomorrow, 3 reels... you tell me your idea... highest chances of hitting our goal
 early... no guess... explain me plan how what why".

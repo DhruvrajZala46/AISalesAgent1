@@ -1,6 +1,6 @@
-# HANDOFF - read this first in a new chat (written 18 Oct 2026; section 0 updated 11 Dec 2026)
+# HANDOFF - read this first in a new chat (written 18 Oct 2026; section 0 updated 12 Dec 2026)
 
-## 0. Latest state (11 Dec 2026): read this first
+## 0. Latest state (12 Dec 2026): read this first
 
 Sections 1-5 below are history from Oct 2026, from another branch and an older channel name. Today:
 
@@ -27,7 +27,16 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
     YouTube `1piaOVw3Sxs`.
   - 02:30 UTC Sat (Fri 9:30 pm ET): B, the secret tapes (`videos/diana-secret-tapes-story/`), YouTube `41EIlOWHGo0`.
   - 15:00 UTC Sat (10:00 am ET): A, the "G and F" bracelet (`videos/diana-bracelet-g-and-f/`), YouTube `JghdH8A-5eQ`.
-  - The owner moved them up from Sun 13 Dec ("volume negates luck"). Sunday 13 Dec is empty.
+  - The owner moved them up from Sun 13 Dec ("volume negates luck").
+- **Scheduled for Sun 13 Dec** (plan `videos/day-2026-12-13/PLAN.md`, approved; built, checked and logged in
+  `videos/day-2026-12-13/README.md`, which has the posting package):
+  - 12:00 UTC: 1, "Princess Diana before Charles commented on her body...", the copy of a 7.4M Short, ending on her own
+    words from the book (`videos/diana-before-he-commented/`), YouTube `gvPZ3LqLk1E`.
+  - 17:30 UTC: 2, "Diana's clever trick to get Harry back", the 18.0M moment, our own cut from ITN's 1985 film
+    (`videos/diana-too-heavy/`), YouTube `HKadAvCtv5A`.
+  - 21:00 UTC: 3, "Diana on the difference between her two boys", the 7.6M moment, from the same film
+    (`videos/diana-will-of-his-own/`), YouTube `5O8friBQGVU`.
+  - Reserve: "Like all men" (`videos/diana-like-all-men/`), built, waiting for the owner's ear check of the words.
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000
   views). The 30-day plan (2 new reels a day) is in `videos/diana-three-of-us/README.md`, section 9.
 - **Before it:** `videos/copy-19m-diana-admitted-it/`, the copy of wedotv UK's 19M reel.

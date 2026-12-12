@@ -1,0 +1,120 @@
+{
+  "copies": "VfhtIGMFNpQ, 'princess diana before charles commented on her body...' (7.4M views): the same hook text and look; real film instead of photos; our payoff is her own words.",
+  "source": "PBS, 'In Their Own Words: Princess Diana' (2017): archive.org item in-their-own-words-princess-diana, 1920x1080, 23.976 fps. Times are seconds in that file; every shot is one take, checked for cuts.",
+  "music": "Mixkit track 168, 'Staring at the Night Sky' by Alejandro Magaña (A. M.), from 0 s; https://assets.mixkit.co/music/168/168.mp3; Mixkit Stock Music Free License.",
+  "shots": [
+    {
+      "seg": "seg_746.5.mp4",
+      "seg_start": 746.5,
+      "a": 748.05,
+      "b": 749.65,
+      "x": 300,
+      "what": "before: close-up, purple jumper, smiling, 1980"
+    },
+    {
+      "seg": "seg_608.5.mp4",
+      "seg_start": 608.5,
+      "a": 610.3,
+      "b": 611.9,
+      "x": 80,
+      "what": "before: Diana with friends in the street, blue jumper, 1980"
+    },
+    {
+      "seg": "seg_766.5.mp4",
+      "seg_start": 766.5,
+      "a": 768.0,
+      "b": 769.6,
+      "x": 240,
+      "what": "before: black and white, hand on her chin, 1980"
+    },
+    {
+      "seg": "seg_656.5.mp4",
+      "seg_start": 656.5,
+      "a": 658.4,
+      "b": 660.0,
+      "x": 240,
+      "what": "before: engagement day with Charles, Buckingham Palace garden, 24 Feb 1981"
+    },
+    {
+      "seg": "seg_854.5.mp4",
+      "seg_start": 854.5,
+      "a": 856.3,
+      "b": 857.8,
+      "x": 340,
+      "what": "after: wedding day, 29 Jul 1981"
+    },
+    {
+      "seg": "seg_868.0.mp4",
+      "seg_start": 868.0,
+      "a": 869.2,
+      "b": 870.7,
+      "x": 240,
+      "what": "after: wedding day, in her veil"
+    },
+    {
+      "seg": "seg_908.5.mp4",
+      "seg_start": 908.5,
+      "a": 910.0,
+      "b": 911.5,
+      "x": 380,
+      "what": "after: wedding day, under the veil"
+    },
+    {
+      "seg": "seg_968.5.mp4",
+      "seg_start": 968.5,
+      "a": 969.65,
+      "b": 974.85,
+      "x": 120,
+      "what": "quote: honeymoon photocall with Charles, Balmoral, 19 Aug 1981"
+    },
+    {
+      "seg": "seg_984.5.mp4",
+      "seg_start": 984.5,
+      "a": 985.0,
+      "b": 987.2,
+      "x": 200,
+      "what": "quote: the same photocall, closer on Diana"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 6.4,
+      "size": 54,
+      "lines": [
+        "princess diana before",
+        "charles commented",
+        "on her body..."
+      ],
+      "cy": 1000
+    },
+    {
+      "in": 6.4,
+      "out": 10.96,
+      "size": 54,
+      "lines": [
+        "Diana after...🥺"
+      ],
+      "cy": 1000
+    },
+    {
+      "in": 10.96,
+      "out": 18.36,
+      "size": 48,
+      "dim": 0.45,
+      "fade": 0.35,
+      "lines": [
+        "“My husband put his hand",
+        "on my waistline and said:",
+        "‘Oh, a bit chubby here,",
+        "aren’t we?’ and that",
+        "triggered off something",
+        "in me.”"
+      ],
+      "credit": "— Diana, on tape for Andrew Morton, 1991"
+    }
+  ],
+  "cta_in": 11.96,
+  "music_start": 0.0,
+  "fade_out": 1.2
+}

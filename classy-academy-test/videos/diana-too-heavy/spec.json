@@ -1,0 +1,14 @@
+{
+  "source": "ITN, 'Charles and Diana's Intimate Interview (1985) | Marriage, Family and Royal Life', Frontline by ITN on YouTube (Xfwx72705G0): the owner's 720p file, 2704.7 s. One take, 2468.08-2488.40 s (cut into the shot at 2468.04, next shot at 2488.48).",
+  "crop": [164, 2, 944, 708],
+  "pic_y": 440,
+  "cuts": [{"a": 2468.08, "b": 2488.40}],
+  "subs": [
+    [5.88, 6.96, "’Cause I can’t do it,"],
+    [6.96, 8.12, "it’s too heavy."],
+    [18.67, 20.32, "(Harry heads to his father)"]
+  ],
+  "hook": ["Diana’s clever trick", "to get Harry back…"],
+  "cta_in": 5.88,
+  "fade_out": 0.5
+}
