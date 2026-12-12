@@ -94,6 +94,9 @@ def label_png(l1, l2, path):
 
 def watermark_png(path):
     im = canvas()
+    if not spec.get("watermark", True):                  # the owner, 12 Dec 2026: no channel logo on reels
+        im.save(path)
+        return
     d = ImageDraw.Draw(im)
     text, wy = "The Classy Elegance", PY - 70
     l, t, r, b = WMK.getbbox(text, anchor="ls")

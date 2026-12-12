@@ -97,7 +97,7 @@ other takes of the same moments. No shot is shared with the 21M reel.
 | | The 21M reel | Ours |
 |---|---|---|
 | Footage | AP's 4K Movietone clips, four mourner clips, three press photos | The PBS film: other takes of the same moments, all moving film, no photos |
-| Frame | Full 9:16 crop | 4:3 picture on black, "The Classy Elegance" above it, our red label under it |
+| Frame | Full 9:16 crop | 4:3 picture on black, our red label under it (no channel logo since 12 Dec, the owner's call) |
 | Words | "750 Million people watched / the wedding of Princess Diana / (1981)" | "750 million people / watched her wedding 🤍" and the date |
 | Sound | Commercial song with vocals | Free piano piece |
 | Ending | Loops on the Abbey | Our payoff (her secret tapes) and the CTA |
@@ -130,6 +130,8 @@ other footage.
 - The text gets a thin dark outline, and the white heart a dark halo, so both read on the white wedding dress.
 - The music: the phrase starts in the finished mix land at 7.4 and 15.4 s.
 - No voice and no AI, in the picture or the sound.
+- **Re-rendered 12 Dec without "The Classy Elegance" logo** (the owner circled it on the Facebook post: no logo on
+  reels from now on). `spec.json` has `"watermark": false`; nothing else changed (19.84 s, -13.9 LUFS, peak -2.1 dBFS).
 
 ## 7. What the owner decides
 
