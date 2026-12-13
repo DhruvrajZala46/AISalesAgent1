@@ -52,6 +52,15 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   dress on 29 July 1981). "After" film: the Diana exhibition in the Althorp documentary; 1981: the BBC wedding film
   and PBS. Payoff: her secret tapes and the CTA. Proposed slot: Wed 16 Dec, 12:00 UTC. The owner asked for this one
   reel only: no new topics without being asked.
+- **Scheduled 13 Dec:** "The Aura of Princess Diana 🤍" (`videos/diana-aura/`), YouTube `Mr4lkV4OSmc`, private,
+  public Mon 14 Dec 17:30 UTC. The owner said she will give no more reference reels: research the best format
+  ourselves, then plan, build and schedule one.
+  - **Why this format:** the "aura" Short is the top Diana format on YouTube in the last 75 days. The Munich 1987
+    "she looks up" clip got 31.5M, 17.5M, 12.1M and 10.9M; aura/diva edits got 5.9M, 3.8M, 3.1M, 2.2M and 1.7M.
+    It also matches our own #1, the silent Travolta moment.
+  - **Why not the Munich clip:** it is Getty footage, not found clean in 11 films, so the reel uses close-ups
+    from *Diana, Our Mother*.
+  - **Next:** read its 24 h and 72 h views and clicks. If it wins, the next aura reel can use other moments.
 - **New owner rules (12 Dec):** no "The Classy Elegance" logo on reels (`"watermark": false` in each spec), and every
   caption opens with a hook line that makes people tap "…more".
 - **Next:** read each Short's views and link clicks at 24 h and 72 h, and copy the one that sells (clicks per 1,000

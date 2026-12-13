@@ -1,0 +1,98 @@
+{
+  "copies": "The 'aura' Short, the most-viewed Diana format on YouTube in the last 75 days (13 Dec 2026, YouTube Data API): 'Princess Diana is pure Aura' 31.5M, 'princess Diana's Aura speaks louder than words' 17.5M, 'The Spell of Princess Diana' 12.1M, 'Diana Looks Up and the Cameras Explode' 10.9M (all one Getty clip, Munich 1987, not used: no clean source), plus aura/diva edits of other shots: 'Once a Diva, Always a Diva' 5.9M, 'A Diva' 3.1M, 'The Aura of Diana' 2.2M, 'Princess Diana Was the Definition of AURA' 1.7M. Same shape: silent, 15-30 s, close-ups of Diana, one word on screen. Our shots, words, layout, music and payoff (her secret tapes).",
+  "source": "dom_: 'Diana, Our Mother: Her Life and Legacy' (ITV/HBO 2017, archive.org item diana-our-mother-her-life-and-legacy, 1280x720, scaled to 1920x1080 when cut). Times are seconds in that file; every shot is one take, checked for cuts and burned-in text.",
+  "music": "Mixkit track 711, 'Classical 4' by Jonny S., from 100 s (the music of our most-viewed Short, the Travolta dance); https://assets.mixkit.co/music/711/711.mp3; Mixkit Stock Music Free License.",
+  "watermark": false,
+  "shots": [
+    {
+      "seg": "dom_1895.40.mp4",
+      "seg_start": 1895.4,
+      "a": 1896.0,
+      "b": 1900.2,
+      "x": 60,
+      "what": "Diana under a wide black hat, eyes straight to the lens (hook)"
+    },
+    {
+      "seg": "dom_1465.30.mp4",
+      "seg_start": 1465.3,
+      "a": 1466.0,
+      "b": 1468.2,
+      "x": 240,
+      "what": "Diana in a green jacket, looking up and laughing"
+    },
+    {
+      "seg": "dom_2302.20.mp4",
+      "seg_start": 2302.2,
+      "a": 2303.4,
+      "b": 2304.6,
+      "x": 120,
+      "what": "Diana in red, a sideways smile to the camera"
+    },
+    {
+      "seg": "dom_2331.20.mp4",
+      "seg_start": 2331.2,
+      "a": 2332.2,
+      "b": 2334.4,
+      "x": 240,
+      "what": "portrait: chin on her hand, smiling"
+    },
+    {
+      "seg": "dom_2362.20.mp4",
+      "seg_start": 2362.2,
+      "a": 2363.2,
+      "b": 2366.4,
+      "x": 240,
+      "what": "the camera rises from her pearl-white jacket to her face and tiara (the peak)"
+    },
+    {
+      "seg": "dom_1951.30.mp4",
+      "seg_start": 1951.3,
+      "a": 1952.1,
+      "b": 1957.62,
+      "x": 480,
+      "what": "close-up, eyes lowered (payoff)"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 18.52,
+      "above": true,
+      "size": 50,
+      "cy": 330,
+      "wght": 700,
+      "lines": [
+        "Princess Diana didn't need",
+        "to say a word. 🤍"
+      ]
+    },
+    {
+      "in": 0.0,
+      "out": 13.0,
+      "size": 46,
+      "cy": 1185,
+      "wght": 700,
+      "stroke": 2,
+      "lines": [
+        "Aura."
+      ]
+    },
+    {
+      "in": 13.0,
+      "out": 18.52,
+      "size": 48,
+      "dim": 0.5,
+      "fade": 0.3,
+      "cy": 1075,
+      "lines": [
+        "In public, she smiled.",
+        "In secret, she recorded",
+        "her whole story on tapes."
+      ],
+      "credit": "for Andrew Morton's book (1991)"
+    }
+  ],
+  "cta_in": 13.8,
+  "music_start": 100.0,
+  "fade_out": 1.2
+}
