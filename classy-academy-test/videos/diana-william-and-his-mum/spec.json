@@ -1,0 +1,92 @@
+{
+  "copies": "Twin of the Harry Short: 'Prince William's life with his mother' (Royally Edits, 1.67M views, last ~75 days), same shape: childhood with Diana, then September 1997 with his age. Our shots, words, music and payoff.",
+  "source": "dom_: 'Diana, Our Mother: Her Life and Legacy' (ITV/HBO 2017, archive.org item diana-our-mother-her-life-and-legacy, 1280x720, scaled to 1920x1080 when cut). Times are seconds in that file; every shot is one take (or one flash-lit paparazzi take), checked for cuts, crop and burned-in text.",
+  "music": "Mixkit track 709, 'Classical 2' by Jonny S., from 75 s; https://assets.mixkit.co/music/709/709.mp3; Mixkit Stock Music Free License.",
+  "music_file": "m709.mp3",
+  "watermark": false,
+  "shots": [
+    {
+      "seg": "dom_286.20.mp4",
+      "seg_start": 286.2,
+      "a": 287.2,
+      "b": 289.9,
+      "x": 240,
+      "what": "William in a riding hat beside Diana, smiling"
+    },
+    {
+      "seg": "dom_297.00.mp4",
+      "seg_start": 297.0,
+      "a": 298.0,
+      "b": 301.7,
+      "x": 0,
+      "what": "Diana at the piano with William and baby Harry"
+    },
+    {
+      "seg": "dom_1124.40.mp4",
+      "seg_start": 1124.4,
+      "a": 1125.4,
+      "b": 1129.4,
+      "x": 120,
+      "what": "Diana laughing with William (red) and Harry (green)"
+    },
+    {
+      "seg": "dom_1372.00.mp4",
+      "seg_start": 1372.0,
+      "a": 1373.0,
+      "b": 1375.6,
+      "x": 240,
+      "what": "Diana in red with the boys in school caps"
+    },
+    {
+      "seg": "dom_3162.80.mp4",
+      "seg_start": 3162.8,
+      "a": 3163.8,
+      "b": 3170.3,
+      "x": 240,
+      "what": "the boys walking behind their mother's coffin, 6 September 1997 (payoff)"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 19.44,
+      "above": true,
+      "size": 52,
+      "cy": 330,
+      "wght": 700,
+      "lines": [
+        "Prince William and his mum 🤍"
+      ]
+    },
+    {
+      "in": 13.0,
+      "out": 15.7,
+      "size": 52,
+      "cy": 1150,
+      "wght": 700,
+      "stroke": 2,
+      "fade": 0.25,
+      "lines": [
+        "September 1997.",
+        "He was 15."
+      ]
+    },
+    {
+      "in": 15.7,
+      "out": 19.44,
+      "size": 48,
+      "dim": 0.5,
+      "fade": 0.3,
+      "cy": 1075,
+      "lines": [
+        "She was only 36.",
+        "She left her whole story",
+        "in her own words."
+      ],
+      "credit": "her secret tapes for Andrew Morton's book (1991)"
+    }
+  ],
+  "cta_in": 16.0,
+  "music_start": 75.0,
+  "fade_out": 1.2
+}

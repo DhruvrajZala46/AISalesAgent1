@@ -1,0 +1,113 @@
+{
+  "copies": "The kindness Short, one of the most-viewed Diana shapes in the last ~75 days (YouTube Data API 14 Dec 2026): 8.93M (k-hVVzGttxc), 'These Kids Had the Ultimate Honor' 6.65M, plus 3.57M and 2.71M: Diana with children and people in need, no voice, one line of text. Our shots, words, music and payoff.",
+  "source": "dom_: 'Diana, Our Mother: Her Life and Legacy' (ITV/HBO 2017, archive.org item diana-our-mother-her-life-and-legacy, 1280x720, scaled to 1920x1080 when cut). Times are seconds in that file; every shot is one take (or one flash-lit paparazzi take), checked for cuts, crop and burned-in text.",
+  "music": "Mixkit track 614, 'Silent Descent' by Eugenio Mininni, from 70 s; https://assets.mixkit.co/music/614/614.mp3; Mixkit Stock Music Free License.",
+  "music_file": "m614.mp3",
+  "watermark": false,
+  "shots": [
+    {
+      "seg": "dom_3685.50.mp4",
+      "seg_start": 3685.5,
+      "a": 3686.5,
+      "b": 3688.4,
+      "x": 320,
+      "what": "a little boy gives her flowers; she bends down to him (hook)"
+    },
+    {
+      "seg": "dom_2404.20.mp4",
+      "seg_start": 2404.2,
+      "a": 2405.2,
+      "b": 2408.6,
+      "x": 400,
+      "what": "Angola, January 1997: walking through a minefield"
+    },
+    {
+      "seg": "dom_2415.60.mp4",
+      "seg_start": 2415.6,
+      "a": 2416.6,
+      "b": 2418.7,
+      "x": 60,
+      "what": "Angola: smiling by a PERIGO MINAS sign"
+    },
+    {
+      "seg": "dom_2502.40.mp4",
+      "seg_start": 2502.4,
+      "a": 2503.4,
+      "b": 2507.8,
+      "x": 240,
+      "what": "Bosnia, August 1997: embracing a woman"
+    },
+    {
+      "seg": "dom_2521.10.mp4",
+      "seg_start": 2521.1,
+      "a": 2522.1,
+      "b": 2525.0,
+      "x": 240,
+      "what": "Bosnia: sitting with two boys"
+    },
+    {
+      "seg": "dom_2524.20.mp4",
+      "seg_start": 2524.2,
+      "a": 2525.2,
+      "b": 2527.5,
+      "x": 120,
+      "what": "close-up, smiling (payoff)"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 17.0,
+      "above": true,
+      "size": 48,
+      "cy": 330,
+      "wght": 700,
+      "lines": [
+        "This is why they called her",
+        "the People's Princess 🤍"
+      ]
+    },
+    {
+      "in": 1.9,
+      "out": 7.4,
+      "size": 44,
+      "cy": 1150,
+      "wght": 700,
+      "stroke": 2,
+      "fade": 0.25,
+      "lines": [
+        "Angola, January 1997.",
+        "She walked through a minefield."
+      ]
+    },
+    {
+      "in": 7.4,
+      "out": 11.8,
+      "size": 44,
+      "cy": 1150,
+      "wght": 700,
+      "stroke": 2,
+      "fade": 0.25,
+      "lines": [
+        "Bosnia, August 1997.",
+        "Three weeks before she died."
+      ]
+    },
+    {
+      "in": 11.8,
+      "out": 17.0,
+      "size": 48,
+      "dim": 0.5,
+      "fade": 0.3,
+      "cy": 1075,
+      "lines": [
+        "She left her whole story",
+        "in her own words."
+      ],
+      "credit": "her secret tapes for Andrew Morton's book (1991)"
+    }
+  ],
+  "cta_in": 12.3,
+  "music_start": 70.0,
+  "fade_out": 1.2
+}

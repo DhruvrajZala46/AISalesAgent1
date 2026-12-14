@@ -52,6 +52,20 @@ Sections 1-5 below are history from Oct 2026, from another branch and an older c
   dress on 29 July 1981). "After" film: the Diana exhibition in the Althorp documentary; 1981: the BBC wedding film
   and PBS. Payoff: her secret tapes and the CTA. Proposed slot: Wed 16 Dec, 12:00 UTC. The owner asked for this one
   reel only: no new topics without being asked.
+- **Scheduled 14 Dec (5 reels, "make 5 reels for today"):** each copies a Diana Shorts shape that got millions in
+  the last ~75 days, built from *Diana, Our Mother* (2017) shots with our words, Mixkit music, no logo, no AI.
+  All are private with publishAt on Mon 14 Dec (UTC). The aura reel `Mr4lkV4OSmc` sits at 17:30.
+
+  | UTC | Reel | YouTube ID | Proven by |
+  |---|---|---|---|
+  | 13:00 | "When Diana Died, London Filled With Flowers" (`videos/diana-flowers-1997/`) | `gi9LhcWOGYo` | 2.19M, 1.44M |
+  | 15:00 | "This Is Why They Called Her the People's Princess" (`videos/diana-peoples-princess/`) | `9cg4LuNMkq0` | 8.93M, 6.65M |
+  | 19:30 | "Prince Harry and His Mum" (`videos/diana-harry-and-his-mum/`) | `sL3KN20pBns` | 4.17M, 3.07M, 2.87M |
+  | 21:30 | "Princess Diana Knew How to Make an Entrance" (`videos/diana-entrance-gowns/`) | `iHtqXyyqiHA` | 5.94M, 3.07M |
+  | 23:30 | "Prince William and His Mum" (`videos/diana-william-and-his-mum/`) | `5sbdQik2Oy8` | 1.67M |
+
+  Each folder's README has the proof, the checked facts, and the Facebook caption and first comment. The footage is
+  unresolved, as on earlier reels.
 - **Scheduled 13 Dec:** "The Aura of Princess Diana 🤍" (`videos/diana-aura/`), YouTube `Mr4lkV4OSmc`, private,
   public Mon 14 Dec 17:30 UTC. The owner said she will give no more reference reels: research the best format
   ourselves, then plan, build and schedule one.

@@ -1,0 +1,114 @@
+{
+  "copies": "The mourning / flowers Short (last ~75 days, YouTube Data API 14 Dec 2026): 'First flowers arrived at dawn' 2.19M (IRb-XpshYlw), 1.44M (FVzctgIbEuY), 828K (p_ZyRynVdFU): the week of flowers after 31 Aug 1997, no voice, short true lines. Our shots, words, music and payoff.",
+  "source": "dom_: 'Diana, Our Mother: Her Life and Legacy' (ITV/HBO 2017, archive.org item diana-our-mother-her-life-and-legacy, 1280x720, scaled to 1920x1080 when cut). Times are seconds in that file; every shot is one take (or one flash-lit paparazzi take), checked for cuts, crop and burned-in text.",
+  "music": "Mixkit track 712 (Mixkit classical collection), from 140 s; https://assets.mixkit.co/music/712/712.mp3; Mixkit Stock Music Free License.",
+  "music_file": "m712.mp3",
+  "watermark": false,
+  "shots": [
+    {
+      "seg": "dom_3020.40.mp4",
+      "seg_start": 3020.4,
+      "a": 3021.4,
+      "b": 3022.6,
+      "x": 320,
+      "what": "girls walking with flowers (hook)"
+    },
+    {
+      "seg": "dom_3010.70.mp4",
+      "seg_start": 3010.7,
+      "a": 3011.7,
+      "b": 3013.3,
+      "x": 240,
+      "what": "a man lays flowers at the palace railings"
+    },
+    {
+      "seg": "dom_3012.45.mp4",
+      "seg_start": 3012.45,
+      "a": 3013.45,
+      "b": 3015.9,
+      "x": 240,
+      "what": "a hand on a heart-shaped card for Diana"
+    },
+    {
+      "seg": "dom_3066.80.mp4",
+      "seg_start": 3066.8,
+      "a": 3067.8,
+      "b": 3072.3,
+      "x": 240,
+      "what": "the sea of flowers at Kensington Palace"
+    },
+    {
+      "seg": "dom_3119.60.mp4",
+      "seg_start": 3119.6,
+      "a": 3120.6,
+      "b": 3124.5,
+      "x": 240,
+      "what": "white roses and the card that says 'Mummy'"
+    },
+    {
+      "seg": "dom_3181.70.mp4",
+      "seg_start": 3181.7,
+      "a": 3182.7,
+      "b": 3187.0,
+      "x": 240,
+      "what": "her coffin from above, 6 September 1997 (payoff)"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 17.95,
+      "above": true,
+      "size": 50,
+      "cy": 330,
+      "wght": 700,
+      "lines": [
+        "When Diana died, London",
+        "filled with flowers 🤍"
+      ]
+    },
+    {
+      "in": 5.25,
+      "out": 9.75,
+      "size": 42,
+      "cy": 1150,
+      "wght": 700,
+      "stroke": 2,
+      "fade": 0.25,
+      "lines": [
+        "Kensington Palace, September 1997.",
+        "An estimated one million bouquets."
+      ]
+    },
+    {
+      "in": 9.75,
+      "out": 13.65,
+      "size": 44,
+      "cy": 1100,
+      "wght": 700,
+      "stroke": 2,
+      "fade": 0.25,
+      "lines": [
+        "On her coffin, white roses",
+        "and a card from Harry:",
+        "\"Mummy\""
+      ]
+    },
+    {
+      "in": 13.65,
+      "out": 17.95,
+      "size": 48,
+      "dim": 0.5,
+      "fade": 0.3,
+      "cy": 1075,
+      "lines": [
+        "She left her whole story",
+        "in her own words."
+      ],
+      "credit": "her secret tapes for Andrew Morton's book (1991)"
+    }
+  ],
+  "cta_in": 14.0,
+  "music_start": 140.0,
+  "fade_out": 1.2
+}

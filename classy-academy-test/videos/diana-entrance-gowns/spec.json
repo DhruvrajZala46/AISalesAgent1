@@ -1,0 +1,87 @@
+{
+  "copies": "The diva / gowns edit (last ~75 days, YouTube Data API 14 Dec 2026): 'Once a Diva, Always a Diva' 5.94M (Wmj9Z_aXB4M), 'A Diva' 3.07M (aW1hZ5f9fKw): fast cuts of Diana's evening gowns and arrivals, no voice. Our shots, words, music and a true payoff (the 1997 gown sale).",
+  "source": "dom_: 'Diana, Our Mother: Her Life and Legacy' (ITV/HBO 2017, archive.org item diana-our-mother-her-life-and-legacy, 1280x720, scaled to 1920x1080 when cut). Times are seconds in that file; every shot is one take (or one flash-lit paparazzi take), checked for cuts, crop and burned-in text.",
+  "music": "Mixkit track 714, 'Classical 7' by Jonny S., from 45 s; https://assets.mixkit.co/music/714/714.mp3; Mixkit Stock Music Free License.",
+  "music_file": "m714.mp3",
+  "watermark": false,
+  "shots": [
+    {
+      "seg": "dom_3677.60.mp4",
+      "seg_start": 3677.6,
+      "a": 3678.6,
+      "b": 3682.2,
+      "x": 240,
+      "what": "silver halter dress, golden light, the crowd (hook)"
+    },
+    {
+      "seg": "dom_2319.75.mp4",
+      "seg_start": 2319.75,
+      "a": 2320.75,
+      "b": 2322.0,
+      "x": 240,
+      "what": "black beaded dress, flash-lit close-ups"
+    },
+    {
+      "seg": "dom_2316.30.mp4",
+      "seg_start": 2316.3,
+      "a": 2317.3,
+      "b": 2320.5,
+      "x": 240,
+      "what": "black dress, up the red-carpet steps"
+    },
+    {
+      "seg": "dom_2356.80.mp4",
+      "seg_start": 2356.8,
+      "a": 2357.8,
+      "b": 2359.0,
+      "x": 320,
+      "what": "white beaded gown at Christie's, flash-lit"
+    },
+    {
+      "seg": "dom_2310.30.mp4",
+      "seg_start": 2310.3,
+      "a": 2311.3,
+      "b": 2313.9,
+      "x": 480,
+      "what": "red gown at the American Red Cross podium"
+    },
+    {
+      "seg": "dom_2365.55.mp4",
+      "seg_start": 2365.55,
+      "a": 2366.55,
+      "b": 2370.05,
+      "x": 300,
+      "what": "the Travolta dance, midnight-blue velvet (payoff)"
+    }
+  ],
+  "texts": [
+    {
+      "in": 0.0,
+      "out": 15.35,
+      "above": true,
+      "size": 50,
+      "cy": 330,
+      "wght": 700,
+      "lines": [
+        "Princess Diana knew how",
+        "to make an entrance. 🤍"
+      ]
+    },
+    {
+      "in": 9.25,
+      "out": 15.35,
+      "size": 48,
+      "dim": 0.5,
+      "fade": 0.3,
+      "cy": 1075,
+      "lines": [
+        "In 1997 she sold 79 of her gowns.",
+        "$3.25 million for charity.",
+        "It was William's idea."
+      ]
+    }
+  ],
+  "cta_in": 12.0,
+  "music_start": 45.0,
+  "fade_out": 1.2
+}
