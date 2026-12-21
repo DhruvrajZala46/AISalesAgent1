@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat Thin,104,&H00FFFFFF,&H00FFFFFF,&H00181818,&H80000000,0,0,0,0,100,100,0,0,1,7,4,2,70,70,560,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:01.00,Cap,,0,0,0,,{\fad(60,0)}Recuerda:
+Dialogue: 0,0:00:01.00,0:00:01.96,Cap,,0,0,0,,{\fad(60,0)}las rayas {\c&HFFC58E&}azules{\c&HFFFFFF&}
+Dialogue: 0,0:00:01.96,0:00:04.50,Cap,,0,0,0,,{\fad(60,0)}combínalas con\Nblanco o caramelo
+Dialogue: 0,0:00:04.50,0:00:05.42,Cap,,0,0,0,,{\fad(60,0)}Las rayas {\c&H6B6BFF&}rojas{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.42,0:00:06.42,Cap,,0,0,0,,{\fad(60,0)}quedan elegantes
+Dialogue: 0,0:00:06.42,0:00:08.80,Cap,,0,0,0,,{\fad(60,0)}con azul marino\No beige
+Dialogue: 0,0:00:08.80,0:00:09.80,Cap,,0,0,0,,{\fad(60,0)}Las rayas {\c&H9ED18F&}verdes{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.80,0:00:10.92,Cap,,0,0,0,,{\fad(60,0)}quedan sofisticadas
+Dialogue: 0,0:00:10.92,0:00:13.60,Cap,,0,0,0,,{\fad(60,0)}con blanco roto o\Nmarrón chocolate
+Dialogue: 0,0:00:13.60,0:00:14.72,Cap,,0,0,0,,{\fad(60,0)}Las rayas {\c&HC7B3FF&}rosas{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.72,0:00:15.74,Cap,,0,0,0,,{\fad(60,0)}quedan delicadas
+Dialogue: 0,0:00:15.74,0:00:17.90,Cap,,0,0,0,,{\fad(60,0)}con verde oliva\No gris

@@ -1,0 +1,48 @@
+1
+00:00:00,050 --> 00:00:01,000
+Recuerda:
+
+2
+00:00:01,000 --> 00:00:01,960
+las rayas azules
+
+3
+00:00:01,960 --> 00:00:04,500
+combínalas con blanco o caramelo
+
+4
+00:00:04,500 --> 00:00:05,420
+Las rayas rojas
+
+5
+00:00:05,420 --> 00:00:06,420
+quedan elegantes
+
+6
+00:00:06,420 --> 00:00:08,800
+con azul marino o beige
+
+7
+00:00:08,800 --> 00:00:09,800
+Las rayas verdes
+
+8
+00:00:09,800 --> 00:00:10,920
+quedan sofisticadas
+
+9
+00:00:10,920 --> 00:00:13,600
+con blanco roto o marrón chocolate
+
+10
+00:00:13,600 --> 00:00:14,720
+Las rayas rosas
+
+11
+00:00:14,720 --> 00:00:15,740
+quedan delicadas
+
+12
+00:00:15,740 --> 00:00:17,900
+con verde oliva o gris
+
