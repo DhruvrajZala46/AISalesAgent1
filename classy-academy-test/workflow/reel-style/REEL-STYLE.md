@@ -42,4 +42,4 @@ ev = [K.caption("Tengo", "58 años").at(0.0, 2.4, cy=1150),
 K.render("clean.mp4", ev, "out.mp4")      # K.still(ev, "frame.png", t, "preview.jpg") for a check
 ```
 
-First use: the restyled "combinaciones" reel (`classy-academy-test/videos/combinaciones/`).
+First use: the restyled "combinaciones" reel (`classy-academy-test/videos/combinaciones/`), approved by the user on 27 Dec 2026 ("Style is perfect").
