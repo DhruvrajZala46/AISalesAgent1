@@ -91,7 +91,7 @@ class Kit:
     def look(s, n, label, tag="Look"):
         """Cream pill with a burgundy 'Look n' tag (or e.g. 'Truco n') and the name in ink."""
         ft, fl = s.font("bold", 40), s.font("bold", 52)
-        tag = f"{tag} {n}"; tw = s._tw(tag, ft) + 56; lw = s._tw(label, fl)
+        tag = f"{tag} {n}".strip(); tw = s._tw(tag, ft) + 56; lw = s._tw(label, fl)
         w, h = int(10 + tw + 28 + lw + 46), 118
         im, p = s._canvas(w, h); d = ImageDraw.Draw(im)
         d.rounded_rectangle((p, p, p + w, p + h), radius=h // 2, fill=CREAM)
