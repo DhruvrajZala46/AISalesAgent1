@@ -69,7 +69,7 @@ class Kit:
     # ---------- elements ----------
     def caption(s, white, gold=None, size=82):
         """Talking-head caption: setup line in white, payoff line in gold, soft shadow, no box."""
-        lines = [(white, WHITE)] + ([(gold, GOLD)] if gold else [])
+        lines = ([(white, WHITE)] if white else []) + ([(gold, GOLD)] if gold else [])
         f = s.font("bold", size)
         while max(s._tw(t, f) for t, _ in lines) > 960: size -= 4; f = s.font("bold", size)
         lh = int(size * 1.14); w = int(max(s._tw(t, f) for t, _ in lines)); h = lh * len(lines)
